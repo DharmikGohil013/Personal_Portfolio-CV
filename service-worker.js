@@ -1,9 +1,10 @@
-const CACHE_NAME = 'dharmik-portfolio-cache-v2';
+const CACHE_NAME = 'dharmik-portfolio-cache-v3';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './assets/css/main.css',
   './index.css',
+  './assets/js/theme.js',
   './assets/css/navigation.css',
   './assets/css/responsive-global.css',
   './assets/js/main.js',
