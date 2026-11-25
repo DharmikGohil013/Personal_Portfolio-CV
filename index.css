@@ -4,18 +4,66 @@
    Dharmik Gohil Portfolio Redesign
    ========================================================================== */
 
-/* --- Core Tokens --- */
+/* --- Core Tokens: "Editorial Ink" (light = default, dark = [data-theme="dark"]) ---
+   Every colour on the site resolves to one of these. The *-rgb triplets exist
+   so translucent tints can follow the theme: rgb(var(--ink-rgb) / .06).
+   `--ink` doubles as the "inverse panel" fill (ticker, solid tags, hovers), so
+   in dark mode those panels flip to cream: the light/dark mix is intentional. */
 :root {
-  --paper: #f2f0eb;
-  --ink: #0d0d0b;
+  color-scheme: light;
+
+  --paper: #f4f1ea;
+  --paper-rgb: 244 241 234;
+  --ink: #14130f;
+  --ink-rgb: 20 19 15;
   --crimson: #c8001a;
+  --crimson-rgb: 200 0 26;
   --crimson-dim: #8a0012;
-  --rule: rgba(13, 13, 11, 0.15);
-  --rule-heavy: rgba(13, 13, 11, 0.90);
-  
+  --crimson-glow: var(--crimson-glow);
+
+  --muted: #5e5a50;                          /* secondary copy */
+  --rule: rgb(var(--ink-rgb) / 0.15);
+  --rule-heavy: rgb(var(--ink-rgb) / 0.90);
+  --surface: rgb(255 255 255 / 0.55);        /* raised card on paper */
+  --surface-solid: #fbf9f4;
+  --shadow-ink: var(--ink);                  /* hard offset shadows */
+  --overlay: rgb(var(--ink-rgb) / 0.75);     /* modal scrim */
+  --code-bg: #14130f;
+  --code-fg: #f4f1ea;
+
   --font-display: 'Bebas Neue', sans-serif;
   --font-editorial: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'IBM Plex Mono', monospace;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --paper: #121110;
+  --paper-rgb: 18 17 16;
+  --ink: #f1ede4;
+  --ink-rgb: 241 237 228;
+  --crimson: #ff4d5e;
+  --crimson-rgb: 255 77 94;
+  --crimson-dim: #c8001a;
+  --crimson-glow: #ff8a96;
+
+  --muted: #a39e92;
+  --surface: #1c1a17;
+  --surface-solid: #1c1a17;
+  --shadow-ink: rgb(var(--ink-rgb) / 0.22);
+  --overlay: rgb(0 0 0 / 0.72);
+  --code-bg: #0a0908;
+  --code-fg: #f1ede4;
+}
+
+/* Smooth cross-fade when the visitor flips the toggle (not on first paint). */
+:root.theme-anim,
+:root.theme-anim *,
+:root.theme-anim *::before,
+:root.theme-anim *::after {
+  transition: background-color .35s ease, color .35s ease, border-color .35s ease, box-shadow .35s ease !important;
 }
 
 /* --- Strict Resets & Base --- */
@@ -29,8 +77,8 @@
 body {
   background-color: var(--paper) !important;
   color: var(--ink) !important;
-  font-family: var(--font-mono) !important;
-  font-size: 14px;
+  font-family: var(--font-sans) !important;
+  font-size: 15px;
   line-height: 1.6;
   padding: 1.5rem !important;
   min-height: 100vh;
@@ -85,7 +133,7 @@ p, span, li, a, td, th, label, strong, em, i, input, textarea, .stat-lbl, .revie
 
 /* Masthead Navigation color balances */
 .masthead-nav-bar .nav-links a {
-  color: rgba(13, 13, 11, 0.5) !important;
+  color: rgb(var(--ink-rgb) / 0.5) !important;
 }
 .masthead-nav-bar .nav-links a:hover,
 .masthead-nav-bar .nav-links a.active {
@@ -93,7 +141,7 @@ p, span, li, a, td, th, label, strong, em, i, input, textarea, .stat-lbl, .revie
 }
 
 .social-links-minimal a {
-  color: rgba(13, 13, 11, 0.5) !important;
+  color: rgb(var(--ink-rgb) / 0.5) !important;
   transition: color 0.3s ease, transform 0.2s ease !important;
 }
 .social-links-minimal a:hover {
@@ -241,7 +289,7 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: rgba(13, 13, 11, 0.5);
+  color: rgb(var(--ink-rgb) / 0.5);
   text-decoration: none;
   transition: color 0.3s ease;
 }
@@ -263,7 +311,7 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: rgba(13, 13, 11, 0.5);
+  color: rgb(var(--ink-rgb) / 0.5);
   cursor: pointer;
   transition: color 0.3s ease;
   user-select: none;
@@ -320,7 +368,7 @@ h1, h2, h3, h4, h5, h6 {
   opacity: 0.75 !important;
   text-decoration: none !important;
   padding: 0.6rem 1.2rem !important;
-  border-bottom: 1px solid rgba(13, 13, 11, 0.08) !important;
+  border-bottom: 1px solid rgb(var(--ink-rgb) / 0.08) !important;
   transition: background-color 0.15s ease, color 0.15s ease !important;
   text-align: left !important;
   background-color: transparent !important;
@@ -343,7 +391,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .social-links-minimal a {
-  color: rgba(13, 13, 11, 0.5);
+  color: rgb(var(--ink-rgb) / 0.5);
   text-decoration: none;
   font-size: 1.25rem;
   display: inline-flex;
@@ -640,7 +688,7 @@ h1, h2, h3, h4, h5, h6 {
 .portfolio-filters .filter-btn {
   font-family: var(--font-mono) !important;
   background: transparent !important;
-  color: #55544f !important;
+  color: var(--muted) !important;
   padding: 0.4rem 0.8rem !important;
   border: 1px solid var(--rule) !important;
   text-transform: uppercase;
@@ -944,7 +992,7 @@ h1, h2, h3, h4, h5, h6 {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  background-color: rgba(13, 13, 11, 0.02);
+  background-color: rgb(var(--ink-rgb) / 0.02);
 }
 
 .review-text {
@@ -990,7 +1038,7 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 9px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #55544f !important;
+  color: var(--muted) !important;
   opacity: 1;
   margin: 0;
 }
@@ -1167,7 +1215,7 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 10px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: #55544f;
+  color: var(--muted);
   opacity: 1;
 }
 
@@ -1293,7 +1341,7 @@ h1, h2, h3, h4, h5, h6 {
   gap: 0.5rem;
   text-transform: uppercase;
   transition: background-color 0.15s ease, color 0.15s ease;
-  box-shadow: 3px 3px 0px var(--ink);
+  box-shadow: 3px 3px 0px var(--shadow-ink);
 }
 
 .mobile-menu-toggle-brutalist:hover {
@@ -1303,7 +1351,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .mobile-menu-toggle-brutalist:active {
   transform: translate(1px, 1px);
-  box-shadow: 2px 2px 0px var(--ink);
+  box-shadow: 2px 2px 0px var(--shadow-ink);
 }
 
 /* Drawer CSS */
@@ -1317,7 +1365,7 @@ h1, h2, h3, h4, h5, h6 {
   background-color: var(--paper);
   border-left: 4px solid var(--ink);
   z-index: 10005;
-  box-shadow: -10px 0px 0px rgba(13, 13, 11, 0.05);
+  box-shadow: -10px 0px 0px rgb(var(--ink-rgb) / 0.05);
   display: flex;
   flex-direction: column;
   transition: right 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
@@ -1495,7 +1543,7 @@ h1, h2, h3, h4, h5, h6 {
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-color: rgba(13, 13, 11, 0.75);
+  background-color: var(--overlay);
   backdrop-filter: blur(5px);
   -webkit-backdrop-filter: blur(5px);
   z-index: 10002;
@@ -1666,11 +1714,11 @@ h1, h2, h3, h4, h5, h6 {
   left: 0;
   width: 100%;
   height: 3px;
-  background: linear-gradient(90deg, var(--crimson) 0%, #ff4d6a 50%, var(--crimson) 100%);
+  background: linear-gradient(90deg, var(--crimson) 0%, var(--crimson-glow) 50%, var(--crimson) 100%);
   transform: scaleX(0);
   transform-origin: 0 50%;
   z-index: 10010;
-  box-shadow: 0 0 12px rgba(200, 0, 26, 0.65), 0 0 2px rgba(200, 0, 26, 0.9);
+  box-shadow: 0 0 12px rgb(var(--crimson-rgb) / 0.65), 0 0 2px rgb(var(--crimson-rgb) / 0.9);
   will-change: transform;
   pointer-events: none;
 }
@@ -1939,3 +1987,85 @@ h1, h2, h3, h4, h5, h6 {
     transition: none;
   }
 }
+
+/* ==========================================================================
+   THEME TOGGLE + DARK-MODE ADJUSTMENTS (Editorial Ink)
+   Button is injected by assets/js/theme.js as the last child of
+   .masthead-nav-bar: right of the social icons on desktop, left of MENU below 1200px.
+   ========================================================================== */
+.masthead-nav-bar .social-links-minimal { margin-left: auto; }
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .3rem .55rem;
+  border: 2px solid var(--ink);
+  background: transparent;
+  color: var(--ink) !important;
+  font: 700 10px/1 var(--font-mono);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.theme-toggle .theme-toggle-text { color: inherit !important; }
+.theme-toggle:hover {
+  background: var(--ink);
+  color: var(--paper) !important;
+  transform: translate(-2px, -2px);
+  box-shadow: 3px 3px 0 var(--crimson);
+}
+.theme-toggle:focus-visible { outline: 2px solid var(--crimson); outline-offset: 3px; }
+.theme-icon { display: block; flex: none; }
+.theme-icon--sun { display: none; }
+:root[data-theme="dark"] .theme-icon--sun { display: block; }
+:root[data-theme="dark"] .theme-icon--moon { display: none; }
+.theme-toggle--floating {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 10020;
+  background: var(--paper);
+}
+@media (max-width: 1199px) {
+  .masthead-nav-bar .theme-toggle { order: -1; align-self: stretch; }
+}
+@media (max-width: 480px) {
+  /* the bar stacks as a column here; keep toggle + MENU on one row */
+  .masthead-nav-bar { flex-direction: row !important; align-items: center !important; gap: .6rem; }
+}
+@media (max-width: 575.98px) {
+  .theme-toggle .theme-toggle-text { display: none; }
+  .theme-toggle { padding: .35rem .45rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle, .theme-toggle:hover { transition: none; transform: none; }
+}
+
+/* Body copy now sets in Inter; labels, nav and meta stay in IBM Plex Mono. */
+.masthead-top,
+.masthead-nav-bar,
+.hero-meta-label,
+.hero-photo-caption,
+.cta-link,
+.ticker { font-family: var(--font-mono); }
+
+/* Dark mode: things a token swap alone can't fix */
+:root[data-theme="dark"] img:not([src$=".svg"]) { filter: brightness(.92); }
+:root[data-theme="dark"] .tilt::after { mix-blend-mode: screen; }
+:root[data-theme="dark"] ::selection { background: var(--crimson); color: var(--paper); }
+:root[data-theme="dark"] .hero-photo-container img { filter: brightness(.95) contrast(1.02); }
+
+/* Legacy footer (about, game1-6, logo, ludo, portfolio) still carried the old
+   navy #2C3E50 slab from main.css, with forced-ink text: unreadable in light mode.
+   It now follows the editorial palette in both modes. */
+footer.footer {
+  background: var(--paper) !important;
+  border-top: 2px solid var(--ink) !important;
+}
+footer.footer,
+footer.footer p,
+footer.footer span { color: var(--muted) !important; }
+footer.footer .sitename,
+footer.footer .social-links a { color: var(--crimson) !important; }
+footer.footer .social-links a:hover { color: var(--ink) !important; }
