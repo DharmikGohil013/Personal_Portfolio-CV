@@ -42,8 +42,8 @@ META = {
         "Explore game interface and logo design work by Dharmik Gohil, including UI/UX concepts for games and digital products.",
     ),
     "portfolio.html": (
-        "Game Developer Portfolio | Dharmik Gohil",
-        "Explore Unity games, multiplayer projects, XR experiences, and web apps by Dharmik Gohil, a game developer in Surat, India.",
+        "Unity Game Developer Portfolio | Dharmik Gohil",
+        "Explore Unity 2D and 3D games, multiplayer projects, XR experiences, and client work by Dharmik Gohil, a Unity game developer in India.",
     ),
     "services.html": (
         "Unity Game Development Services | Dharmik Gohil",
