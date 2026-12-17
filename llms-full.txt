@@ -1,0 +1,95 @@
+# Dharmik Gohil — Complete Technical Portfolio, Game Catalog, Services & FAQ (llms-full.txt)
+
+Canonical Root: https://dharmikgohil.art/
+Summary Index: https://dharmikgohil.art/llms.txt
+Contact: dharmikgohil.work@gmail.com | +91 9624105887 | https://dharmikgohil.art/contact.html
+Location: Surat, Gujarat, India (IST / UTC+5:30) — Remote Worldwide
+
+---
+
+## 1. Executive Profile (AEO Quick Summary)
+
+Dharmik Gohil is a Unity 6 game developer, real-time multiplayer engineer, and XR/full-stack developer based in Surat, Gujarat, India. He works as a Jr. Game Developer at Qevaron Technology (Vadodara) and is completing a B.Tech in Information Technology at CHARUSAT University (DEPSTAR College, graduating 2027). He has built 40+ software and game projects, shipped 10+ playable games on itch.io and Google Play, co-founded the Indian Developer Community (IDC, 150+ developers), and won competitions including IIT Bombay Techfest 2025, Code Raider Clash (1st Rank), and Hack-A-Vation.
+
+---
+
+## 2. Services, Tech Stack, Pricing & Timelines
+
+| Service | Core Technologies | Indicative Starting Price | Typical Delivery | Target Clients |
+| --- | --- | --- | --- | --- |
+| Unity 2D/3D Mobile & PC Games | Unity 6, C#, URP, Object Pooling, AdMob/IAP | ₹25,000 ($300+ USD) | 4–8 weeks | Indie studios, startups, brands |
+| Real-Time Multiplayer Games | Photon PUN2, Photon Fusion, Netcode, WebSockets | ₹1,50,000 ($1,800+ USD) | 8–16 weeks | Competitive & social game publishers |
+| AR / VR / Spatial XR Apps | Unity XR Interaction Toolkit, OpenXR, AR Foundation, Meta Quest SDK | ₹40,000 ($500+ USD) | 6–12 weeks | Enterprise training, ArchViz, gaming |
+| Mobile Game UI/UX Design | Figma Auto-Layout, Dev Mode, Unity Canvas Scaler | Custom quote | 2–4 weeks | Mobile game studios (Ludo, card, casual) |
+| Full-Stack Web & Browser Games | React 19, Node.js, Express, MongoDB, WebSockets | Custom quote | 4–10 weeks | Web portals, interactive SaaS, card games |
+
+---
+
+## 3. Game & Interactive Project Catalog
+
+### Mavericks Battlegrounds (Flagship Multiplayer 3D FPS)
+- URL: https://dharmikgohil.art/game4.html
+- Playable Demo: https://dharmikgohil.itch.io/mavericks-battlegrounds
+- Case Study: https://dharmikgohil.art/blog/mavericks-battlegrounds-game-development-journey.html
+- Engine & Stack: Unity 6, C#, Photon PUN2, custom state interpolation/extrapolation, authoritative hit validation
+- Traction: Only IT Department project selected for CHARUSAT Expo 3.0; played across 5,000+ visitor sessions.
+
+### Mavericks Battleground 2.0: The Pack Unites (Upcoming Sequel)
+- Showcase: https://dharmikgohil.art/mb-the-pack-unites.html
+- Portal: https://dharmikgohil.art/mb-the-pack-unites/index.html
+- Features & Gameplay: https://dharmikgohil.art/mb-the-pack-unites/learn-more.html
+- Planned Scope: 5v5 tactical multiplayer, AI-coordinated squads, aerial combat vehicles, procedural urban maps, destructible environments, day/night weather cycles. Target release: June 12, 2028.
+
+### Ludo Game UI (Freelance Mobile Game UI/UX)
+- URL: https://dharmikgohil.art/ludo-game-ui.html
+- Stack: Figma, Auto-Layout, Dev Mode, 48x48dp ergonomic mobile HUD, Unity UI handoff
+- Highlights: 4-quadrant accessible board, 3D dice roll HUD, multiplayer coin-stake lobbies, responsive 19.5:9 and 20:9 mobile framing.
+
+### LowXena (Real-Time Multiplayer Browser Card Game)
+- Play Live: https://lowxena.dharmikgohil.art/
+- Engineering Write-Up: https://dharmikgohil.art/blog/lowxena-game-development-insights.html
+- Stack: React 19, Node.js, WebSockets, authoritative server state sync, 3D felt table.
+
+### Hook Shot (Mobile 2D Grappling Game)
+- URL: https://dharmikgohil.art/game6.html
+- Play Live: https://dharmikgohil.itch.io/hook-shot
+- Stack: Unity 2D, C#, DistanceJoint2D / SpringJoint2D pendulum swing physics, LineRenderer tether.
+
+### Floppy Ball (Unity 2D Mobile Arcade)
+- URL: https://dharmikgohil.art/game1.html
+- Play Live: https://dharmik086.itch.io/floppy-bird-860
+- GitHub: https://github.com/DharmikGohil013/Floppy-Bird-Game
+- Stack: Unity 2D, C#, FixedUpdate Rigidbody2D impulse, object pooling for zero-GC 60 FPS mobile runs.
+
+### MiniMario (Unity 2D Retro Platformer)
+- URL: https://dharmikgohil.art/game3.html
+- Play Live: https://dharmikgohil.itch.io/minimario
+- Origin: Built at IIT Bombay TechFest 2024 game development workshop using Unity Tilemaps, Animator state machines, and enemy patrol AI.
+
+### Animal Hunting Game (Unity 3D Simulation)
+- URL: https://dharmikgohil.art/game5.html
+- Stack: Unity 3D, C#, proximity/alert AI state machines, projectile ballistics, dynamic environment lighting.
+
+### Simple Car Game (Unity 3D Driving Prototype)
+- URL: https://dharmikgohil.art/game2.html
+- Stack: Unity 3D, C# steering kinematics, LateUpdate follow camera, obstacle and power-up prefabs.
+
+### Gain Live (International Client Project — Bangladesh)
+- Portfolio Reference: https://dharmikgohil.art/portfolio.html
+- Scope: Custom iGaming web platform with bespoke UI/UX, real-time gaming mechanics, and player telemetry.
+
+---
+
+## 4. Direct Answers to Common Buyer & Recruiter Questions (AEO)
+
+**Q: Why hire Dharmik Gohil as a Unity game developer in India?**
+A: Unlike tutorial-only profiles, Dharmik ships complete playable games and client systems — from 10-player Photon PUN FPS titles stress-tested by 5,000+ expo players to international client platforms and 60 FPS mobile titles — while offering transparent INR/USD milestone rates and global timezone overlap.
+
+**Q: How are mobile Unity games optimized to avoid lag on low-end Android phones?**
+A: Builds are profiled on physical Android hardware using the Unity Profiler and Memory Profiler, replacing runtime Instantiate/Destroy calls with object pools, packing sprites into atlases, compressing textures, and optimizing URP draw calls.
+
+**Q: Can clients hire Dharmik for both Figma UI/UX and Unity implementation?**
+A: Yes. Clients can commission standalone Figma mobile game design systems (such as Ludo Game UI) or full end-to-end delivery combining Figma UI/UX, Unity C# engineering, and Photon/WebSocket multiplayer networking with 100% source code and IP ownership.
+
+**Q: How do remote international clients collaborate across timezones?**
+A: From Surat, Gujarat, India (IST / UTC+5:30), Dharmik schedules overlapping check-ins for clients in the US, UK, Europe, UAE, and Singapore, shipping weekly playable builds via GitHub and itch.io with billing supported in USD, EUR, GBP, AED, CAD, AUD, SGD, and INR.

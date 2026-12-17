@@ -185,42 +185,95 @@
       <image:license>https://dharmikgohil.art/contact.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/dharmik-gohil-floppy-ball-mobile-game.png</image:loc>
-      <image:caption>Dharmik Gohil Floppy Ball Mobile Game - Unity Game Development Project by Dharmik Gohil</image:caption>
-      <image:title>Floppy Ball Game by Dharmik Gohil</image:title>
+      <image:loc>https://dharmikgohil.art/assets/img/masonry-portfolio/dharmik-gohil-floppy-ball-mobile-game.png</image:loc>
+      <image:caption>Floppy Ball - Unity 2D mobile arcade physics game by Dharmik Gohil</image:caption>
+      <image:title>Floppy Ball Unity 2D Mobile Game by Dharmik Gohil</image:title>
       <image:geo_location>Surat, Gujarat, India</image:geo_location>
       <image:license>https://dharmikgohil.art/contact.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/dharmik-gohil-animal-kill-game-project.png</image:loc>
-      <image:caption>Dharmik Gohil Animal Kill Game - Unity Game Development Portfolio Project</image:caption>
-      <image:title>Animal Kill Game by Dharmik Gohil</image:title>
+      <image:loc>https://dharmikgohil.art/assets/img/masonry-portfolio/dharmik-gohil-animal-kill-game-project.png</image:loc>
+      <image:caption>Animal Hunting Game - Unity 3D wildlife simulation project by Dharmik Gohil</image:caption>
+      <image:title>Animal Hunting Game Unity 3D Project by Dharmik Gohil</image:title>
       <image:geo_location>Surat, Gujarat, India</image:geo_location>
       <image:license>https://dharmikgohil.art/contact.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/dharmik-gohil-mario-clone-game-project.png</image:loc>
-      <image:caption>Dharmik Gohil Mario Clone Game - Unity Mobile and PC Game Development Project</image:caption>
-      <image:title>Mario Clone Game by Dharmik Gohil</image:title>
+      <image:loc>https://dharmikgohil.art/assets/img/masonry-portfolio/dharmik-gohil-mario-clone-game-project.png</image:loc>
+      <image:caption>MiniMario - Unity 2D retro platformer game built at IIT Bombay workshop by Dharmik Gohil</image:caption>
+      <image:title>MiniMario Unity 2D Platformer by Dharmik Gohil</image:title>
+      <image:geo_location>Surat, Gujarat, India</image:geo_location>
+      <image:license>https://dharmikgohil.art/contact.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://dharmikgohil.art/assets/img/portfolio/mavericks-battleground-thumbnail.jpg</image:loc>
+      <image:caption>Mavericks Battlegrounds - Unity 6 multiplayer 3D FPS battle arena with Photon PUN by Dharmik Gohil</image:caption>
+      <image:title>Mavericks Battlegrounds Unity Multiplayer FPS</image:title>
+      <image:geo_location>Surat, Gujarat, India</image:geo_location>
+      <image:license>https://dharmikgohil.art/contact.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://dharmikgohil.art/assets/img/portfolio/ludo-game-ui-cover.webp</image:loc>
+      <image:caption>Ludo Game UI - Freelance mobile multiplayer board game UI/UX design in Figma by Dharmik Gohil</image:caption>
+      <image:title>Ludo Game UI Figma Design System</image:title>
+      <image:geo_location>Surat, Gujarat, India</image:geo_location>
+      <image:license>https://dharmikgohil.art/contact.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://dharmikgohil.art/assets/img/portfolio/hookshot-cover.webp</image:loc>
+      <image:caption>Hook Shot - Unity 2D mobile grappling hook physics game by Dharmik Gohil</image:caption>
+      <image:title>Hook Shot Mobile Grappling Game</image:title>
+      <image:geo_location>Surat, Gujarat, India</image:geo_location>
+      <image:license>https://dharmikgohil.art/contact.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://dharmikgohil.art/assets/img/portfolio/just-divide-cover.webp</image:loc>
+      <image:caption>Just Divide - Unity 2D educational math puzzle mobile game by Dharmik Gohil</image:caption>
+      <image:title>Just Divide Math Puzzle Game</image:title>
       <image:geo_location>Surat, Gujarat, India</image:geo_location>
       <image:license>https://dharmikgohil.art/contact.html</image:license>
     </image:image>
   </url>
 
-  <!-- Resume Page -->
+  <!-- Game Detail Pages -->
   <url>
-    <loc>https://dharmikgohil.art/resume.html</loc>
+    <loc>https://dharmikgohil.art/game4.html</loc>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/dharmik-profile-photo-2026.jpg</image:loc>
-      <image:caption>Dharmik Gohil Resume Photo - Professional Game Developer from CHARUSAT University, Surat Gujarat India</image:caption>
-      <image:title>Dharmik Gohil Resume - Professional Photo</image:title>
+      <image:loc>https://dharmikgohil.art/assets/img/mavericks-gameplay-1.png</image:loc>
+      <image:caption>Mavericks Battlegrounds multiplayer firefight gameplay built with Unity 6 and Photon PUN</image:caption>
+      <image:title>Mavericks Battlegrounds Gameplay Screenshot</image:title>
       <image:geo_location>Surat, Gujarat, India</image:geo_location>
       <image:license>https://dharmikgohil.art/contact.html</image:license>
     </image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.art/ludo-game-ui.html</loc>
+    <image:image>
+      <image:loc>https://dharmikgohil.art/assets/img/portfolio/ludo-game-ui-cover.webp</image:loc>
+      <image:caption>Ludo Game UI interactive Figma prototype and mobile multiplayer design system</image:caption>
+      <image:title>Ludo Game UI Mobile Design System</image:title>
+      <image:geo_location>Surat, Gujarat, India</image:geo_location>
+      <image:license>https://dharmikgohil.art/contact.html</image:license>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.art/mb-the-pack-unites.html</loc>
+    <image:image>
+      <image:loc>https://dharmikgohil.art/assets/img/mb-pack-unites.jpg</image:loc>
+      <image:caption>Mavericks Battleground 2.0 The Pack Unites tactical multiplayer AI game key art</image:caption>
+      <image:title>Mavericks Battleground 2.0 The Pack Unites</image:title>
+      <image:geo_location>Surat, Gujarat, India</image:geo_location>
+      <image:license>https://dharmikgohil.art/contact.html</image:license>
+    </image:image>
+  </url>
+
+  <!-- About Page Photo Archive -->
+  <url>
+    <loc>https://dharmikgohil.art/about.html</loc>
     <image:image>
       <image:loc>https://dharmikgohil.art/assets/img/dharmik-gohil-latest-photo-february-2026.jpeg</image:loc>
-      <image:caption>Dharmik Gohil Latest Photo 2026 - Professional Resume and Career Profile of Game Developer and Unity Expert</image:caption>
-      <image:title>Dharmik Gohil Latest Photo - Resume</image:title>
+      <image:caption>Dharmik Gohil Latest Photo 2026 - Unity Game Developer and XR Engineer from CHARUSAT University, Surat Gujarat India</image:caption>
+      <image:title>Dharmik Gohil Latest Photo 2026</image:title>
       <image:geo_location>Surat, Gujarat, India</image:geo_location>
       <image:license>https://dharmikgohil.art/contact.html</image:license>
     </image:image>
