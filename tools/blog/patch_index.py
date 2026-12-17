@@ -144,10 +144,10 @@ clients = '''<section id="clients" class="clients section" aria-labelledby="clie
         <p>International client projects &amp; enterprise partnerships</p>
       </div>
       <article class="client-feature" data-reveal>
-        <div class="client-logo"><img src="assets/img/clients/gain-live-logo.png" alt="Gain Live Bangladesh client logo" width="1024" height="1024" loading="lazy"></div>
+        <div class="client-logo"><img src="assets/img/clients/gain-live-logo-160.webp" alt="Gain Live Bangladesh client logo" width="1024" height="1024" loading="lazy"></div>
         <div class="client-body">
           <span class="client-badge">🇧🇩 International client &middot; Bangladesh</span>
-          <h3>Gain Live</h3>
+          <h3>Client Spotlight: Gain Live</h3>
           <p class="client-tagline">&ldquo;Play smart. Win big.&rdquo;</p>
           <p>Custom gaming platform engineered for our Bangladesh client. Includes custom UI/UX design, real-time gaming mechanics, player telemetry systems, and responsive cross-device optimization.</p>
           <div class="d-flex flex-wrap gap-2">
@@ -158,12 +158,36 @@ clients = '''<section id="clients" class="clients section" aria-labelledby="clie
           <p class="client-cta"><a href="contact.html" class="cta-link">Start a similar project <span class="arrow">&rarr;</span></a></p>
         </div>
       </article>
+
+      <!-- Client Feature 2: Ludo Game UI (Freelance Client Work) -->
+      <article class="client-feature" data-reveal style="margin-top: 2rem;">
+        <div class="client-logo" style="background: #0b1120;">
+          <img src="assets/img/portfolio/ludo-game-ui-cover.webp" alt="Ludo Game UI freelance showcase cover" width="800" height="450" loading="lazy" style="max-height: 180px; max-width: 90%; border-radius: 6px; box-shadow: 0 4px 16px rgba(0,0,0,0.5); object-fit: contain;">
+        </div>
+        <div class="client-body">
+          <span class="client-badge">🎨 Freelance Client Work &middot; Mobile Game UI/UX</span>
+          <h3>Client Spotlight: Ludo Game UI</h3>
+          <p class="client-tagline">&ldquo;Modern Multiplayer Board Design System&rdquo;</p>
+          <p>End-to-end mobile game UI/UX architecture designed in Figma for an interactive multiplayer Ludo experience. Featuring color-coded board quadrants, 3D dice physics HUD, coin staking lobby, player profile progression, and developer-ready handoff components.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="skill-tag solid">FIGMA DESIGN SYSTEM</span>
+            <span class="skill-tag hollow">MOBILE GAME UI</span>
+            <span class="skill-tag red-border">INTERACTIVE EMBED</span>
+          </div>
+          <p class="client-cta">
+            <a href="ludo-game-ui.html" class="cta-link">Explore Interactive Showcase <span class="arrow">&rarr;</span></a>
+            <span style="display: inline-block; margin-left: 1.5rem;">
+              <a href="https://www.figma.com/design/1riYFqAteXL5Zz4OncxwdS/Ludo-Game-Ui?node-id=0-1&m=dev&t=D2U2XI2rwMpYMC00-1" target="_blank" rel="noopener noreferrer" class="cta-link" style="opacity: 0.85;"><i class="bi bi-box-arrow-up-right"></i> Open in Figma</a>
+            </span>
+          </p>
+        </div>
+      </article>
     </section>'''
 html = swap(html, 'clients', clients, r'<section id="clients".*?</section>')
 
 gain = '''<div class="portfolio-item filter-client filter-product filter-app3d filter-appmobile filter-app work-card work-card--client" style="cursor: default;">
             <div class="work-card-image work-card-image--logo">
-              <img src="assets/img/clients/gain-live-logo.png" alt="Gain Live Bangladesh client project logo" loading="lazy" width="1024" height="1024">
+              <img src="assets/img/clients/gain-live-logo-160.webp" alt="Gain Live Bangladesh client project logo" loading="lazy" width="1024" height="1024">
               <span class="work-number">CLIENT</span>
             </div>
             <div class="work-card-content">

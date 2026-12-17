@@ -25,17 +25,37 @@ META = {
         "Contact Dharmik Gohil | Hire a Unity Game Developer",
         "Contact Dharmik Gohil about Unity game development, multiplayer, XR, or full-stack projects. Based in Surat, India and open to remote work.",
     ),
+    "game1.html": (
+        "Floppy Ball | Unity 2D Mobile Arcade Game | Dharmik Gohil",
+        "Play Floppy Ball, a 60 FPS Unity 2D mobile arcade physics game built with C# Rigidbody2D and object pooling by Dharmik Gohil.",
+    ),
+    "game2.html": (
+        "Simple Car Game | Unity 3D Driving Prototype | Dharmik Gohil",
+        "Explore Simple Car Game, a Unity 3D arcade driving prototype with obstacle avoidance, power-ups, and responsive C# physics controls.",
+    ),
     "game3.html": (
-        "Memory Master | Unity Brain Training Game",
-        "Play Memory Master, a Unity brain-training game by Dharmik Gohil. Test memory and focus through interactive matching challenges.",
+        "MiniMario | Unity 2D Platformer Game | Dharmik Gohil",
+        "Play MiniMario, a classic Unity 2D retro platformer built at an IIT Bombay workshop featuring tilemaps, enemy AI, and collectible levels.",
     ),
     "game4.html": (
-        "Mavericks Battlegrounds | Unity Multiplayer Game",
-        "Explore Mavericks Battlegrounds, a Unity multiplayer game built with Photon PUN and showcased at CHARUSAT Expo 3.0.",
+        "Mavericks Battlegrounds | Unity 6 Multiplayer FPS | Dharmik Gohil",
+        "Explore Mavericks Battlegrounds, a 10-player Unity 6 multiplayer FPS built with Photon PUN and showcased to 5,000+ visitors at CHARUSAT Expo 3.0.",
     ),
     "game5.html": (
-        "Action Blitz | Unity 3D Mobile Action Game",
-        "Play Action Blitz, a 3D mobile action game made with Unity by Dharmik Gohil. Explore its combat, power-ups, and gameplay.",
+        "Animal Hunting Game | Unity 3D Wildlife Simulation | Dharmik Gohil",
+        "Explore Animal Hunting Game, a Unity 3D wildlife hunting simulation with NavMesh animal AI behaviors, dynamic weather, and ballistic physics.",
+    ),
+    "game6.html": (
+        "Hook Shot | Unity 2D Mobile Grappling Game | Dharmik Gohil",
+        "Play Hook Shot, a fast-paced Unity 2D mobile grappling hook physics game with intuitive touch swing controls built by Dharmik Gohil.",
+    ),
+    "ludo-game-ui.html": (
+        "Ludo Game UI | Mobile Game UI/UX Design in Figma | Dharmik Gohil",
+        "Explore Ludo Game UI, a freelance mobile multiplayer board game UI/UX design system and interactive Figma prototype for iOS, Android, and Unity.",
+    ),
+    "mb-the-pack-unites.html": (
+        "Mavericks Battleground 2.0: The Pack Unites | Tactical AI Game",
+        "Discover Mavericks Battleground 2.0: The Pack Unites, a Unity tactical 5v5 multiplayer shooter with AI squads, aerial vehicles, and dynamic weather.",
     ),
     "logo.html": (
         "Game UI & Logo Design | Dharmik Gohil Portfolio",
@@ -46,8 +66,8 @@ META = {
         "Explore Unity 2D and 3D games, multiplayer projects, XR experiences, and client work by Dharmik Gohil, a Unity game developer in India.",
     ),
     "services.html": (
-        "Unity Game Development Services | Dharmik Gohil",
-        "Hire Dharmik Gohil for Unity game development, multiplayer systems, XR experiences, or full-stack web projects. Based in Surat, India.",
+        "Unity Game Development Services & Pricing | Dharmik Gohil",
+        "Hire Dharmik Gohil for Unity 2D/3D games, Photon multiplayer systems, OpenXR/AR Foundation experiences, Figma game UI/UX, or MERN web projects.",
     ),
     "blog/hackron-hackathon-2025-blinkit-experience.html": (
         "Hackron 2025: Building SafaiNova for Blinkit",

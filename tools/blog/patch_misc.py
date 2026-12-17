@@ -28,8 +28,8 @@ def fenced(name, body, html, anchor):
 # 1. HTML sitemap: topic hubs + every article
 def sitemap_page(html):
     items = lambda rows: ''.join(f'<div class="link-item"><a href="{u}">{t}</a><div class="link-description">{d}</div></div>' for t, u, d in rows)
-    hubs = [(v['name'], f'/blog/topics/{k}.html', v['intro']) for k, v in TOPICS.items()]
-    posts = [(build.EXTRACTED[s]['title'], f'/blog/{s}.html', POSTS[s]['description']) for s in sorted(POSTS, key=lambda s: POSTS[s]['date'], reverse=True)]
+    hubs = [(v['name'], f'blog/topics/{k}.html', v['intro']) for k, v in TOPICS.items()]
+    posts = [(build.EXTRACTED[s]['title'], f'blog/{s}.html', POSTS[s]['description']) for s in sorted(POSTS, key=lambda s: POSTS[s]['date'], reverse=True)]
     body = (f'<div class="section"><h2>Blog Topics</h2><div class="links">{items(hubs)}</div></div>\n'
             f'    <div class="section"><h2>Blog Articles</h2><div class="links">{items(posts)}</div></div>')
     return fenced('blog-sitemap', body, html, '<div class="section">\n      <h2>Featured Projects</h2>')

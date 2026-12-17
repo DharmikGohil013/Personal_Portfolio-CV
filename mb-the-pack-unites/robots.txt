@@ -1,8 +1,4 @@
 User-agent: *
-Disallow:
+Allow: /
 
-# Point to sitemap for fast discovery
-Sitemap: https://dharmikgohil.fun/sitemap.xml
-
-# Crawl-delay not necessary for most modern crawlers; add if you see overload issues:
-# Crawl-delay: 10
+Sitemap: https://dharmikgohil.art/sitemap.xml

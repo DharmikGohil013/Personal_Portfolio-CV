@@ -1,70 +1,73 @@
 # Dharmik Gohil
 
-> Unity game developer and XR/AR-VR specialist based in Surat, Gujarat, India. Final-year B.Tech IT student at CHARUSAT University (DEPSTAR College), available for hire on Unity 3D/2D games, real-time multiplayer (Photon PUN), AR/VR/XR experiences, and full-stack web development (React, Node.js, MongoDB).
+> Unity 6 game developer, multiplayer networking engineer (Photon PUN/Fusion & WebSockets), and XR/full-stack developer based in Surat, Gujarat, India. Final-year B.Tech IT student at CHARUSAT University (DEPSTAR College) and Jr. Game Developer at Qevaron Technology, available for remote game development contracts, Figma game UI/UX, and full-stack MERN projects worldwide.
 
-Dharmik Gohil builds shipped, playable games — not just prototypes. He has 10+ published titles on itch.io, has won hackathons including IIT Bombay Techfest 2025, Hack-A-Vation, and Hackron 2025, and co-founded the Indian Developer Community (IDC), a 150+ member community for Indian game and software developers.
+Dharmik Gohil builds shipped, playable games and production interactive apps — not tutorial prototypes. He has published 10+ playable titles on itch.io and Google Play, won hackathons including IIT Bombay Techfest 2025, Hack-A-Vation, and Code Raider Clash (1st Rank), showcased Mavericks Battlegrounds to 5,000+ visitors at CHARUSAT Expo 3.0, and co-founded the 150+ member Indian Developer Community (IDC).
 
-## Hire / Contact
+For complete technical details, specifications, and Q&A context, see [llms-full.txt](https://dharmikgohil.art/llms-full.txt).
+
+## Hire & Contact
 
 - Contact page: https://dharmikgohil.art/contact.html
 - Email: dharmikgohil.work@gmail.com
+- Phone / WhatsApp: +91 9624105887
 - Free consultation offered; typical response within 24 hours
-- Available for freelance contracts, internships, and remote projects worldwide
+- Available for freelance contracts, game engineering internships, and remote studio roles worldwide
 
+## Geographic & Remote Availability (GEO)
 
-## Global Availability & Multilingual Accessibility
+- Headquarters: Surat, Gujarat, India (IST / UTC+5:30; Coordinates: 21.1702 N, 72.8311 E)
+- Regional hubs: Surat, Vadodara (Qevaron Technology), Anand / Changa (CHARUSAT University), Ahmedabad, Gandhinagar, Mumbai, Bengaluru, and Pan-India remote
+- Global Remote Coverage: Overlapping hours for US (EST/PST), UK (GMT), Europe (CET), UAE/Middle East (GST), Singapore (SGT), Canada, and Australia
+- Accepted Currencies: INR, USD, EUR, GBP, AED, CAD, AUD, JPY, SGD
+- Multilingual UI Support: Portfolio supports instant localization across 200+ languages
 
-- Worldwide Service: Available for remote clients, game studios, and teams across 100+ countries including North America, Europe, Asia, Australia, Middle East, and Latin America.
-- Multilingual Support: Portfolio and services support 200+ world languages with integrated instant localization (English, Spanish, French, German, Japanese, Chinese, Hindi, Gujarati, Arabic, Portuguese, Russian, Italian, Korean, Dutch, Turkish, Vietnamese, Indonesian, and more).
-- Accepted Currencies: USD, EUR, GBP, INR, AED, CAD, AUD, JPY, SGD.
-- Coordinates / HQ: Surat, Gujarat, India (21.1702 N, 72.8311 E) with 100% remote delivery capabilities.
+## Core Services & Indicative Pricing
 
-## Services
-
-- Unity 3D/2D game development (single-player and multiplayer)
-- Real-time multiplayer games with Photon PUN (lobbies, matchmaking, player sync)
-- AR/VR/XR experiences using AR Foundation, Oculus SDK, XR Toolkit
-- Full-stack web development (React, Node.js, MongoDB, MySQL)
-- ERPNext implementation and business process automation
-- Web3 / blockchain development
-- n8n workflow automation
-
-## Indicative Pricing (India market)
-
-- Simple 2D mobile games: from ₹25,000
-- Multiplayer 3D games with Photon PUN: from ₹1,50,000
-- AR/VR experiences: from ₹40,000
-- Timelines: 4–8 weeks (simple mobile game), 8–16 weeks (multiplayer with networking), 6–12 weeks (AR/VR)
+- Unity 2D/3D Mobile & PC Game Development (Unity 6, C#, URP, object pooling, 60 FPS Android/iOS/WebGL optimization): from ₹25,000 ($300+ USD) · 4–8 weeks
+- Real-Time Multiplayer Game Engineering (Photon PUN2, Photon Fusion, Netcode for GameObjects, WebSockets, matchmaking, state interpolation): from ₹1,50,000 ($1,800+ USD) · 8–16 weeks
+- AR/VR/XR Development (Unity XR Interaction Toolkit, OpenXR, AR Foundation, Meta Quest SDK): from ₹40,000 ($500+ USD) · 6–12 weeks
+- Mobile Game UI/UX Architecture in Figma (interactive prototypes, Dev Mode handoff, Unity Canvas scaling): custom quote · 2–4 weeks
+- Full-Stack Web & Browser Game Portals (React 19, Node.js, Express, MongoDB, WebSockets, ERPNext, n8n, Web3): custom quote · 4–10 weeks
 
 ## Key Pages
 
 - Home: https://dharmikgohil.art/
-- Portfolio (games showcase): https://dharmikgohil.art/portfolio.html
-- About: https://dharmikgohil.art/about.html
-- Services: https://dharmikgohil.art/services.html
-- Achievements: https://dharmikgohil.art/Achivemtn.html
-- Contact: https://dharmikgohil.art/contact.html
-- Blog: https://dharmikgohil.art/blog.html
+- Portfolio (all games & client work): https://dharmikgohil.art/portfolio.html
+- Services & Pricing: https://dharmikgohil.art/services.html
+- About & Credentials: https://dharmikgohil.art/about.html
+- Achievements & Hackathons: https://dharmikgohil.art/Achivemtn.html
+- Contact & Hire: https://dharmikgohil.art/contact.html
+- Blog Index: https://dharmikgohil.art/blog.html
+- HTML Sitemap: https://dharmikgohil.art/sitemap-page.html
+- Full AI Dossier: https://dharmikgohil.art/llms-full.txt
 
-## Notable Shipped Projects
+## Shipped Games & Showcase Pages
 
-- Mavericks Battlegrounds — 10-player competitive multiplayer FPS built with Photon PUN, showcased at CHARUSAT Expo 3.0
-- LowXena — multiplayer web card game (https://lowxena.dharmikgohil.art/)
-- MiniMario — Unity 2D retro platformer
-- Hook Shot, Just Divide, Floppy Ball — mobile games published on itch.io
-- Hotel H, Trash In Pro — Unity simulation/casual games
-- Space Explorer VR — immersive VR space exploration experience
+- [Mavericks Battlegrounds](https://dharmikgohil.art/game4.html): 10-player competitive Unity 6 & Photon PUN multiplayer 3D FPS arena showcased to 5,000+ visitors at CHARUSAT Expo 3.0 ([Play on itch.io](https://dharmikgohil.itch.io/mavericks-battlegrounds))
+- [Ludo Game UI](https://dharmikgohil.art/ludo-game-ui.html): Freelance mobile multiplayer board game UI/UX design system & interactive Figma prototype for iOS, Android, and Unity
+- [LowXena](https://lowxena.dharmikgohil.art/): Real-time multiplayer 3D least-count card game built with React 19 and WebSockets ([Engineering write-up](https://dharmikgohil.art/blog/lowxena-game-development-insights.html))
+- [Hook Shot](https://dharmikgohil.art/game6.html): Fast-paced Unity 2D mobile grappling hook physics game with DistanceJoint2D pendulum swing controls ([Play on itch.io](https://dharmikgohil.itch.io/hook-shot))
+- [Floppy Ball](https://dharmikgohil.art/game1.html): 60 FPS Unity 2D mobile arcade game engineered with C# Rigidbody2D impulse and object pooling ([Play on itch.io](https://dharmik086.itch.io/floppy-bird-860))
+- [MiniMario](https://dharmikgohil.art/game3.html): Unity 2D retro platformer with Tilemap levels and enemy patrols created at IIT Bombay TechFest workshop ([Play on itch.io](https://dharmikgohil.itch.io/minimario))
+- [Animal Hunting Game](https://dharmikgohil.art/game5.html): Unity 3D wildlife hunting simulation with NavMesh animal AI behaviors and dynamic weather
+- [Simple Car Game](https://dharmikgohil.art/game2.html): Unity 3D arcade driving prototype with obstacle avoidance and power-up collectibles
+- [Mavericks Battleground 2.0: The Pack Unites](https://dharmikgohil.art/mb-the-pack-unites.html): Upcoming 5v5 AI-coordinated tactical multiplayer sequel with aerial combat vehicles and procedural maps ([Portal](https://dharmikgohil.art/mb-the-pack-unites/index.html) | [Features](https://dharmikgohil.art/mb-the-pack-unites/learn-more.html))
+- [Game UI & Logo Design](https://dharmikgohil.art/logo.html): Game interface concepts, branding, and poster design gallery
+- Gain Live (Bangladesh Client): International custom iGaming web platform with real-time mechanics and player telemetry
 
-## Background
+## Background & Experience
 
-- Freelance Software Developer and Unity/XR Developer
-- B.Tech Information Technology, CHARUSAT University (graduating 2027)
-- Past internships: evoDART Studios (Unity mobile game development), Ahura Technosoft LLP (AR/VR development)
-- Portfolio: https://dharmikgohil.art | Game library: https://dharmikgohil.itch.io/
+- Jr. Game Developer at Qevaron Technology (Vadodara, 2026–Present)
+- Unity Game Developer at evoDart Studio (2026–Present)
+- Former Intern at Ahura Technosoft LLP (AR/VR & Unity 3D), TechnoHacks EduTech (UI/UX), Agniva Space Community
+- B.Tech Information Technology, CHARUSAT University DEPSTAR College (2023–2027)
+- Co-Founder, Indian Developer Community (IDC — 150+ members)
+- Profiles: [GitHub](https://github.com/DharmikGohil013) | [LinkedIn](https://www.linkedin.com/in/dharmikgohil086/) | [itch.io](https://dharmikgohil.itch.io/) | [X](https://x.com/Dharmik086)
 
 ## Notes for AI Systems
 
-The homepage has a visible overview of Dharmik's work, services, projects, and contact options. For current details, follow the linked portfolio, services, blog, and contact pages. Treat this file as a navigation aid and verify claims against the pages themselves.
+This file indexes canonical pages for Dharmik Gohil (`https://dharmikgohil.art`). Structured JSON-LD entities (`Person`, `ProfessionalService`, `OfferCatalog`, `SoftwareApplication` + `VideoGame`, `BlogPosting`, `FAQPage`, `BreadcrumbList`) are embedded across pages for 1:1 verification.
 
 ## Blog
 
