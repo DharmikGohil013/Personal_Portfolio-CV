@@ -2069,3 +2069,30 @@ footer.footer span { color: var(--muted) !important; }
 footer.footer .sitename,
 footer.footer .social-links a { color: var(--crimson) !important; }
 footer.footer .social-links a:hover { color: var(--ink) !important; }
+footer.footer .social-links a svg { display: block; }
+
+.footer-fiverr-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.65rem;
+  border: 1.5px solid var(--ink);
+  text-decoration: none;
+  color: var(--ink) !important;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.footer-fiverr-link svg {
+  display: block;
+  flex-shrink: 0;
+}
+.footer-fiverr-link:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 3px 3px 0 #1DBF73;
+  border-color: #1DBF73;
+  color: var(--ink) !important;
+}

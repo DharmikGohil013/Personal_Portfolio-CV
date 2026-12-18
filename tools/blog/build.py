@@ -189,10 +189,12 @@ def nav_html(prefix, active):
             ('KRISHNA CONSTRUCTION', 'http://krishna.dharmikgohil.art/'), ('WIFI SERVICE', 'https://fkm.vercel.app/')]))
     resume = f'<a href="{prefix}assets/img/Dharmik Gohil Game Desginer.pdf" target="_blank" rel="noopener">RESUME</a>'
     itch = open(os.path.join(HERE, 'itch.svg'), encoding='utf-8').read()
+    fiverr = open(os.path.join(HERE, 'fiverr.svg'), encoding='utf-8').read()
     social = ('<a href="https://github.com/DharmikGohil013" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>'
               '<a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>'
               '<a href="https://x.com/Dharmik086" target="_blank" rel="noopener" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>'
-              '<a href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener" aria-label="Itch.io">' + itch + '</a>')
+              '<a href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener" aria-label="Itch.io">' + itch + '</a>'
+              '<a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener noreferrer" aria-label="Fiverr" title="Hire me on Fiverr">' + fiverr + '</a>')
     drawer = f'''
   <div class="masthead-mobile-drawer" id="mobileDrawer">
     <div class="drawer-header"><div class="drawer-title">THE DHARMIK GOHIL CHRONICLE</div><button class="drawer-close-btn" id="closeDrawerBtn">✕ CLOSE</button></div>
@@ -237,7 +239,8 @@ def link_hub(prefix):
         ('Achievements', 'Achivemtn.html'), ('Blog', 'blog.html'), ('Contact & hire', 'contact.html'), ('HTML sitemap', 'sitemap-page.html')])
     work = ''.join(f'<li><a href="{u}" target="_blank" rel="noopener">{n}</a></li>' for n, u in [
         ('Games on itch.io', 'https://dharmikgohil.itch.io/'), ('LowXena card game', 'https://lowxena.dharmikgohil.art/'),
-        ('GitHub', 'https://github.com/DharmikGohil013'), ('LinkedIn', 'https://www.linkedin.com/in/dharmikgohil086/'), ('X / Twitter', 'https://x.com/Dharmik086')])
+        ('GitHub', 'https://github.com/DharmikGohil013'), ('LinkedIn', 'https://www.linkedin.com/in/dharmikgohil086/'),
+        ('X / Twitter', 'https://x.com/Dharmik086'), ('Fiverr', 'https://www.fiverr.com/s/2pAgZwq')])
     return f'''
   <aside class="link-hub" aria-label="Site directory">
     <div class="link-hub-grid">
@@ -255,6 +258,7 @@ def colophon():
   <footer class="container">
     <div class="colophon-footer">
       <div class="colophon-sig">THE DHARMIK GOHIL CHRONICLE · <span>DESIGNED WITH INK &amp; PAPER</span></div>
+      <a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener noreferrer" class="footer-fiverr-link" aria-label="Hire Dharmik Gohil on Fiverr" title="Hire Dharmik Gohil on Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1DBF73"/><path fill="#ffffff" d="M8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/><circle cx="15.2" cy="7.2" r="1.35" fill="#ffffff"/></svg><span>FIVERR</span></a>
       <div class="colophon-sig text-end">© 2026 DHARMIK GOHIL. ALL RIGHTS RESERVED.</div>
     </div>
   </footer>'''
