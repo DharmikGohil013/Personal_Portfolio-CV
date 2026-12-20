@@ -239,6 +239,8 @@ def link_hub(prefix):
         ('Achievements', 'Achivemtn.html'), ('Blog', 'blog.html'), ('Contact & hire', 'contact.html'), ('HTML sitemap', 'sitemap-page.html')])
     work = ''.join(f'<li><a href="{u}" target="_blank" rel="noopener">{n}</a></li>' for n, u in [
         ('Games on itch.io', 'https://dharmikgohil.itch.io/'), ('LowXena card game', 'https://lowxena.dharmikgohil.art/'),
+        ('Playzy browser games', 'https://www.playzyy.me/'), ('Hewn Craft Studio', 'https://www.hewncraftstudio.tech/'),
+        ('Games on Google Play', 'https://play.google.com/store/apps/dev?id=6416604344960601595'),
         ('GitHub', 'https://github.com/DharmikGohil013'), ('LinkedIn', 'https://www.linkedin.com/in/dharmikgohil086/'),
         ('X / Twitter', 'https://x.com/Dharmik086'), ('Fiverr', 'https://www.fiverr.com/s/2pAgZwq')])
     return f'''
