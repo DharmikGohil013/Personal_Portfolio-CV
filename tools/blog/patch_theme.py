@@ -25,7 +25,7 @@ INDEX_CSS_RE = re.compile(r'href="((?:\.\./)*)index\.css"')
 def block(prefix):
     return (
         '\n  <!-- theme:head -->\n'
-        f'  <script src="{prefix}assets/js/theme.js"></script>\n'
+        f'  <script src="{prefix}assets/js/theme.js?v=20261221.2"></script>\n'
         f'  <link rel="stylesheet" href="{FONT}" media="print" onload="this.media=\'all\'">\n'
         f'  <noscript><link rel="stylesheet" href="{FONT}"></noscript>\n'
         '  <!-- /theme:head -->'

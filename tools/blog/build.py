@@ -317,7 +317,7 @@ def foot_scripts(prefix):
   <script src="{prefix}assets/vendor/glightbox/js/glightbox.min.js" defer></script>
   <script src="{prefix}assets/js/blog-post.js" defer></script>
   <script src="{prefix}assets/js/motion.js" defer></script>
-  <script src="{prefix}assets/js/global-multilingual.js" defer></script>
+  <script src="{prefix}assets/js/global-multilingual.js?v=20261221.2" defer></script>
 </body>
 </html>
 '''
