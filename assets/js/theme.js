@@ -9,7 +9,6 @@
 
   var KEY = 'dg-theme';                       // localStorage key: 'light' | 'dark'
   var root = document.documentElement;
-  var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
   var META_COLOR = { light: '#f4f1ea', dark: '#121110' };
 
   function readStored() {
@@ -18,18 +17,13 @@
   function store(value) {
     try { localStorage.setItem(KEY, value); } catch (e) { /* non-fatal: choice lasts this page only */ }
   }
-  function systemTheme() {
-    return mq && mq.matches ? 'dark' : 'light';
-  }
-
   /**
    * Decide which theme a page should open in.
    * @param {string|null} stored  what localStorage holds (may be null, 'light', 'dark' or junk)
-   * @param {'light'|'dark'} system  what the OS / browser prefers right now
    * @returns {'light'|'dark'}
    */
-  function resolveInitialTheme(stored, system) {
-    // TODO(human)
+  function resolveInitialTheme(stored) {
+    return stored === 'light' ? 'light' : 'dark';
   }
 
   function current() {
@@ -95,7 +89,7 @@
   }
 
   // 1. Before first paint.
-  apply(resolveInitialTheme(readStored(), systemTheme()));
+  apply(resolveInitialTheme(readStored()));
 
   // 2. Once the DOM exists: toggle button + meta[theme-color] (which sits below this script).
   if (document.readyState === 'loading') {
@@ -104,11 +98,8 @@
     mountButton();
   }
 
-  // 3. Follow OS changes and other tabs using the same policy.
-  function reconcile() { apply(resolveInitialTheme(readStored(), systemTheme())); }
-  if (mq) {
-    if (mq.addEventListener) mq.addEventListener('change', reconcile);
-    else if (mq.addListener) mq.addListener(reconcile);
-  }
-  window.addEventListener('storage', function (e) { if (e.key === KEY) reconcile(); });
+  // 3. Respect theme choices from other tabs, without using the OS preference.
+  window.addEventListener('storage', function (e) {
+    if (e.key === KEY || e.key === null) apply(resolveInitialTheme(readStored()));
+  });
 })();
