@@ -2,7 +2,7 @@
 """
 apply_seo_world_languages_geo.py
 Comprehensive Global Multilingual (200+ Languages) and Worldwide GEO SEO Optimizer
-Website: https://dharmikgohil.art
+Website: https://dharmikgohil.xyz
 """
 
 import os
@@ -12,7 +12,7 @@ from pathlib import Path
 from datetime import datetime
 
 WORKSPACE_DIR = Path(__file__).resolve().parent
-DOMAIN = "dharmikgohil.art"
+DOMAIN = "dharmikgohil.xyz"
 BASE_URL = f"https://{DOMAIN}"
 
 with open(WORKSPACE_DIR / 'languages.json', 'r', encoding='utf-8') as f:
@@ -244,12 +244,12 @@ def update_sitemap():
         "en", "es", "fr", "de", "ja", "zh-CN", "hi", "gu", "ar", "pt", "ru",
         "it", "ko", "nl", "tr", "vi", "id", "pl", "sv", "uk", "bn", "pa", "mr", "ta", "te"
     ]
-    xhtml_links = ['    <xhtml:link rel="alternate" hreflang="x-default" href="https://dharmikgohil.art/"/>']
+    xhtml_links = ['    <xhtml:link rel="alternate" hreflang="x-default" href="https://dharmikgohil.xyz/"/>']
     for l in top_langs_for_sitemap:
         if l == 'en':
-            xhtml_links.append(f'    <xhtml:link rel="alternate" hreflang="en" href="https://dharmikgohil.art/"/>')
+            xhtml_links.append(f'    <xhtml:link rel="alternate" hreflang="en" href="https://dharmikgohil.xyz/"/>')
         else:
-            xhtml_links.append(f'    <xhtml:link rel="alternate" hreflang="{l}" href="https://dharmikgohil.art/?lang={l}"/>')
+            xhtml_links.append(f'    <xhtml:link rel="alternate" hreflang="{l}" href="https://dharmikgohil.xyz/?lang={l}"/>')
     
     xhtml_block = '\n'.join(xhtml_links)
 

@@ -7,17 +7,17 @@
   
   <!-- Homepage - Primary SEO Target: dharmik, dharmikgohil, game developer -->
   <url>
-    <loc>https://dharmikgohil.art/</loc>
+    <loc>https://dharmikgohil.xyz/</loc>
     <lastmod>2026-02-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/dharmik-profile-photo-2026.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg</image:loc>
       <image:title>Dharmik Gohil - India's #1 Elite Game Developer Professional Photo 2026 | Unity XR Virtuoso | Metaverse Architect</image:title>
       <image:caption>Professional photograph of Dharmik Gohil - India's Award-Winning Game Developer, Unity XR Expert, Metaverse Architect from CHARUSAT University, Gujarat, India. Specialist in VR/AR development, mobile games, multiplayer systems, and cutting-edge metaverse solutions</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/dharmik-gohil-professional-headshot-photo.png</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-gohil-professional-headshot-photo.png</image:loc>
       <image:title>Dharmik Gohil Professional Game Developer Unity XR Specialist Portfolio</image:title>
       <image:caption>Expert Game Developer Dharmik Gohil from CHARUSAT University specializing in Unity XR development mobile games VR AR</image:caption>
     </image:image>
@@ -25,7 +25,7 @@
   
   <!-- About Page - Target: dharmik gohil, CHARUSAT University, DEPSTAR College -->
   <url>
-    <loc>https://dharmikgohil.art/about.html</loc>
+    <loc>https://dharmikgohil.xyz/about.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -33,7 +33,7 @@
   
   <!-- Portfolio Page - Target: game developer portfolio, unity projects -->
   <url>
-    <loc>https://dharmikgohil.art/portfolio.html</loc>
+    <loc>https://dharmikgohil.xyz/portfolio.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
@@ -41,7 +41,7 @@
   
   <!-- Services/Abilities Page -->
   <url>
-    <loc>https://dharmikgohil.art/services.html</loc>
+    <loc>https://dharmikgohil.xyz/services.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -49,7 +49,7 @@
   
   <!-- Resume Page -->
   <url>
-    <loc>https://dharmikgohil.art/resume.html</loc>
+    <loc>https://dharmikgohil.xyz/resume.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -57,7 +57,7 @@
   
   <!-- Contact Page -->
   <url>
-    <loc>https://dharmikgohil.art/contact.html</loc>
+    <loc>https://dharmikgohil.xyz/contact.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -65,7 +65,7 @@
   
   <!-- Achievements Page -->
   <url>
-    <loc>https://dharmikgohil.art/Achivemtn.html</loc>
+    <loc>https://dharmikgohil.xyz/Achivemtn.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -73,7 +73,7 @@
   
   <!-- Blog Main Page -->
   <url>
-    <loc>https://dharmikgohil.art/blog.html</loc>
+    <loc>https://dharmikgohil.xyz/blog.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -81,7 +81,7 @@
   
   <!-- Logo/Design Portfolio -->
   <url>
-    <loc>https://dharmikgohil.art/logo.html</loc>
+    <loc>https://dharmikgohil.xyz/logo.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -89,27 +89,27 @@
   
   <!-- Mavericks Battleground - The Pack Unites (Featured Game) -->
   <url>
-    <loc>https://dharmikgohil.art/mb-the-pack-unites/index.html</loc>
+    <loc>https://dharmikgohil.xyz/mb-the-pack-unites/index.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://dharmikgohil.art/mb-the-pack-unites/assets/images/intro-banner.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/mb-the-pack-unites/assets/images/intro-banner.jpg</image:loc>
       <image:title>Mavericks Battleground The Pack Unites Release Date June 12 2028 AI Powered Tactical Combat Game</image:title>
       <image:caption>Mavericks Battleground The Pack Unites tactical multiplayer shooter with AI powered gameplay flying vehicles releasing June 2028 by Dharmik Gohil</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/mb-the-pack-unites/assets/images/flying-car-1.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/mb-the-pack-unites/assets/images/flying-car-1.jpg</image:loc>
       <image:title>Mavericks Battleground Flying Vehicles Futuristic Aerial Combat Dharmik Gohil Game 2028</image:title>
       <image:caption>Revolutionary flying vehicle combat system aerial warfare mechanics in Mavericks Battleground tactical shooter game developed by Dharmik Gohil Unity developer</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/mb-the-pack-unites/assets/images/flying-car-2.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/mb-the-pack-unites/assets/images/flying-car-2.jpg</image:loc>
       <image:title>Mavericks Battleground Advanced Flight Mechanics Aerial Combat Game Dharmik Gohil</image:title>
       <image:caption>Advanced flying car mechanics aerial dogfight system in Mavericks Battleground 2028 multiplayer game by game developer Dharmik Gohil</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/mb-the-pack-unites/assets/images/city-view.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/mb-the-pack-unites/assets/images/city-view.jpg</image:loc>
       <image:title>Mavericks Battleground Futuristic City Urban Warfare Environment 2028 Dharmik Gohil</image:title>
       <image:caption>Stunning futuristic cityscape environment tactical urban warfare destructible environments in Mavericks Battleground game by Dharmik Gohil professional game developer</image:caption>
     </image:image>
@@ -117,7 +117,7 @@
   
   <!-- Mavericks Battleground - Learn More Page -->
   <url>
-    <loc>https://dharmikgohil.art/mb-the-pack-unites/learn-more.html</loc>
+    <loc>https://dharmikgohil.xyz/mb-the-pack-unites/learn-more.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -125,73 +125,73 @@
   
   <!-- Blog Posts -->
   <url>
-    <loc>https://dharmikgohil.art/blog/lowxena-game-development-insights.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/lowxena-game-development-insights.html</loc>
     <lastmod>2026-05-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/blog/lowxena/cover.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/blog/lowxena/cover.jpg</image:loc>
       <image:title>LOWXENA: Engineering a 3D Multiplayer Card Universe by Dharmik Gohil</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://dharmikgohil.art/blog/mavericks-battlegrounds-game-development-journey.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/mavericks-battlegrounds-game-development-journey.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/unity-game-development-tips.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/unity-game-development-tips.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/getting-started-unity-xr.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/getting-started-unity-xr.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/vr-ar-future-gaming.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/vr-ar-future-gaming.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/mobile-game-optimization.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/mobile-game-optimization.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/game-developer-career-guide.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/game-developer-career-guide.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/iit-bombay-techfest-2024-experience.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/iit-bombay-techfest-2024-experience.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/hackron-hackathon-2025-blinkit-experience.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/hackron-hackathon-2025-blinkit-experience.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/charusat-university-experience.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/charusat-university-experience.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
@@ -199,35 +199,35 @@
   
   <!-- Game Project Pages -->
   <url>
-    <loc>https://dharmikgohil.art/game1.html</loc>
+    <loc>https://dharmikgohil.xyz/game1.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/game2.html</loc>
+    <loc>https://dharmikgohil.xyz/game2.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/game3.html</loc>
+    <loc>https://dharmikgohil.xyz/game3.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/game4.html</loc>
+    <loc>https://dharmikgohil.xyz/game4.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/game5.html</loc>
+    <loc>https://dharmikgohil.xyz/game5.html</loc>
     <lastmod>2026-01-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

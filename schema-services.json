@@ -4,14 +4,14 @@
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://dharmikgohil.art/#person",
+      "@id": "https://dharmikgohil.xyz/#person",
       "name": "Dharmik Gohil",
       "givenName": "Dharmik",
       "familyName": "Gohil",
       "alternateName": ["dharmikgohil", "gohil dharmik", "Dharmik Gohil Developer", "Dharmik Gohil Game Developer", "Dharmik Gohil Unity Developer"],
       "description": "Unity game developer and XR expert available for hire in India. Specialising in multiplayer game development (Photon PUN), AR/VR/XR experiences, full-stack web applications, and blockchain solutions. Final-year B.Tech IT student at CHARUSAT University, Surat, Gujarat.",
-      "url": "https://dharmikgohil.art",
-      "image": "https://dharmikgohil.art/assets/img/dharmik-profile-photo-2026.jpg",
+      "url": "https://dharmikgohil.xyz",
+      "image": "https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg",
       "jobTitle": "Game Developer & Unity Expert",
       "knowsAbout": [
         "Unity 3D Game Development", "Unity 2D Game Development", "C# Programming",
@@ -53,7 +53,7 @@
         "https://www.linkedin.com/in/dharmikgohil086/",
         "https://x.com/Dharmik086",
         "https://dharmikgohil.itch.io",
-        "https://dharmikgohil.art"
+        "https://dharmikgohil.xyz"
       ],
       "award": [
         "IIT Bombay Techfest 2025 Winner",
@@ -73,12 +73,12 @@
     },
     {
       "@type": "ProfessionalService",
-      "@id": "https://dharmikgohil.art/#service",
+      "@id": "https://dharmikgohil.xyz/#service",
       "name": "Dharmik Gohil — Game Developer",
       "description": "Professional game development and full-stack web development services by Dharmik Gohil. Specialising in Unity 3D/2D, multiplayer games with Photon PUN, AR/VR/XR experiences, and modern web applications.",
-      "url": "https://dharmikgohil.art/services.html",
-      "image": "https://dharmikgohil.art/assets/img/dharmik-profile-photo-2026.jpg",
-      "provider": {"@id": "https://dharmikgohil.art/#person"},
+      "url": "https://dharmikgohil.xyz/services.html",
+      "image": "https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg",
+      "provider": {"@id": "https://dharmikgohil.xyz/#person"},
       "areaServed": [
         {"@type": "City", "name": "Surat"},
         {"@type": "State", "name": "Gujarat"},
@@ -180,14 +180,14 @@
     },
     {
       "@type": "FAQPage",
-      "@id": "https://dharmikgohil.art/#faq",
+      "@id": "https://dharmikgohil.xyz/#faq",
       "mainEntity": [
         {
           "@type": "Question",
           "name": "How to hire a Unity game developer in India?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can hire Dharmik Gohil, a Unity game developer based in Surat, Gujarat, India, by visiting dharmikgohil.art/contact.html or emailing dharmikgohil.work@gmail.com. He offers Unity 3D/2D game development, multiplayer systems (Photon PUN), AR/VR/XR experiences, and full-stack web development for clients in India and worldwide."
+            "text": "You can hire Dharmik Gohil, a Unity game developer based in Surat, Gujarat, India, by visiting dharmikgohil.xyz/contact.html or emailing dharmikgohil.work@gmail.com. He offers Unity 3D/2D game development, multiplayer systems (Photon PUN), AR/VR/XR experiences, and full-stack web development for clients in India and worldwide."
           }
         },
         {
@@ -243,23 +243,23 @@
           "name": "How can I contact Dharmik Gohil for game development work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can reach Dharmik Gohil via email at dharmikgohil.work@gmail.com, phone at +91 9624105887, or through the contact form at dharmikgohil.art/contact.html. He typically responds within 24 hours and offers free initial consultations for new projects."
+            "text": "You can reach Dharmik Gohil via email at dharmikgohil.work@gmail.com, phone at +91 9624105887, or through the contact form at dharmikgohil.xyz/contact.html. He typically responds within 24 hours and offers free initial consultations for new projects."
           }
         }
       ]
     },
     {
       "@type": "WebSite",
-      "@id": "https://dharmikgohil.art/#website",
-      "url": "https://dharmikgohil.art",
+      "@id": "https://dharmikgohil.xyz/#website",
+      "url": "https://dharmikgohil.xyz",
       "name": "Dharmik Gohil — Hire Game Developer India | Unity & XR Expert",
       "description": "Portfolio and services of Dharmik Gohil, Unity game developer and XR expert available for hire in India. Multiplayer games, AR/VR/XR, full-stack web development.",
-      "publisher": {"@id": "https://dharmikgohil.art/#person"},
+      "publisher": {"@id": "https://dharmikgohil.xyz/#person"},
       "potentialAction": {
         "@type": "SearchAction",
         "target": {
           "@type": "EntryPoint",
-          "urlTemplate": "https://dharmikgohil.art/?s={search_term_string}"
+          "urlTemplate": "https://dharmikgohil.xyz/?s={search_term_string}"
         },
         "query-input": "required name=search_term_string"
       },
@@ -267,15 +267,15 @@
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://dharmikgohil.art/#breadcrumb",
+      "@id": "https://dharmikgohil.xyz/#breadcrumb",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dharmikgohil.art/"},
-        {"@type": "ListItem", "position": 2, "name": "About", "item": "https://dharmikgohil.art/about.html"},
-        {"@type": "ListItem", "position": 3, "name": "Portfolio", "item": "https://dharmikgohil.art/portfolio.html"},
-        {"@type": "ListItem", "position": 4, "name": "Services", "item": "https://dharmikgohil.art/services.html"},
-        {"@type": "ListItem", "position": 5, "name": "Blog", "item": "https://dharmikgohil.art/blog.html"},
-        {"@type": "ListItem", "position": 6, "name": "Contact", "item": "https://dharmikgohil.art/contact.html"},
-        {"@type": "ListItem", "position": 7, "name": "Resume", "item": "https://dharmikgohil.art/resume.html"}
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dharmikgohil.xyz/"},
+        {"@type": "ListItem", "position": 2, "name": "About", "item": "https://dharmikgohil.xyz/about.html"},
+        {"@type": "ListItem", "position": 3, "name": "Portfolio", "item": "https://dharmikgohil.xyz/portfolio.html"},
+        {"@type": "ListItem", "position": 4, "name": "Services", "item": "https://dharmikgohil.xyz/services.html"},
+        {"@type": "ListItem", "position": 5, "name": "Blog", "item": "https://dharmikgohil.xyz/blog.html"},
+        {"@type": "ListItem", "position": 6, "name": "Contact", "item": "https://dharmikgohil.xyz/contact.html"},
+        {"@type": "ListItem", "position": 7, "name": "Resume", "item": "https://dharmikgohil.xyz/resume.html"}
       ]
     }
   ]
