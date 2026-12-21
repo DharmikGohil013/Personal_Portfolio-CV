@@ -9,7 +9,7 @@ from urllib.parse import urlparse, unquote
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = 'https://dharmikgohil.art'
+SITE = 'https://dharmikgohil.xyz'
 NS = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
 LD = re.compile(r'<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>.*?</script>', re.S | re.I)
 

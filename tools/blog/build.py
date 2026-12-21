@@ -119,7 +119,7 @@ def process_fragment(slug, raw, meta):
 
     # outbound links
     for a in soup.find_all('a', href=True):
-        if a['href'].startswith('http') and 'dharmikgohil.art' not in a['href']:
+        if a['href'].startswith('http') and 'dharmikgohil.xyz' not in a['href']:
             a['rel'] = 'noopener'
             a['target'] = '_blank'
         if a['href'].startswith('//'):
@@ -185,7 +185,7 @@ def nav_html(prefix, active):
     live = (f'<a href="{prefix}assets/Fit Sync.apk" download>FITSYNC APP (APK)</a>' + ''.join(
         f'<a href="{u}" target="_blank" rel="noopener">{n}</a>' for n, u in [
             ('ACTIFY', 'https://actify.dharmikgohil.art/'), ('LEARN LINK', 'https://learnlink.dharmikgohil.art'),
-            ('GDGS GAMES', 'http://gdgs.dharmikgohil.art/'), ('FLIPKART CLONE', 'http://flipcart.dharmikgohil.art/'),
+            ('GDGS GAMES', 'https://www.playzyy.me/'), ('FLIPKART CLONE', 'http://flipcart.dharmikgohil.art/'),
             ('KRISHNA CONSTRUCTION', 'http://krishna.dharmikgohil.art/'), ('WIFI SERVICE', 'https://fkm.vercel.app/')]))
     resume = f'<a href="{prefix}assets/img/Dharmik Gohil Game Desginer.pdf" target="_blank" rel="noopener">RESUME</a>'
     itch = open(os.path.join(HERE, 'itch.svg'), encoding='utf-8').read()
@@ -306,8 +306,8 @@ def head_common(prefix, title, description, canonical, og_image, og_type, extra_
   <link rel="stylesheet" href="{prefix}assets/css/motion.css">
   <meta name="google-adsense-account" content="ca-pub-4658801537271443">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4658801537271443" crossorigin="anonymous"></script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GE7F8SZSJ9"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-GE7F8SZSJ9');</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KHJXN2DGEE"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-KHJXN2DGEE');</script>
   {schema}
 </head>'''
 
@@ -580,7 +580,7 @@ def update_llms():
     path = os.path.join(ROOT, 'llms.txt')
     txt = open(path, encoding='utf-8').read()
     start = txt.find('## Blog')
-    section = '## Blog\n\n- Blog index: https://dharmikgohil.art/blog.html\n' + ''.join(
+    section = '## Blog\n\n- Blog index: https://dharmikgohil.xyz/blog.html\n' + ''.join(
         f'- {v["name"]} (topic hub): {topic_url(k)}\n' for k, v in TOPICS.items()) + '\n### Articles\n\n' + ''.join(
         f'- [{EXTRACTED[s]["title"]}]({post_url(s)}): {POSTS[s]["description"]}\n' for s in sorted(POSTS, key=lambda s: POSTS[s]['date'], reverse=True)) + '\n'
     if start >= 0:

@@ -33,7 +33,7 @@ with open('blog/charusat-expo-3-mavericks-battlegrounds-showcase.html', 'r', enc
     b = f.read()
 
 blog_checks = [
-    'hreflang="x-default" href="https://dharmikgohil.art/blog/charusat-expo-3-mavericks-battlegrounds-showcase.html"',
+    'hreflang="x-default" href="https://dharmikgohil.xyz/blog/charusat-expo-3-mavericks-battlegrounds-showcase.html"',
     '../assets/css/global-multilingual.css',
     '../assets/js/global-multilingual.js'
 ]

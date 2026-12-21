@@ -34,4 +34,4 @@ Disallow: /*.py$
 Disallow: /*.md$
 Disallow: /protected-access.html
 
-Sitemap: https://dharmikgohil.art/sitemap.xml
+Sitemap: https://dharmikgohil.xyz/sitemap.xml

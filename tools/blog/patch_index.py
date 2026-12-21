@@ -41,7 +41,7 @@ head_block = '''<script>(function(d){if(!matchMedia('(prefers-reduced-motion: re
   <noscript><style>[data-reveal],[data-kinetic]{opacity:1!important;transform:none!important;clip-path:none!important}</style></noscript>
   <link rel="stylesheet" href="assets/css/blog-post.css">
   <link rel="stylesheet" href="assets/css/motion.css">
-  <link rel="alternate" type="application/rss+xml" title="Dharmik Gohil – Blog" href="https://dharmikgohil.art/feed.xml">'''
+  <link rel="alternate" type="application/rss+xml" title="Dharmik Gohil – Blog" href="https://dharmikgohil.xyz/feed.xml">'''
 html = put(html, 'head', head_block, r'</head>', 'before')
 
 # hero headline: kinetic type

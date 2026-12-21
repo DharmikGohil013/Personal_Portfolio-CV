@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dharmikgohil.art/sitemap.xml
+Sitemap: https://dharmikgohil.xyz/sitemap.xml
