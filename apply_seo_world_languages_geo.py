@@ -171,7 +171,7 @@ def process_html_file(file_path):
     content = re.sub(r'<!-- =+\s*-->\s*<!-- MULTILINGUAL KEYWORDS FOR GLOBAL ORGANIC DISCOVERY.*?<!-- =+\s*-->', '', content, flags=re.DOTALL)
     content = re.sub(r'<!-- =+\s*-->\s*<!-- SCHEMA\.ORG 200\+ LANGUAGES.*?<!-- =+\s*-->\s*<script type="application/ld\+json">.*?</script>', '', content, flags=re.DOTALL)
     content = re.sub(r'<link rel="stylesheet" href="[^"]*global-multilingual\.css"[^>]*>', '', content)
-    content = re.sub(r'<script src="[^"]*global-multilingual\.js"[^>]*></script>', '', content)
+    content = re.sub(r'<script src="[^"]*global-multilingual\.js(?:\?[^"\s]*)?"[^>]*></script>', '', content)
 
     hreflang_block = build_hreflang_block(canonical_url)
     geo_block = build_geo_block()
@@ -180,7 +180,7 @@ def process_html_file(file_path):
     schema_block = build_schema_geo_multilingual_block(canonical_url)
 
     css_link = f'  <link rel="stylesheet" href="{asset_prefix}assets/css/global-multilingual.css">'
-    js_script = f'  <script src="{asset_prefix}assets/js/global-multilingual.js" defer></script>'
+    js_script = f'  <script src="{asset_prefix}assets/js/global-multilingual.js?v=20261221.2" defer></script>'
 
     combined_head_block = f"""
 {hreflang_block}
