@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dharmik-portfolio-cache-v3';
+const CACHE_NAME = 'dharmik-portfolio-cache-v4';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
