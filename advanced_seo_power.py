@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Advanced SEO Power Script for dharmikgohil.art
+Advanced SEO Power Script for dharmikgohil.xyz
 Adds cutting-edge SEO features to maximize search engine visibility
 """
 
@@ -9,7 +9,7 @@ import re
 from pathlib import Path
 from datetime import datetime
 
-DOMAIN = "dharmikgohil.art"
+DOMAIN = "dharmikgohil.xyz"
 WORKSPACE_PATH = Path(__file__).parent
 
 def add_advanced_schema_markup():
@@ -192,10 +192,10 @@ def add_language_alternates(html_content):
     
     hreflang = '''
   <!-- Language Alternates for International SEO -->
-  <link rel="alternate" hreflang="en" href="https://dharmikgohil.art/">
-  <link rel="alternate" hreflang="en-IN" href="https://dharmikgohil.art/">
-  <link rel="alternate" hreflang="en-US" href="https://dharmikgohil.art/">
-  <link rel="alternate" hreflang="x-default" href="https://dharmikgohil.art/">'''
+  <link rel="alternate" hreflang="en" href="https://dharmikgohil.xyz/">
+  <link rel="alternate" hreflang="en-IN" href="https://dharmikgohil.xyz/">
+  <link rel="alternate" hreflang="en-US" href="https://dharmikgohil.xyz/">
+  <link rel="alternate" hreflang="x-default" href="https://dharmikgohil.xyz/">'''
     
     return hreflang
 

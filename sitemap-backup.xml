@@ -14,32 +14,32 @@
   
   <!-- HOMEPAGE - MAXIMUM PRIORITY -->
   <url>
-    <loc>https://dharmikgohil.art/</loc>
+    <loc>https://dharmikgohil.xyz/</loc>
     <lastmod>2026-04-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/dharmik-profile-photo-2026.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg</image:loc>
       <image:title>Dharmik Gohil Professional Photo 2026</image:title>
       <image:caption>Dharmik Gohil - Game Developer and Full Stack Developer from CHARUSAT University, Surat Gujarat India</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/dharmik-gohil-casual-photo-2026.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-gohil-casual-photo-2026.jpg</image:loc>
       <image:title>Dharmik Gohil Casual Photo 2026</image:title>
       <image:caption>Dharmik Gohil - Game Developer and Full Stack Developer from CHARUSAT University, Surat Gujarat</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/dharmik-gohil-latest-photo-february-2026.jpeg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-gohil-latest-photo-february-2026.jpeg</image:loc>
       <image:title>Dharmik Gohil Latest Photo 2026</image:title>
       <image:caption>Dharmik Gohil Latest Photo February 2026 - Game Developer and Full Stack Developer India</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/dharmik-gohil-portfolio-photo.webp</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/dharmik-gohil-portfolio-photo.webp</image:loc>
       <image:title>Dharmik Gohil Portfolio Photo</image:title>
       <image:caption>Dharmik Gohil Portfolio Photo - Professional Developer from CHARUSAT University</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/dharmik-gohil-professional-headshot-photo.png</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-gohil-professional-headshot-photo.png</image:loc>
       <image:title>Dharmik Gohil Professional Headshot</image:title>
       <image:caption>Dharmik Gohil - Expert Game Developer and Full Stack Developer Professional Headshot Photo</image:caption>
     </image:image>
@@ -47,22 +47,22 @@
   
   <!-- ABOUT PAGE - Target: Full Stack Developer Story, Web App Game Blockchain Expert -->
   <url>
-    <loc>https://dharmikgohil.art/about.html</loc>
+    <loc>https://dharmikgohil.xyz/about.html</loc>
     <lastmod>2026-04-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/dharmik-profile-photo-2026.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg</image:loc>
       <image:title>Dharmik Gohil - About Page Professional Photo</image:title>
       <image:caption>Dharmik Gohil - Game Developer and Full Stack Developer from CHARUSAT University, Surat Gujarat India</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/dharmik-gohil-casual-photo-2026.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-gohil-casual-photo-2026.jpg</image:loc>
       <image:title>Dharmik Gohil Casual Photo 2026</image:title>
       <image:caption>Dharmik Gohil - Game Developer and Full Stack Developer from Surat, Gujarat, CHARUSAT University Student</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/dharmik-gohil-portfolio-photo.webp</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/dharmik-gohil-portfolio-photo.webp</image:loc>
       <image:title>Dharmik Gohil Portfolio Photo</image:title>
       <image:caption>Dharmik Gohil Portfolio Profile Picture - Game Developer and Full Stack Developer</image:caption>
     </image:image>
@@ -70,7 +70,7 @@
   
   <!-- PORTFOLIO PAGE - Target: Games, Web Apps, Mobile Apps, Full Stack Projects -->
   <url>
-    <loc>https://dharmikgohil.art/portfolio.html</loc>
+    <loc>https://dharmikgohil.xyz/portfolio.html</loc>
     <lastmod>2026-04-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
@@ -78,7 +78,7 @@
   
   <!-- SERVICES PAGE - Target: Hire Game Developer, Full Stack Developer Services -->
   <url>
-    <loc>https://dharmikgohil.art/services.html</loc>
+    <loc>https://dharmikgohil.xyz/services.html</loc>
     <lastmod>2026-04-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -86,7 +86,7 @@
   
   <!-- RESUME PAGE - Target: Game Developer & Full Stack Developer CV Resume -->
   <url>
-    <loc>https://dharmikgohil.art/resume.html</loc>
+    <loc>https://dharmikgohil.xyz/resume.html</loc>
     <lastmod>2026-04-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -94,7 +94,7 @@
   
   <!-- CONTACT PAGE - Target: Hire Game Developer & Full Stack Developer -->
   <url>
-    <loc>https://dharmikgohil.art/contact.html</loc>
+    <loc>https://dharmikgohil.xyz/contact.html</loc>
     <lastmod>2026-04-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -102,7 +102,7 @@
   
   <!-- ACHIEVEMENTS PAGE - Target: Award-Winning Game Developer & Full Stack Developer -->
   <url>
-    <loc>https://dharmikgohil.art/Achivemtn.html</loc>
+    <loc>https://dharmikgohil.xyz/Achivemtn.html</loc>
     <lastmod>2026-04-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -110,7 +110,7 @@
   
   <!-- BLOG PAGE - Target: Game Development, Full Stack Development Tutorials -->
   <url>
-    <loc>https://dharmikgohil.art/blog.html</loc>
+    <loc>https://dharmikgohil.xyz/blog.html</loc>
     <lastmod>2026-04-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -118,35 +118,35 @@
   
   <!-- GAME PAGES - Unity Game Development Showcase -->
   <url>
-    <loc>https://dharmikgohil.art/game1.html</loc>
+    <loc>https://dharmikgohil.xyz/game1.html</loc>
     <lastmod>2026-01-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/game2.html</loc>
+    <loc>https://dharmikgohil.xyz/game2.html</loc>
     <lastmod>2026-01-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/game3.html</loc>
+    <loc>https://dharmikgohil.xyz/game3.html</loc>
     <lastmod>2026-01-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/game4.html</loc>
+    <loc>https://dharmikgohil.xyz/game4.html</loc>
     <lastmod>2026-01-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/game5.html</loc>
+    <loc>https://dharmikgohil.xyz/game5.html</loc>
     <lastmod>2026-01-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -154,112 +154,112 @@
   
   <!-- BLOG ARTICLES - Web Development, Game Dev, App Dev and Blockchain Tutorials -->
   <url>
-    <loc>https://dharmikgohil.art/blog/lowxena-game-development-insights.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/lowxena-game-development-insights.html</loc>
     <lastmod>2026-05-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/blog/lowxena/cover.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/blog/lowxena/cover.jpg</image:loc>
       <image:title>LOWXENA: Engineering a 3D Multiplayer Card Universe by Dharmik Gohil</image:title>
       <image:caption>LowXena - Premium online multi-player card gaming universe engineered by Lead Architect Dharmik Gohil.</image:caption>
     </image:image>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/getting-started-unity-xr.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/getting-started-unity-xr.html</loc>
     <lastmod>2026-01-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/vr-ar-future-gaming.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/vr-ar-future-gaming.html</loc>
     <lastmod>2026-01-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/unity-game-development-tips.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/unity-game-development-tips.html</loc>
     <lastmod>2026-01-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/mobile-game-optimization.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/mobile-game-optimization.html</loc>
     <lastmod>2026-01-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/game-developer-career-guide.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/game-developer-career-guide.html</loc>
     <lastmod>2026-01-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/hackron-hackathon-2025-blinkit-experience.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/hackron-hackathon-2025-blinkit-experience.html</loc>
     <lastmod>2026-03-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/blog/hackron/team-2.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/blog/hackron/team-2.jpg</image:loc>
       <image:title>Dharmik Gohil Team Photo - Hackron Hackathon 2025</image:title>
       <image:caption>Dharmik Gohil with Team Bug Busters at Hackron Hackathon 2025, DY Patil University</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/blog/hackron/team-3.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/blog/hackron/team-3.jpg</image:loc>
       <image:title>Dharmik Gohil Team Bug Busters Group Photo</image:title>
       <image:caption>Dharmik Gohil and Team Bug Busters at Hackron Hackathon 2025</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/blog/hackron/hackathon-7.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/blog/hackron/hackathon-7.jpg</image:loc>
       <image:title>Dharmik Gohil Coding at Hackron Hackathon</image:title>
       <image:caption>Dharmik Gohil during 24-hour coding marathon at Hackron Hackathon 2025, DY Patil University</image:caption>
     </image:image>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/iit-bombay-techfest-2024-experience.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/iit-bombay-techfest-2024-experience.html</loc>
     <lastmod>2026-01-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/charusat-university-experience.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/charusat-university-experience.html</loc>
     <lastmod>2026-01-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/mavericks-battlegrounds-game-development-journey.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/mavericks-battlegrounds-game-development-journey.html</loc>
     <lastmod>2026-01-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://dharmikgohil.art/blog/charusat-expo-3-mavericks-battlegrounds-showcase.html</loc>
+    <loc>https://dharmikgohil.xyz/blog/charusat-expo-3-mavericks-battlegrounds-showcase.html</loc>
     <lastmod>2026-03-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/blog/charusat-expo/expo-3.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/blog/charusat-expo/expo-3.jpg</image:loc>
       <image:title>Dharmik Gohil at CHARUSAT Expo 3.0</image:title>
       <image:caption>Dharmik Gohil showcasing Mavericks Battlegrounds at CHARUSAT Expo 3.0 Exhibition</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/blog/charusat-expo/expo-5.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/blog/charusat-expo/expo-5.jpg</image:loc>
       <image:title>Dharmik Gohil Expo 5 Photo CHARUSAT</image:title>
       <image:caption>Dharmik Gohil presenting game development project at CHARUSAT University Expo 3.0</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://dharmikgohil.art/assets/img/blog/charusat-expo/expo-6.jpg</image:loc>
+      <image:loc>https://dharmikgohil.xyz/assets/img/blog/charusat-expo/expo-6.jpg</image:loc>
       <image:title>Dharmik Gohil CHARUSAT Expo Game Demo</image:title>
       <image:caption>Dharmik Gohil demonstrating Mavericks Battlegrounds game at CHARUSAT Expo 3.0</image:caption>
     </image:image>

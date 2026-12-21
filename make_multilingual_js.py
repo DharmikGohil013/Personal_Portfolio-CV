@@ -9,7 +9,7 @@ js_content = f'''/**
  * Global Multilingual & Geo SEO Engine
  * Provides instant real-time translation for 200+ world languages
  * Powered by Google Translate API & International Geo Routing
- * Website: https://dharmikgohil.art
+ * Website: https://dharmikgohil.xyz
  */
 
 (function () {{

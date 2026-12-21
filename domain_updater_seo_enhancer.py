@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Domain Update and Advanced SEO Enhancement Script
-Updates domain from dharmikgohil.fun to dharmikgohil.art
+Updates domain from dharmikgohil.fun to dharmikgohil.xyz
 Enhances SEO across the entire website with powerful optimizations
 """
 
@@ -12,7 +12,7 @@ from pathlib import Path
 
 # Configuration
 OLD_DOMAIN = "dharmikgohil.fun"
-NEW_DOMAIN = "dharmikgohil.art"
+NEW_DOMAIN = "dharmikgohil.xyz"
 WORKSPACE_PATH = Path(__file__).parent
 
 # Get current date for lastmod in sitemap
