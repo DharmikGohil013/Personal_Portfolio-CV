@@ -269,3 +269,105 @@
   }
 
 })();
+
+
+// Portfolio GA4 interactions. This shared bootstrap is loaded on every
+// sitemap page. Page views, outbound clicks, downloads and form events remain
+// the responsibility of the existing Google tag and Enhanced Measurement.
+(function () {
+  'use strict';
+
+  var siteHost = window.location.hostname.toLowerCase();
+  if (siteHost !== 'dharmikgohil.xyz' && siteHost !== 'www.dharmikgohil.xyz') return;
+  if (document.documentElement.hasAttribute('data-portfolio-ga-clicks')) return;
+  document.documentElement.setAttribute('data-portfolio-ga-clicks', '');
+
+  var projects = new Map([
+    ['/game1.html', ['floppy-ball', 'arcade']],
+    ['/game2.html', ['simple-car-game', 'driving']],
+    ['/game3.html', ['minimario', 'platformer']],
+    ['/game4.html', ['mavericks-battlegrounds', 'multiplayer']],
+    ['/game5.html', ['animal-hunting-game', 'simulation']],
+    ['/game6.html', ['hook-shot', 'arcade']],
+    ['/game7.html', ['bloom-loop', 'puzzle']],
+    ['/game8.html', ['candy-crown', 'puzzle']],
+    ['/game9.html', ['ludo-boom-king', 'board']],
+    ['/ludo-game-ui.html', ['ludo-game-ui', 'ui-design']],
+    ['/mb-the-pack-unites.html', ['mavericks-the-pack-unites', 'multiplayer']],
+    ['/mb-the-pack-unites', ['mavericks-the-pack-unites', 'multiplayer']],
+    ['/mb-the-pack-unites/index.html', ['mavericks-the-pack-unites', 'multiplayer']],
+    ['/mb-the-pack-unites/learn-more.html', ['mavericks-the-pack-unites', 'multiplayer']]
+  ]);
+  var externalProjects = new Map([
+    ['playzyy.me/', ['playzy', 'browser-games']],
+    ['www.playzyy.me/', ['playzy', 'browser-games']],
+    ['lowxena.dharmikgohil.art/', ['lowxena', 'card']],
+    ['dharmikgohil.itch.io/facade', ['facade', 'game']],
+    ['dharmikgohil.itch.io/just-divide', ['just-divide', 'game']],
+    ['dharmikgohil.itch.io/mavericks-battlegrounds', ['mavericks-battlegrounds', 'multiplayer']],
+    ['dharmikgohil.itch.io/go-galaxy', ['go-galaxy', 'game']],
+    ['dharmikgohil.itch.io/drone-training', ['drone-training', 'simulation']],
+    ['dharmikgohil.itch.io/hook-shot', ['hook-shot', 'arcade']],
+    ['dharmikgohil.itch.io/minimario', ['minimario', 'platformer']]
+  ]);
+  var profiles = new Map([
+    ['github.com/dharmikgohil013', 'github'],
+    ['www.linkedin.com/in/dharmikgohil086', 'linkedin'],
+    ['in.linkedin.com/in/dharmikgohil086', 'linkedin'],
+    ['www.instagram.com/dharmik.086', 'instagram'],
+    ['x.com/dharmik086', 'x'],
+    ['www.youtube.com/@dharmikgohil086', 'youtube'],
+    ['dharmikgohil.itch.io/', 'itch_io']
+  ]);
+  var sections = new Map([
+    ['/', 'home'], ['/index.html', 'home'], ['/about.html', 'about'],
+    ['/portfolio.html', 'work'], ['/services.html', 'services'],
+    ['/blog.html', 'articles'], ['/achivemtn.html', 'achievements']
+  ]);
+
+  function track(name, fields) {
+    if (typeof window.gtag === 'function') window.gtag('event', name, fields);
+  }
+
+  document.addEventListener('click', function (event) {
+    if (!event.isTrusted) return;
+    var target = event.target;
+    var link = target && typeof target.closest === 'function' && target.closest('a[href]');
+    if (!link || link.hasAttribute('download')) return;
+    var href = (link.getAttribute('href') || '').trim();
+    if (!href || href === '#') return;
+    var url;
+    try { url = new URL(href, document.baseURI); } catch (_) { return; }
+
+    // Only fixed labels are sent; never the address, phone, URL, query, DOM
+    // text or a form value. An intent click is not a completed inquiry.
+    if (url.protocol === 'mailto:' || url.protocol === 'tel:') {
+      track('contact_cta_click', { contact_method: url.protocol === 'mailto:' ? 'email' : 'phone' });
+      return;
+    }
+    if (url.protocol !== 'http:' && url.protocol !== 'https:') return;
+
+    var path = url.pathname.toLowerCase().replace(/\/+$/, '') || '/';
+    var host = url.hostname.toLowerCase();
+    var internal = host === 'dharmikgohil.xyz' || host === 'www.dharmikgohil.xyz';
+    if (internal && (path === '/contact.html' || path === '/contact' ||
+        url.hash === '#contact' || url.hash === '#contact-form')) {
+      track('contact_cta_click', { contact_method: 'contact_page' });
+      return;
+    }
+
+    var project = internal ? projects.get(path) : externalProjects.get(host + path);
+    if (project) {
+      track('project_click', { project_slug: project[0], project_category: project[1] });
+      return;
+    }
+    var platform = !internal && profiles.get(host + path);
+    if (platform) {
+      track('social_profile_click', { social_platform: platform });
+      return;
+    }
+
+    var section = internal && !href.startsWith('#') && sections.get(path);
+    if (section) track('portfolio_nav_click', { portfolio_section: section });
+  }, true);
+})();
