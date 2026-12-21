@@ -19,11 +19,11 @@ standard_header = '''  <header id="header" class="header d-flex align-items-cent
       </a>
       <nav id="navmenu" class="navmenu">
         <ul>
-          <li><a href="https://dharmikgohil.art" class="active">Home</a></li>
+          <li><a href="https://dharmikgohil.xyz" class="active">Home</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#resume">Resume</a></li>
           <li><a href="services.html">Abilities</a></li>
-          <li class="dropdown"><a href="https://dharmikgohil.art/portfolio.html"><span>Projects</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+          <li class="dropdown"><a href="https://dharmikgohil.xyz/portfolio.html"><span>Projects</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
             <ul>
               <li><a href="portfolio.html">Games</a></li>
               </li>
@@ -39,7 +39,7 @@ standard_header = '''  <header id="header" class="header d-flex align-items-cent
               </li>
               <li class="dropdown"><a href="#"><span>Websites</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
                 <ul>
-                  <li><a href="http://gdgs.dharmikgohil.art/">GDGS Games</a></li>
+                  <li><a href="https://www.playzyy.me/">GDGS Games</a></li>
                   <!-- <li><a href="https://dharmikgohil013.github.io/DHARMIK-GOHIL-FILMS/">Film industry</a></li> -->
                   <li><a href="http://flipcart.dharmikgohil.art/">Flipkart Clone</a></li>
                   <li><a href="http://krishna.dharmikgohil.art/">Krishna Construction</a></li>

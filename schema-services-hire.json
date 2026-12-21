@@ -3,11 +3,11 @@
   "@graph": [
     {
       "@type": "ProfessionalService",
-      "@id": "https://dharmikgohil.art/#professionalservice",
+      "@id": "https://dharmikgohil.xyz/#professionalservice",
       "name": "Dharmik Gohil - Game Developer & Full Stack Developer Services",
       "description": "Professional game development and full stack web development services by Dharmik Gohil. Expert in Unity game development, React/Node.js web applications, mobile apps, VR/AR experiences, and blockchain solutions.",
-      "url": "https://dharmikgohil.art/services.html",
-      "image": "https://dharmikgohil.art/assets/img/dharmik-profile-photo-2026.jpg",
+      "url": "https://dharmikgohil.xyz/services.html",
+      "image": "https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg",
       "priceRange": "$$",
       "telephone": "+91-XXXXXXXXXX",
       "email": "dharmikgohil.work@gmail.com",
@@ -56,22 +56,22 @@
         "Blockchain Development"
       ],
       "provider": {
-        "@id": "https://dharmikgohil.art/#person"
+        "@id": "https://dharmikgohil.xyz/#person"
       },
       "availableChannel": {
         "@type": "ServiceChannel",
-        "serviceUrl": "https://dharmikgohil.art/contact.html",
+        "serviceUrl": "https://dharmikgohil.xyz/contact.html",
         "availableLanguage": ["English", "Hindi", "Gujarati"]
       }
     },
     {
       "@type": "Service",
-      "@id": "https://dharmikgohil.art/#gamedevservice",
+      "@id": "https://dharmikgohil.xyz/#gamedevservice",
       "serviceType": "Game Development Services",
       "name": "Unity Game Development - Hire Expert Game Developer",
       "description": "Professional Unity 3D game development services including mobile games, multiplayer games, VR/AR experiences, and metaverse projects. Expert in Unity C#, Photon networking, and cross-platform development.",
       "provider": {
-        "@id": "https://dharmikgohil.art/#person"
+        "@id": "https://dharmikgohil.xyz/#person"
       },
       "offers": {
         "@type": "Offer",
@@ -144,12 +144,12 @@
     },
     {
       "@type": "Service",
-      "@id": "https://dharmikgohil.art/#blockchainservice",
+      "@id": "https://dharmikgohil.xyz/#blockchainservice",
       "serviceType": "Blockchain Development Services",
       "name": "Blockchain & Smart Contract Development - Hire Blockchain Expert",
       "description": "Professional blockchain development services including smart contract development, dApp creation, Web3 integration, NFT platforms, and DeFi solutions. Expert in Solidity, Ethereum, Solana, and Web3.js.",
       "provider": {
-        "@id": "https://dharmikgohil.art/#person"
+        "@id": "https://dharmikgohil.xyz/#person"
       },
       "offers": {
         "@type": "Offer",
@@ -207,12 +207,12 @@
     },
     {
       "@type": "Service",
-      "@id": "https://dharmikgohil.art/#webdevservice",
+      "@id": "https://dharmikgohil.xyz/#webdevservice",
       "serviceType": "Full Stack Web Development Services",
       "name": "Full Stack Web Development - Hire React & Node.js Developer",
       "description": "Professional full stack web development services using modern technologies like React, Next.js, Node.js, Express, MongoDB, and PostgreSQL. Expert in responsive design, API development, and cloud deployment.",
       "provider": {
-        "@id": "https://dharmikgohil.art/#person"
+        "@id": "https://dharmikgohil.xyz/#person"
       },
       "offers": {
         "@type": "Offer",
@@ -270,12 +270,12 @@
     },
     {
       "@type": "Service",
-      "@id": "https://dharmikgohil.art/#mobileappservice",
+      "@id": "https://dharmikgohil.xyz/#mobileappservice",
       "serviceType": "Mobile App Development Services",
       "name": "Mobile App Development - Hire Android & iOS Developer",
       "description": "Professional mobile app development for Android and iOS platforms using Unity, React Native, and native technologies. Expert in gaming apps, business apps, and cross-platform solutions.",
       "provider": {
-        "@id": "https://dharmikgohil.art/#person"
+        "@id": "https://dharmikgohil.xyz/#person"
       },
       "offers": {
         "@type": "Offer",
@@ -286,14 +286,14 @@
     },
     {
       "@type": "Person",
-      "@id": "https://dharmikgohil.art/#person",
+      "@id": "https://dharmikgohil.xyz/#person",
       "name": "Dharmik Gohil",
       "givenName": "Dharmik",
       "familyName": "Gohil",
       "jobTitle": "Game Developer & Full Stack Developer",
       "description": "Dharmik Gohil is a Game Developer and Full Stack Developer specializing in Unity game development, React/Node.js web applications, mobile apps, VR/AR experiences, and blockchain solutions. Available for projects worldwide.",
-      "url": "https://dharmikgohil.art",
-      "image": "https://dharmikgohil.art/assets/img/dharmik-profile-photo-2026.jpg",
+      "url": "https://dharmikgohil.xyz",
+      "image": "https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg",
       "email": "dharmikgohil.work@gmail.com",
       "address": {
         "@type": "PostalAddress",
@@ -387,20 +387,20 @@
           "@type": "CreativeWork",
           "name": "Mavericks Battlegrounds",
           "description": "Unity multiplayer battle royale game with Photon networking",
-          "url": "https://dharmikgohil.art/portfolio.html"
+          "url": "https://dharmikgohil.xyz/portfolio.html"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://dharmikgohil.art/#faq",
+      "@id": "https://dharmikgohil.xyz/#faq",
       "mainEntity": [
         {
           "@type": "Question",
           "name": "How can I hire Dharmik Gohil for game development?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can hire Dharmik Gohil for game development by contacting through the website contact form at https://dharmikgohil.art/contact.html or via email. Dharmik is available for projects, contract work, and remote opportunities worldwide, specializing in Unity 3D game development."
+            "text": "You can hire Dharmik Gohil for game development by contacting through the website contact form at https://dharmikgohil.xyz/contact.html or via email. Dharmik is available for projects, contract work, and remote opportunities worldwide, specializing in Unity 3D game development."
           }
         },
         {
@@ -463,46 +463,46 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://dharmikgohil.art/#website",
-      "url": "https://dharmikgohil.art",
+      "@id": "https://dharmikgohil.xyz/#website",
+      "url": "https://dharmikgohil.xyz",
       "name": "Dharmik Gohil - Game Developer & Full Stack Developer Portfolio",
       "description": "Portfolio and services of Dharmik Gohil - Game Developer and Full Stack Developer. Expert in Unity game development, React/Node.js web applications, and modern technologies.",
       "publisher": {
-        "@id": "https://dharmikgohil.art/#person"
+        "@id": "https://dharmikgohil.xyz/#person"
       },
       "potentialAction": {
         "@type": "SearchAction",
-        "target": "https://dharmikgohil.art/search?q={search_term_string}",
+        "target": "https://dharmikgohil.xyz/search?q={search_term_string}",
         "query-input": "required name=search_term_string"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://dharmikgohil.art/#breadcrumb",
+      "@id": "https://dharmikgohil.xyz/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://dharmikgohil.art/"
+          "item": "https://dharmikgohil.xyz/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Services",
-          "item": "https://dharmikgohil.art/services.html"
+          "item": "https://dharmikgohil.xyz/services.html"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Portfolio",
-          "item": "https://dharmikgohil.art/portfolio.html"
+          "item": "https://dharmikgohil.xyz/portfolio.html"
         },
         {
           "@type": "ListItem",
           "position": 4,
           "name": "Contact",
-          "item": "https://dharmikgohil.art/contact.html"
+          "item": "https://dharmikgohil.xyz/contact.html"
         }
       ]
     }

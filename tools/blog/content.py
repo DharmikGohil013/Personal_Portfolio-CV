@@ -5,7 +5,7 @@ To add a post: drop <slug>.html into tools/blog/posts/, add an entry to POSTS
 (and list it under one or more TOPICS), then run `python tools/blog/build.py`.
 """
 
-SITE = 'https://dharmikgohil.art'
+SITE = 'https://dharmikgohil.xyz'
 TODAY = '2026-10-08'
 # Editorial revision date of the current articles. Change a post's own `modified`
 # field when its content changes; running the builder alone is not a revision.
