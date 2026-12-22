@@ -40,25 +40,22 @@
   }
   if (choice === 'allow') enable();
   function render() {
+    const settings = document.createElement('details');
+    settings.className = 'portfolio-analytics-footer';
+    const summary = document.createElement('summary');
+    summary.textContent = 'Privacy settings';
     const panel = document.createElement('section');
     panel.className = 'portfolio-analytics-panel';
-    panel.setAttribute('aria-labelledby', 'portfolio-analytics-heading');
-    const heading = document.createElement('p');
-    heading.id = 'portfolio-analytics-heading';
-    heading.textContent = 'Optional analytics';
     const description = document.createElement('p');
-    description.textContent = 'Allow Google Analytics to measure visits and improve this portfolio. You can change your choice anytime.';
+    description.textContent = 'Google Analytics is optional. Allow it to help measure and improve this portfolio, or leave it off.';
+    const status = document.createElement('p');
+    status.setAttribute('aria-live', 'polite');
     const allow = document.createElement('button');
     allow.type = 'button'; allow.textContent = 'Allow analytics';
     const decline = document.createElement('button');
     decline.type = 'button'; decline.textContent = 'Keep analytics off';
-    const settings = document.createElement('button');
-    settings.type = 'button';
-    settings.className = 'portfolio-analytics-settings';
-    settings.textContent = 'Analytics settings';
     function update() {
-      panel.hidden = choice === 'allow' || choice === 'deny';
-      settings.hidden = !panel.hidden;
+      status.textContent = choice === 'allow' ? 'Analytics is on.' : 'Analytics is off.';
       allow.setAttribute('aria-pressed', String(choice === 'allow'));
       decline.setAttribute('aria-pressed', String(choice === 'deny'));
     }
@@ -66,15 +63,18 @@
       choice = value;
       try { localStorage.setItem(key, value); } catch {}
       if (value === 'allow') enable(); else deny();
-      update(); settings.focus();
+      update();
     }
     allow.addEventListener('click', () => choose('allow'));
     decline.addEventListener('click', () => choose('deny'));
-    settings.addEventListener('click', () => {
-      panel.hidden = false; settings.hidden = true; allow.focus();
-    });
-    panel.append(heading, description, allow, decline);
-    document.body.append(panel, settings);
+    panel.append(description, status, allow, decline);
+    settings.append(summary, panel);
+    let footer = document.querySelector('footer');
+    if (!footer) {
+      footer = document.createElement('footer');
+      document.body.append(footer);
+    }
+    footer.append(settings);
     update();
   }
   if (document.body) render();

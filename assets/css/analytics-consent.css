@@ -1,8 +1,7 @@
-.portfolio-analytics-panel,.portfolio-analytics-settings{position:fixed;z-index:9999;right:1rem;bottom:1rem;color:#fff;background:#171b25;border:1px solid #8791a6;border-radius:.5rem;font:15px/1.4 system-ui,sans-serif}
-.portfolio-analytics-panel{box-sizing:border-box;width:min(23rem,calc(100% - 2rem));padding:1rem;box-shadow:0 4px 22px #0005}
-.portfolio-analytics-panel p{margin:0 0 .65rem;color:#fff}
-#portfolio-analytics-heading{font-weight:700}
-.portfolio-analytics-panel button,.portfolio-analytics-settings{cursor:pointer;padding:.45rem .65rem;color:#fff}
-.portfolio-analytics-panel button{font:inherit;border:1px solid #8791a6;border-radius:.3rem;background:#282e40;margin:.15rem .35rem .15rem 0}
-.portfolio-analytics-panel button:focus-visible,.portfolio-analytics-settings:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.portfolio-analytics-panel[hidden],.portfolio-analytics-settings[hidden]{display:none}
+.portfolio-analytics-footer{box-sizing:border-box;max-width:42rem;margin:.75rem auto;padding:.5rem 1rem;font:inherit;color:inherit;clear:both}
+.portfolio-analytics-footer summary{display:list-item;width:fit-content;cursor:pointer;text-decoration:underline;text-underline-offset:.18em}
+.portfolio-analytics-footer .portfolio-analytics-panel{margin:.6rem 0 0;padding:.75rem;border:1px solid currentColor;border-radius:.35rem;overflow-wrap:anywhere}
+.portfolio-analytics-footer .portfolio-analytics-panel p{margin:0 0 .5rem;color:inherit}
+.portfolio-analytics-footer button{font:inherit;color:inherit;background:transparent;padding:.35rem .6rem;margin:.15rem .35rem .15rem 0;border:1px solid currentColor;border-radius:.25rem;cursor:pointer}
+.portfolio-analytics-footer [aria-pressed="true"]{text-decoration:underline;font-weight:700}
+.portfolio-analytics-footer :focus-visible{outline:2px solid currentColor;outline-offset:3px}
