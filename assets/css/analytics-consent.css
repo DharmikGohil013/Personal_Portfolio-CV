@@ -1,0 +1,8 @@
+.portfolio-analytics-panel,.portfolio-analytics-settings{position:fixed;z-index:9999;right:1rem;bottom:1rem;color:#fff;background:#171b25;border:1px solid #8791a6;border-radius:.5rem;font:15px/1.4 system-ui,sans-serif}
+.portfolio-analytics-panel{box-sizing:border-box;width:min(23rem,calc(100% - 2rem));padding:1rem;box-shadow:0 4px 22px #0005}
+.portfolio-analytics-panel p{margin:0 0 .65rem;color:#fff}
+#portfolio-analytics-heading{font-weight:700}
+.portfolio-analytics-panel button,.portfolio-analytics-settings{cursor:pointer;padding:.45rem .65rem;color:#fff}
+.portfolio-analytics-panel button{font:inherit;border:1px solid #8791a6;border-radius:.3rem;background:#282e40;margin:.15rem .35rem .15rem 0}
+.portfolio-analytics-panel button:focus-visible,.portfolio-analytics-settings:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.portfolio-analytics-panel[hidden],.portfolio-analytics-settings[hidden]{display:none}
