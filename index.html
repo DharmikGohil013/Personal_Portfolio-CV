@@ -107,6 +107,7 @@
   <noscript><style>[data-reveal],[data-kinetic]{opacity:1!important;transform:none!important;clip-path:none!important}</style></noscript>
   <link rel="stylesheet" href="assets/css/blog-post.css">
   <link rel="stylesheet" href="assets/css/motion.css">
+  <link rel="stylesheet" href="assets/css/portfolio-polish.css?v=20261222.1">
   <link rel="alternate" type="application/rss+xml" title="Dharmik Gohil – Blog" href="https://dharmikgohil.xyz/feed.xml">
 <!-- /motion:head -->
     <!-- motion:ld-journal -->
@@ -141,7 +142,7 @@
   <div class="mobile-nav-overlay"></div>
 
   <!-- Brutalist Mobile Menu Drawer -->
-  <div class="masthead-mobile-drawer" id="mobileDrawer">
+  <div class="masthead-mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Navigation" inert>
     <div class="drawer-header">
       <div class="drawer-title">THE DHARMIK GOHIL CHRONICLE</div>
       <button class="drawer-close-btn" id="closeDrawerBtn">✕ CLOSE</button>
@@ -207,7 +208,7 @@
       </div>
       <div class="masthead-nav-bar">
         <!-- Brutalist Hamburger Menu Button -->
-        <button class="mobile-menu-toggle-brutalist" id="menuToggleBtn" aria-label="Menu">
+        <button class="mobile-menu-toggle-brutalist" id="menuToggleBtn" aria-label="Open navigation" aria-controls="mobileDrawer" aria-expanded="false">
           MENU <span aria-hidden="true">☰</span>
         </button>
         <nav class="nav-links">
@@ -215,15 +216,15 @@
           <a href="services.html">ABILITIES</a> · 
           
           <div class="nav-dropdown">
-            <span class="dropdown-trigger">MY GAMES <span class="arrow-down">▼</span></span>
-            <div class="dropdown-content">
+            <button type="button" class="dropdown-trigger" aria-expanded="false" aria-controls="gamesDropdown">MY GAMES <span class="arrow-down" aria-hidden="true">▼</span></button>
+            <div class="dropdown-content" id="gamesDropdown">
               <a href="portfolio.html">BROWSE THE GAME PORTFOLIO</a>
             </div>
           </div> · 
           
           <div class="nav-dropdown">
-            <span class="dropdown-trigger">LIVE PROJECTS <span class="arrow-down">▼</span></span>
-            <div class="dropdown-content">
+            <button type="button" class="dropdown-trigger" aria-expanded="false" aria-controls="projectsDropdown">LIVE PROJECTS <span class="arrow-down" aria-hidden="true">▼</span></button>
+            <div class="dropdown-content" id="projectsDropdown">
               <a href="ludo-game-ui.html" style="color: var(--crimson); font-weight: bold;">★ LUDO GAME UI (FIGMA)</a>
               <a href="https://www.playzyy.me/">PLAYZY · FREE BROWSER GAMES</a>
             <a href="portfolio.html">VIEW ALL PROJECTS</a>
@@ -248,9 +249,9 @@
 
     <!-- Front Page Hero Broadside -->
     <section id="hero" class="hero section" style="border-bottom: 2px solid var(--ink) !important; padding-top: 1rem !important; padding-bottom: 2.5rem !important;">
-      <h2 class="hero-editorial-headline" data-kinetic>SHIPPING IMMERSIVE XR SYSTEMS & HIGH-OCTANE GAMES. LET'S MAKE SOMETHING THEY CAN'T IGNORE.</h2>
+      <h2 class="hero-editorial-headline" data-kinetic>SHIPPING IMMERSIVE XR SYSTEMS & HIGH-OCTANE GAMES.</h2>
       
-      <div class="row gy-4 align-items-start">
+      <div class="row gy-4 align-items-start hero-intro-grid">
         <div class="col-md-7">
           <div class="hero-meta-label">SPECIAL EDITION / GAME ENGINEERING & MERN DEVELOPER</div>
           <div class="hero-pull-quote">
@@ -265,7 +266,7 @@
             <a href="assets/img/Dharmik Gohil Game Desginer.pdf" class="cta-link" download>DOWNLOAD RESUME <span class="arrow">→</span></a>
           </div>
           
-          <div class="row border-top pt-3 mt-4" style="border-top-color: var(--rule) !important;">
+          <div class="row border-top pt-3 mt-4 hero-facts" style="border-top-color: var(--rule) !important;">
             <div class="col-4 border-end" style="border-end-color: var(--rule) !important;">
               <div class="fw-bold" style="font-family: var(--font-display); font-size: 1.5rem; color: var(--crimson);">15+</div>
               <span class="text-uppercase d-block" style="font-size: 9px; letter-spacing: 0.1em; opacity: 0.6;">PROJECTS</span>
@@ -1106,12 +1107,15 @@
             <h3 style="font-family: var(--font-display); font-size: 1.8rem; text-transform: uppercase;">Dispatch Form</h3>
             <form id="contactForm" class="contact-form-block">
               <div>
+                <label for="name" class="contact-field-label">Your name</label>
                 <input type="text" id="name" name="name" placeholder="YOUR NAME" required>
               </div>
               <div>
+                <label for="email" class="contact-field-label">Email address</label>
                 <input type="email" id="email" name="email" placeholder="YOUR EMAIL" required>
               </div>
               <div>
+                <label for="message" class="contact-field-label">Project details</label>
                 <textarea id="message" name="message" rows="5" placeholder="YOUR DETAILED MESSAGE" required></textarea>
               </div>
               <button type="submit" class="btn-editorial-submit">
@@ -2020,7 +2024,10 @@
       // Function to open drawer
       function openDrawer() {
         if (mobileDrawer && drawerOverlay) {
+          mobileDrawer.inert = false;
           mobileDrawer.classList.add('open');
+          menuToggleBtn.setAttribute('aria-expanded', 'true');
+          closeDrawerBtn.focus();
           drawerOverlay.classList.add('active');
           document.body.style.overflow = 'hidden'; // Lock background scrolling
         }
@@ -2029,7 +2036,11 @@
       // Function to close drawer
       function closeDrawer() {
         if (mobileDrawer && drawerOverlay) {
+          const wasOpen = mobileDrawer.classList.contains('open');
           mobileDrawer.classList.remove('open');
+          mobileDrawer.inert = true;
+          menuToggleBtn.setAttribute('aria-expanded', 'false');
+          if (wasOpen) menuToggleBtn.focus();
           drawerOverlay.classList.remove('active');
           document.body.style.overflow = ''; // Unlock scrolling
         }
@@ -2358,6 +2369,7 @@
 
   <!-- motion:script -->
 <script src="assets/js/motion.js" defer></script>
+<script src="assets/js/portfolio-polish.js?v=20261222.1" defer></script>
 <!-- /motion:script -->
     <script src="assets/js/lazy-media.js" defer></script>
     <script src="assets/js/deferred-ads.js" defer></script>
