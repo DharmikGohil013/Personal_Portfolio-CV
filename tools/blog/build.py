@@ -306,8 +306,8 @@ def head_common(prefix, title, description, canonical, og_image, og_type, extra_
   <link rel="stylesheet" href="{prefix}assets/css/motion.css">
   <meta name="google-adsense-account" content="ca-pub-4658801537271443">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4658801537271443" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="/assets/css/analytics-consent.css?v=20261222.2">
-  <script src="/assets/js/analytics-consent.js?v=20261222.2" defer></script>
+  <link rel="stylesheet" href="/assets/css/analytics-consent.css?v=20261222.3">
+  <script src="/assets/js/analytics-consent.js?v=20261222.3" defer></script>
   {schema}
 </head>'''
 

@@ -44,7 +44,7 @@
     settings.className = 'portfolio-analytics-footer';
     const summary = document.createElement('summary');
     summary.textContent = 'Privacy settings';
-    const panel = document.createElement('section');
+    const panel = document.createElement('div');
     panel.className = 'portfolio-analytics-panel';
     const description = document.createElement('p');
     description.textContent = 'Google Analytics is optional. Allow it to help measure and improve this portfolio, or leave it off.';
@@ -67,7 +67,10 @@
     }
     allow.addEventListener('click', () => choose('allow'));
     decline.addEventListener('click', () => choose('deny'));
-    panel.append(description, status, allow, decline);
+    const actions = document.createElement('div');
+    actions.className = 'portfolio-analytics-actions';
+    actions.append(allow, decline);
+    panel.append(description, status, actions);
     settings.append(summary, panel);
     let footer = document.querySelector('footer');
     if (!footer) {
