@@ -306,7 +306,7 @@ def head_common(prefix, title, description, canonical, og_image, og_type, extra_
   <link rel="stylesheet" href="{prefix}assets/css/motion.css">
   <meta name="google-adsense-account" content="ca-pub-4658801537271443">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4658801537271443" crossorigin="anonymous"></script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KHJXN2DGEE"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2T6PJQMCJ"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-KHJXN2DGEE');</script>
   {schema}
 </head>'''
