@@ -4,7 +4,9 @@
   window.__portfolioAnalyticsConsent = true;
   const key = 'portfolio-analytics-consent-v1';
   const stream = 'G-KHJXN2DGEE';
-  const tag = 'G-B2T6PJQMCJ';
+  const container = 'GTM-TJ67XB5B';
+  const isPortfolioHost = ['dharmikgohil.xyz', 'www.dharmikgohil.xyz'].includes(location.hostname);
+  const isPublicPage = isPortfolioHost && !/^\/protected-access(?:\.html)?\/?$/i.test(location.pathname || '/');
   let choice = '';
   try { choice = localStorage.getItem(key) || ''; } catch {}
   window.dataLayer = window.dataLayer || [];
@@ -13,19 +15,19 @@
     analytics_storage: allowed ? 'granted' : 'denied',
     ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
   });
-  window['ga-disable-' + stream] = choice !== 'allow';
+  window['ga-disable-' + stream] = !isPublicPage || choice !== 'allow';
   window.gtag('consent', 'default', prefs(false));
   let loaded = false;
   function enable() {
+    if (!isPublicPage) return;
     window['ga-disable-' + stream] = false;
     window.gtag('consent', 'update', prefs(true));
     if (loaded) return;
     loaded = true;
     const script = document.createElement('script');
     script.async = true;
-    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + tag;
-    window.gtag('js', new Date());
-    window.gtag('config', stream, { allow_google_signals: false, allow_ad_personalization_signals: false });
+    script.src = 'https://www.googletagmanager.com/gtm.js?id=' + container;
+    window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
     document.head.appendChild(script);
   }
   function deny() {
@@ -36,6 +38,7 @@
       if (!/^_ga(?:_[A-Z0-9]+)?$/.test(name)) continue;
       document.cookie = name + '=; Max-Age=0; Path=/';
       document.cookie = name + '=; Max-Age=0; Path=/; Domain=' + location.hostname;
+      if (isPortfolioHost) document.cookie = name + '=; Max-Age=0; Path=/; Domain=dharmikgohil.xyz';
     }
   }
   if (choice === 'allow') enable();
