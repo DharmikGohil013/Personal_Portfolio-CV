@@ -17,6 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 sys.path.insert(0, HERE)
 from content import SITE, TODAY, LAST_EDITORIAL_UPDATE, TOPICS, POSTS  # noqa: E402
+import chrome  # noqa: E402
 
 EXTRACTED = json.load(open(os.path.join(HERE, 'extracted.json'), encoding='utf-8'))
 esc = html.escape
@@ -172,100 +173,7 @@ def article_text_words(body_html):
     return len(BeautifulSoup(body_html, 'html.parser').get_text(' ', strip=True).split())
 
 
-# ----------------------------------------------------------------- shared chrome
-def nav_html(prefix, active):
-    def a(href, label, key=None):
-        cls = ' class="active"' if key and key == active else ''
-        return f'<a href="{prefix}{href}"{cls}>{label}</a>'
-    games = ''.join(f'<a href="{u}" target="_blank" rel="noopener">{n}</a>' for n, u in [
-        ('MAVERICKS BATTLEGROUND', 'https://dharmikgohil.itch.io/mavericks-battlegrounds'), ('FLOPPY BIRD', 'https://dharmik086.itch.io/floppy-bird-860'),
-        ('FACADE', 'https://dharmikgohil.itch.io/facade'), ('GO GALAXY', 'https://dharmikgohil.itch.io/go-galaxy'),
-        ('DRONE TRAINING', 'https://dharmikgohil.itch.io/drone-training'), ('HOOK SHOT', 'https://dharmikgohil.itch.io/hook-shot'),
-        ('LOWXENA', 'https://lowxena.dharmikgohil.art/')])
-    live = (f'<a href="{prefix}assets/Fit Sync.apk" download>FITSYNC APP (APK)</a>' + ''.join(
-        f'<a href="{u}" target="_blank" rel="noopener">{n}</a>' for n, u in [
-            ('ACTIFY', 'https://actify.dharmikgohil.art/'), ('LEARN LINK', 'https://learnlink.dharmikgohil.art'),
-            ('GDGS GAMES', 'https://www.playzyy.me/'), ('FLIPKART CLONE', 'http://flipcart.dharmikgohil.art/'),
-            ('KRISHNA CONSTRUCTION', 'http://krishna.dharmikgohil.art/'), ('WIFI SERVICE', 'https://fkm.vercel.app/')]))
-    resume = f'<a href="{prefix}assets/img/Dharmik Gohil Game Desginer.pdf" target="_blank" rel="noopener">RESUME</a>'
-    itch = open(os.path.join(HERE, 'itch.svg'), encoding='utf-8').read()
-    fiverr = open(os.path.join(HERE, 'fiverr.svg'), encoding='utf-8').read()
-    social = ('<a href="https://github.com/DharmikGohil013" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>'
-              '<a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>'
-              '<a href="https://x.com/Dharmik086" target="_blank" rel="noopener" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>'
-              '<a href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener" aria-label="Itch.io">' + itch + '</a>'
-              '<a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener noreferrer" aria-label="Fiverr" title="Hire me on Fiverr">' + fiverr + '</a>')
-    drawer = f'''
-  <div class="masthead-mobile-drawer" id="mobileDrawer">
-    <div class="drawer-header"><div class="drawer-title">THE DHARMIK GOHIL CHRONICLE</div><button class="drawer-close-btn" id="closeDrawerBtn">✕ CLOSE</button></div>
-    <div class="drawer-body">
-      <nav class="drawer-nav-links" aria-label="Mobile">
-        {a('index.html', 'HOME')}{a('services.html', 'ABILITIES')}
-        <div class="drawer-accordion"><button class="drawer-accordion-trigger">MY GAMES <span class="accordion-arrow">▼</span></button><div class="drawer-accordion-content">{games}</div></div>
-        <div class="drawer-accordion"><button class="drawer-accordion-trigger">LIVE PROJECTS <span class="accordion-arrow">▼</span></button><div class="drawer-accordion-content">{live}</div></div>
-        {a('Achivemtn.html', 'ACHIEVEMENTS')}{a('blog.html', 'BLOG', 'blog')}{a('contact.html', 'CONTACT')}{resume}
-      </nav>
-      <div class="drawer-footer"><div class="drawer-social-links">{social}</div><div class="drawer-edition">SURAT, INDIA · EST. 2006</div></div>
-    </div>
-  </div>
-  <div class="masthead-drawer-overlay" id="drawerOverlay"></div>'''
-    header = f'''
-    <header class="masthead container">
-      <div class="masthead-top">
-        <div>EST. 2006 · SURAT, GUJARAT, INDIA · \U0001f310 GLOBAL REMOTE <button type="button" class="masthead-lang-trigger" aria-label="Choose from 200+ Languages">\U0001f310 200+ LANGUAGES</button></div>
-        <div class="text-end">VOL. 1.0 · THE DHARMIK GOHIL CHRONICLE</div>
-      </div>
-      <div class="masthead-main"><a href="{prefix}index.html" class="masthead-home" aria-label="Dharmik Gohil – home"><span class="masthead-wordmark">Dh<span class="accent-text">a</span>rmik Gohil</span></a></div>
-      <div class="masthead-nav-bar">
-        <button class="mobile-menu-toggle-brutalist" id="menuToggleBtn" aria-label="Toggle Navigation">MENU ☰</button>
-        <nav class="nav-links" aria-label="Primary">
-          {a('index.html', 'HOME')} · {a('services.html', 'ABILITIES')} ·
-          <div class="nav-dropdown"><span class="dropdown-trigger">MY GAMES <span class="arrow-down">▼</span></span><div class="dropdown-content">{games}</div></div> ·
-          <div class="nav-dropdown"><span class="dropdown-trigger">LIVE PROJECTS <span class="arrow-down">▼</span></span><div class="dropdown-content">{live}</div></div> ·
-          {a('Achivemtn.html', 'ACHIEVEMENTS')} · {a('blog.html', 'BLOG', 'blog')} · {a('contact.html', 'CONTACT')} · {resume}
-        </nav>
-        <div class="social-links-minimal">{social}</div>
-      </div>
-    </header>'''
-    return drawer, header
-
-
-def link_hub(prefix):
-    newest = sorted(POSTS, key=lambda s: POSTS[s]['date'], reverse=True)[:6]
-    topics = ''.join(f'<li><a href="{prefix}blog/topics/{t}.html">{esc(v["name"])}</a></li>' for t, v in TOPICS.items())
-    latest = ''.join(f'<li><a href="{prefix}blog/{s}.html">{esc(trunc(EXTRACTED[s]["title"], 52))}</a></li>' for s in newest)
-    pages = ''.join(f'<li><a href="{prefix}{h}">{n}</a></li>' for n, h in [
-        ('Home', 'index.html'), ('About Dharmik', 'about.html'), ('Services & pricing', 'services.html'), ('Portfolio', 'portfolio.html'),
-        ('Achievements', 'Achivemtn.html'), ('Blog', 'blog.html'), ('Contact & hire', 'contact.html'), ('HTML sitemap', 'sitemap-page.html')])
-    work = ''.join(f'<li><a href="{u}" target="_blank" rel="noopener">{n}</a></li>' for n, u in [
-        ('Games on itch.io', 'https://dharmikgohil.itch.io/'), ('LowXena card game', 'https://lowxena.dharmikgohil.art/'),
-        ('Playzy browser games', 'https://www.playzyy.me/'), ('Hewn Craft Studio', 'https://www.hewncraftstudio.tech/'),
-        ('Games on Google Play', 'https://play.google.com/store/apps/dev?id=6416604344960601595'),
-        ('GitHub', 'https://github.com/DharmikGohil013'), ('LinkedIn', 'https://www.linkedin.com/in/dharmikgohil086/'),
-        ('X / Twitter', 'https://x.com/Dharmik086'), ('Fiverr', 'https://www.fiverr.com/s/2pAgZwq')])
-    return f'''
-  <aside class="link-hub" aria-label="Site directory">
-    <div class="link-hub-grid">
-      <div><h2>Explore</h2><ul>{pages}</ul></div>
-      <div><h2>Blog topics</h2><ul>{topics}</ul></div>
-      <div><h2>Latest articles</h2><ul>{latest}</ul></div>
-      <div><h2>Elsewhere</h2><ul>{work}</ul></div>
-    </div>
-    <p class="link-hub-note">Dharmik Gohil is a Unity game developer and XR / full-stack engineer based in Surat, Gujarat, India, working remotely with studios and founders worldwide. <a href="{prefix}services.html">See services</a> or <a href="{prefix}contact.html">get in touch</a> for a free consultation.</p>
-  </aside>'''
-
-
-def colophon():
-    return '''
-  <footer class="container">
-    <div class="colophon-footer">
-      <div class="colophon-sig">THE DHARMIK GOHIL CHRONICLE · <span>DESIGNED WITH INK &amp; PAPER</span></div>
-      <a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener noreferrer" class="footer-fiverr-link" aria-label="Hire Dharmik Gohil on Fiverr" title="Hire Dharmik Gohil on Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1DBF73"/><path fill="#ffffff" d="M8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/><circle cx="15.2" cy="7.2" r="1.35" fill="#ffffff"/></svg><span>FIVERR</span></a>
-      <div class="colophon-sig text-end">© 2026 DHARMIK GOHIL. ALL RIGHTS RESERVED.</div>
-    </div>
-  </footer>'''
-
-
+# ----------------------------------------------------------------- page head / scripts (header, menu, footer: chrome.py)
 def head_common(prefix, title, description, canonical, og_image, og_type, extra_meta='', schema=''):
     fonts = 'https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,900;1,900&display=swap'
     return f'''<!DOCTYPE html>
@@ -291,7 +199,7 @@ def head_common(prefix, title, description, canonical, og_image, og_type, extra_
   <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@Dharmik086"><meta name="twitter:creator" content="@Dharmik086">
   <meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{og_image}">
   {extra_meta}
-  <link rel="icon" type="image/png" href="{prefix}assets/img/dlogo.png"><link rel="apple-touch-icon" href="{prefix}assets/img/dlogo.png">
+  {chrome.head_links(prefix)}
   <link rel="alternate" type="application/rss+xml" title="Dharmik Gohil – Blog" href="{SITE}/feed.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="{fonts}">
@@ -304,6 +212,7 @@ def head_common(prefix, title, description, canonical, og_image, og_type, extra_
   <link rel="stylesheet" href="{prefix}assets/css/global-multilingual.css">
   <link rel="stylesheet" href="{prefix}assets/css/blog-post.css">
   <link rel="stylesheet" href="{prefix}assets/css/motion.css">
+  {chrome.css(prefix)}
   <meta name="google-adsense-account" content="ca-pub-4658801537271443">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4658801537271443" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="/assets/css/analytics-consent.css?v=20261222.4">
@@ -315,6 +224,7 @@ def head_common(prefix, title, description, canonical, og_image, og_type, extra_
 def foot_scripts(prefix):
     return f'''
   <script src="{prefix}assets/vendor/glightbox/js/glightbox.min.js" defer></script>
+  {chrome.script(prefix)}
   <script src="{prefix}assets/js/blog-post.js" defer></script>
   <script src="{prefix}assets/js/motion.js" defer></script>
   <script src="{prefix}assets/js/global-multilingual.js?v=20261221.2" defer></script>
@@ -385,7 +295,6 @@ def render_post(slug, bodies):
              + f'<meta name="keywords" content="{esc(", ".join(p["tags"] + [topic["name"], "Dharmik Gohil"]))}">'
              + f'<link rel="preload" as="image" href="{esc(cover_src)}" fetchpriority="high">')
     head = head_common(prefix, p['seo_title'], p['description'], url, cover_abs, 'article', extra, jsonld(ld))
-    drawer, header = nav_html(prefix, 'blog')
 
     toc_li = ''.join(f'<li><a href="#{i}">{esc(t)}</a></li>' for i, t in toc)
     toc_block = f'<nav class="toc" aria-label="Table of contents"><p class="toc-title">On this page</p><ol>{toc_li}</ol></nav>'
@@ -395,10 +304,10 @@ def render_post(slug, bodies):
     tags = ''.join(f'<span class="tech-badge">{esc(t)}</span>' for t in p['tags'])
     share_u = url
     return f'''{head}
-<body class="blog-post-page index-page">
+<body class="blog-post-page index-page pg">
   <div class="read-progress" aria-hidden="true"><i></i></div>
-{drawer}
-  <main class="main">{header}
+  {chrome.top(prefix, 'blog')}
+  <main class="main" id="main" tabindex="-1">
     <div class="post-shell">
       {crumbs_html([('Home', prefix + 'index.html'), ('Blog', prefix + 'blog.html'), (topic['name'], f'topics/{p["topic"]}.html'), (trunc(title, 56), '')])}
       <div class="post-grid">
@@ -445,9 +354,9 @@ def render_post(slug, bodies):
       </div>
       <section class="related" aria-labelledby="rel-h"><h2 class="block-label" id="rel-h">Keep reading</h2>
         <div class="card-grid">{''.join(card_html(r, prefix) for r in rel)}</div></section>
-      {link_hub(prefix)}
     </div>
-  </main>{colophon()}
+  </main>
+  {chrome.footer(prefix)}
 {foot_scripts(prefix)}'''
 
 
@@ -463,14 +372,13 @@ def render_topic(tkey, prefix='../../'):
              {'@type': 'ListItem', 'position': i + 1, 'url': post_url(s), 'name': EXTRACTED[s]['title']} for i, s in enumerate(posts)]}},
         breadcrumb_ld(trail)]}
     head = head_common(prefix, t['title'], t['description'], url, abs_url(EXTRACTED[posts[0]]['cover']), 'website', '', jsonld(ld))
-    drawer, header = nav_html(prefix, 'blog')
     nav = ''.join(f'<li><a href="{k}.html"{" aria-current=page" if k == tkey else ""}><i class="bi {v["icon"]}"></i> {esc(v["short"])}</a></li>' for k, v in TOPICS.items())
     svc_label, svc_href = t['service']
     return f'''{head}
-<body class="blog-post-page index-page">
+<body class="blog-post-page index-page pg">
   <div class="read-progress" aria-hidden="true"><i></i></div>
-{drawer}
-  <main class="main">{header}
+  {chrome.top(prefix, 'blog')}
+  <main class="main" id="main" tabindex="-1">
     <div class="post-shell">
       {crumbs_html([('Home', prefix + 'index.html'), ('Blog', prefix + 'blog.html'), (t['name'], '')])}
       <header class="hub-hero">
@@ -483,9 +391,9 @@ def render_topic(tkey, prefix='../../'):
       <ul class="topic-nav" aria-label="Blog topics">{nav}</ul>
       <div class="card-grid">{''.join(card_html(s, prefix) for s in posts)}</div>
       <div class="cta-bar" style="max-width:none"><h3>Have a {esc(t['short'].lower())} project in mind?</h3><p>I am available for freelance and contract work worldwide. Tell me what you are building.</p><a class="cta-btn" href="{prefix}contact.html"><i class="bi bi-send"></i> Get a free consultation</a></div>
-      {link_hub(prefix)}
     </div>
-  </main>{colophon()}
+  </main>
+  {chrome.footer(prefix)}
 {foot_scripts(prefix)}'''
 
 
@@ -504,7 +412,6 @@ def render_index(prefix=''):
              {'@type': 'ListItem', 'position': i + 1, 'url': post_url(s), 'name': EXTRACTED[s]['title']} for i, s in enumerate(allp)]}},
         breadcrumb_ld(trail)]}
     head = head_common(prefix, title, desc, url, abs_url(EXTRACTED[allp[0]]['cover']), 'website', '', jsonld(ld))
-    drawer, header = nav_html(prefix, 'blog')
     nav = ''.join(f'<li><a href="blog/topics/{k}.html"><i class="bi {v["icon"]}"></i> {esc(v["short"])} <small>({len(v["posts"])})</small></a></li>' for k, v in TOPICS.items())
     feat = allp[0]
     fp, fm = POSTS[feat], EXTRACTED[feat]
@@ -512,10 +419,10 @@ def render_index(prefix=''):
     cards = ''.join(card_html(s, prefix) for s in allp[1:])
     hubs = ''.join(f'<a class="hub-link" href="blog/topics/{k}.html"><i class="bi {v["icon"]}"></i><strong>{esc(v["name"])}</strong><span>{esc(trunc(v["intro"], 110))}</span></a>' for k, v in TOPICS.items())
     return f'''{head}
-<body class="blog-post-page index-page">
+<body class="blog-post-page index-page pg">
   <div class="read-progress" aria-hidden="true"><i></i></div>
-{drawer}
-  <main class="main">{header}
+  {chrome.top(prefix, 'blog')}
+  <main class="main" id="main" tabindex="-1">
     <div class="post-shell">
       {crumbs_html([('Home', 'index.html'), ('Blog', '')])}
       <header class="hub-hero">
@@ -531,9 +438,9 @@ def render_index(prefix=''):
       </a>
       <div class="card-grid">{cards}</div>
       <section class="related" aria-labelledby="hub-h"><h2 class="block-label" id="hub-h">Browse by topic</h2><div class="hub-index" style="margin-top:0">{hubs}</div></section>
-      {link_hub(prefix)}
     </div>
-  </main>{colophon()}
+  </main>
+  {chrome.footer(prefix)}
 {foot_scripts(prefix)}'''
 
 
@@ -628,8 +535,7 @@ def main():
     os.makedirs(os.path.join(ROOT, 'blog', 'topics'), exist_ok=True)
     for t in TOPICS:
         open(os.path.join(ROOT, 'blog', 'topics', t + '.html'), 'w', encoding='utf-8', newline='\n').write(render_topic(t))
-    open(os.path.join(ROOT, 'blog.html'), 'w', encoding='utf-8', newline='\n').write(render_index())
-    update_sitemap()
+    open(os.path.join(ROOT, 'blog.html'), 'w', encoding='utf-8', newline='\n').write(render_index())
     update_llms()
     write_feed()
     print(f'built {len(POSTS)} posts, {len(TOPICS)} topic hubs, blog index, sitemap, llms.txt, feed.xml')

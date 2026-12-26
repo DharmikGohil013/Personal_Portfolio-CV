@@ -77,7 +77,8 @@
 
     // Direct child of the nav bar so it stays visible when the social links
     // collapse below 1200px (index.css positions it per breakpoint).
-    var host = document.querySelector('.masthead .masthead-nav-bar') ||
+    var host = document.querySelector('[data-theme-slot]') ||
+               document.querySelector('.masthead .masthead-nav-bar') ||
                document.querySelector('.masthead-nav-bar');
     if (host) {
       host.appendChild(btn);

@@ -184,7 +184,6 @@ GAME_META = {
         'os': 'Windows, macOS',
         'image': SITE + '/assets/img/masonry-portfolio/dharmik-gohil-unity-game-development-project.png',
         'image_alt': 'Simple Car Game Unity 3D driving prototype by Dharmik Gohil',
-        'play_url': SITE + '/game2.html',
         'datePublished': '2024-06-01',
     },
     'game3.html': {
@@ -200,11 +199,11 @@ GAME_META = {
     'game4.html': {
         'name': 'Mavericks Battlegrounds',
         'genre': ['Multiplayer FPS', 'Battle Arena', 'Tactical Shooter'],
-        'platform': ['PC', 'Windows', 'WebGL'],
-        'os': 'Windows, Web Browser',
-        'image': SITE + '/assets/img/mavericks-gameplay-1.png',
+        'platform': ['PC', 'Windows'],
+        'os': 'Windows',
+        'image': SITE + '/assets/img/portfolio/mavericks-battleground-thumbnail.jpg',
         'image_alt': 'Mavericks Battlegrounds Unity 6 Photon PUN multiplayer gameplay screenshot',
-        'play_url': 'https://dharmikgohil.itch.io/mavericks-battlegrounds',
+        'play_url': 'https://dharmikgohil.itch.io/mavericks-battlegrounds-the-war-zone',
         'datePublished': '2025-06-12',
     },
     'game5.html': {
@@ -214,18 +213,43 @@ GAME_META = {
         'os': 'Windows, macOS',
         'image': SITE + '/assets/img/masonry-portfolio/dharmik-gohil-animal-kill-game-project.png',
         'image_alt': 'Animal Hunting Game Unity 3D simulation by Dharmik Gohil',
-        'play_url': 'https://github.com/DharmikGohil013',
         'datePublished': '2024-06-15',
     },
     'game6.html': {
         'name': 'Hook Shot',
-        'genre': ['2D Physics', 'Grappling Arcade', 'Mobile Action'],
-        'platform': ['Android', 'Mobile', 'WebGL'],
-        'os': 'Android, iOS, Web Browser',
+        'genre': ['Puzzle', 'Timing', 'Mobile Arcade'],
+        'platform': ['Android', 'macOS'],
+        'os': 'Android, macOS',
         'image': SITE + '/assets/img/portfolio/hookshot-cover.webp',
-        'image_alt': 'Hook Shot Unity 2D mobile grappling hook game by Dharmik Gohil',
+        'image_alt': 'Hook Shot mobile puzzle game by Dharmik Gohil',
         'play_url': 'https://dharmikgohil.itch.io/hook-shot',
         'datePublished': '2025-02-01',
+    },
+    'game7.html': {
+        'name': 'Bloom Loop',
+        'genre': ['Puzzle', 'Colour Matching', 'Casual'],
+        'platform': ['Android'],
+        'os': 'Android',
+        'image': SITE + '/assets/img/portfolio/bloom-loop-cover.webp',
+        'image_alt': 'Bloom Loop garden puzzle game for Android by Dharmik Gohil',
+        'play_url': 'https://dharmikgohil.itch.io/bloom-loop',
+    },
+    'game8.html': {
+        'name': 'Candy Crown',
+        'genre': ['Match-3', 'Puzzle', 'Casual'],
+        'platform': ['Mobile'],
+        'os': 'Android',
+        'image': SITE + '/assets/img/portfolio/candy-crown-cover.webp',
+        'image_alt': 'Candy Crown match-3 puzzle game by Dharmik Gohil',
+    },
+    'game9.html': {
+        'name': 'Ludo Boom King',
+        'genre': ['Board Game', 'Multiplayer', 'Casual'],
+        'platform': ['Android'],
+        'os': 'Android',
+        'image': SITE + '/assets/img/portfolio/ludo-boom-king-cover.webp',
+        'image_alt': 'Ludo Boom King mobile multiplayer Ludo game by Dharmik Gohil',
+        'play_url': 'https://play.google.com/store/apps/details?id=com.hewncraftstudio.ludoboomking',
     },
     'mb-the-pack-unites.html': {
         'name': 'Mavericks Battleground 2.0: The Pack Unites',
@@ -234,8 +258,6 @@ GAME_META = {
         'os': 'Windows, macOS, Linux',
         'image': SITE + '/assets/img/mb-pack-unites.jpg',
         'image_alt': 'Mavericks Battleground 2.0 The Pack Unites key art by Dharmik Gohil',
-        'play_url': SITE + '/mb-the-pack-unites/',
-        'datePublished': '2028-06-12',
     },
     'mb-the-pack-unites/index.html': {
         'name': 'Mavericks Battleground 2.0: The Pack Unites',
@@ -244,8 +266,6 @@ GAME_META = {
         'os': 'Windows, macOS, Linux',
         'image': SITE + '/mb-the-pack-unites/assets/images/intro-banner.jpg',
         'image_alt': 'The Pack Unites futuristic 5v5 tactical game banner',
-        'play_url': SITE + '/mb-the-pack-unites/',
-        'datePublished': '2028-06-12',
     },
     'mb-the-pack-unites/learn-more.html': {
         'name': 'Mavericks Battleground 2.0: The Pack Unites — Features & Gameplay',
@@ -254,8 +274,6 @@ GAME_META = {
         'os': 'Windows, macOS, Linux',
         'image': SITE + '/mb-the-pack-unites/assets/images/flying-car-1.jpg',
         'image_alt': 'Aerial combat vehicles in Mavericks Battleground 2.0 The Pack Unites',
-        'play_url': SITE + '/mb-the-pack-unites/learn-more.html',
-        'datePublished': '2028-06-12',
     },
 }
 
@@ -269,7 +287,7 @@ PAGE_IMAGES = {
         'Unity games, multiplayer FPS, and XR portfolio by Dharmik Gohil',
     ),
     'about.html': (
-        SITE + '/assets/img/dharmik-gohil-professional-headshot-photo.png',
+        SITE + '/assets/img/dharmik-profile-photo-2026.jpg',
         'Dharmik Gohil, Unity game developer and XR engineer in Surat, India',
     ),
     'services.html': (
@@ -418,7 +436,7 @@ def build_graph(rel, url, title, desc, raw):
 
     if rel == 'portfolio.html':
         items = []
-        for idx, grel in enumerate(['game4.html', 'ludo-game-ui.html', 'game1.html', 'game3.html', 'game6.html', 'game5.html', 'game2.html', 'mb-the-pack-unites.html'], 1):
+        for idx, grel in enumerate(['game4.html', 'game9.html', 'game7.html', 'game8.html', 'ludo-game-ui.html', 'game6.html', 'game3.html', 'game1.html', 'game2.html', 'game5.html', 'mb-the-pack-unites.html'], 1):
             gname = GAME_META[grel]['name'] if grel in GAME_META else 'Ludo Game UI'
             items.append({'@type': 'ListItem', 'position': idx, 'url': SITE + '/' + grel, 'name': gname})
         graph[-1]['mainEntity'] = {'@type': 'ItemList', 'numberOfItems': len(items), 'itemListElement': items}
@@ -438,15 +456,17 @@ def build_graph(rel, url, title, desc, raw):
             'genre': gm['genre'],
             'author': {'@id': PERSON['@id']},
             'publisher': {'@id': PERSON['@id']},
-            'datePublished': gm['datePublished'],
-            'offers': {
+        }
+        if 'datePublished' in gm:
+            game_entity['datePublished'] = gm['datePublished']
+        if 'play_url' in gm:                       # only released, downloadable games get an offer
+            game_entity['offers'] = {
                 '@type': 'Offer',
                 'price': '0',
                 'priceCurrency': 'USD',
                 'availability': 'https://schema.org/InStock',
                 'url': gm['play_url'],
-            },
-        }
+            }
         graph[-1]['mainEntity'] = {'@id': url + '#game'}
         graph.append(game_entity)
     elif rel == 'ludo-game-ui.html':
@@ -607,9 +627,6 @@ def setup():
         raw = re.sub(r'<meta\b[^>]*name=["\'](?:robots|googlebot|bingbot)["\'][^>]*>', '', read(p), flags=re.I)
         write(p, raw.replace('</head>', '<meta name="robots" content="noindex, follow">\n</head>', 1))
     write(ROOT / 'robots.txt', ROBOTS_TXT)
-    raw = read(ROOT / 'sitemap.xml')
-    raw = re.sub(r'\s*<(lastmod|priority|changefreq)>[^<]*</\1>', '', raw)
-    write(ROOT / 'sitemap.xml', raw)
 
 
 def check():

@@ -1,0 +1,370 @@
+[
+ {
+  "name": "01 / RECOGNITIONS",
+  "items": [
+   {
+    "title": "NPTEL DSA with Java",
+    "img": "assets/img/Cer/1.jpg",
+    "alt": "NPTEL DSA with Java Certificate",
+    "badge": "Achievement",
+    "pill": "Certified",
+    "meta": "Completed 2024",
+    "desc": "Comprehensive certification showcasing proficiency in core data structures and advanced algorithms implemented in Java through NPTEL.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/10fyM4RjQnd6qBhr-30kK-eW3GnWvYLf4/view?usp=drive_link"
+     ]
+    ]
+   },
+   {
+    "title": "Code Raider Clash – 1st Rank",
+    "img": "assets/img/Cer/images.jpg",
+    "alt": "Code Raider Clash 1st Rank",
+    "badge": "Achievement",
+    "pill": "1st Rank",
+    "meta": "Competition Winner",
+    "desc": "Secured 1st rank in the \"Code Raider Clash\" competitive programming competition hosted by DEPSTAR College at CHARUSAT University.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1HAT6VD7gDQ5_xn15_eVMGcsMDQg6-Ebk/view?usp=drive_link"
+     ]
+    ]
+   },
+   {
+    "title": "HackerRank C# Basic",
+    "img": "assets/img/Cer/11.jpg",
+    "alt": "HackerRank C# Basic Certificate",
+    "badge": "Achievement",
+    "pill": "Certified",
+    "meta": "HackerRank Certified",
+    "desc": "Earned HackerRank C# Certification, validating skills in C# programming and problem-solving.",
+    "links": [
+     [
+      "View Certificate",
+      "https://www.hackerrank.com/certificates/iframe/f0ec81cd0589"
+     ]
+    ]
+   },
+   {
+    "title": "Web 3.0 Project at Technook Pro",
+    "img": "assets/img/Cer/12.jpg",
+    "alt": "Web 3.0 Project at Technook Pro",
+    "badge": "Achievement",
+    "pill": "Internship",
+    "meta": "Professional Experience",
+    "desc": "Completed Web 3.0 development internship focusing on blockchain technology, dApps, smart contracts, and Web3 development practices.",
+    "links": [
+     [
+      "Internship Cert",
+      "https://drive.google.com/file/d/1QpViYnj7yfiFMvlsdorI4lIuISOcx2FO/view?usp=drive_link"
+     ],
+     [
+      "Offer Letter",
+      "https://drive.google.com/file/d/1wecLs0kkqwPDM5_wiVb-QeJcV4AbO4SK/view?usp=drive_link"
+     ]
+    ]
+   },
+   {
+    "title": "Google Cloud Impact Hackathon",
+    "img": "assets/img/Cer/13.jpg",
+    "alt": "Google Cloud Impact Hackathon",
+    "badge": "Achievement",
+    "pill": "Hackathon",
+    "meta": "Google Cloud",
+    "desc": "Developed a Web 3.0 project during an internship, gaining experience in blockchain and decentralized tech.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1841zh602nc0RXIuiryb3wgKrdohY5gzV/view?usp=drive_link"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "02 / KNOWLEDGE BASE",
+  "items": [
+   {
+    "title": "Java from Beginner to Master",
+    "img": "assets/img/Cer/8.jpg",
+    "alt": "Java from Beginner to Master Course",
+    "badge": "Learning",
+    "pill": "Course",
+    "meta": "Udemy Course",
+    "desc": "Completed a comprehensive Java course on Udemy, building a strong foundation in Java programming.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1rWywyan2-RrT5_aUG4aHIYd3-ruvRY8g/view?usp=drive_link"
+     ]
+    ]
+   },
+   {
+    "title": "C & C++ Programming",
+    "img": "assets/img/Cer/2.jpg",
+    "alt": "C & C++ Programming Course",
+    "badge": "Learning",
+    "pill": "A+ Grade",
+    "meta": "CDMI Institute",
+    "desc": "Earned an A+ grade in a C & C++ course at Creative Design & Multimedia Institute.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1N7b0S4DX6pHi2xFKjocrusdcfwZ6FNxj/view?usp=drive_link"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "03 / COLLABORATIVE EXERCISES",
+  "items": [
+   {
+    "title": "AWS Students Community Day",
+    "img": "assets/img/Cer/images.jpg",
+    "alt": "AWS Students Community Day",
+    "badge": "Participate",
+    "pill": "AWS Event",
+    "meta": "September 27, 2024",
+    "desc": "Participated in AWS Students Community Day at CHARUSAT on September 27, 2024.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1E_MtTjt7yAivM7P8JWSsIEaCi5EVxTJd/view?usp=drive_link"
+     ]
+    ]
+   },
+   {
+    "title": "Bharat Blockchain Yatra",
+    "img": "assets/img/Cer/6.jpg",
+    "alt": "Bharat Blockchain Yatra",
+    "badge": "Participate",
+    "pill": "Blockchain",
+    "meta": "March 5, 2024",
+    "desc": "Recognized for participation in Bharat Blockchain Yatra on March 5, 2024.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1SJ7wHyweiakqu03csNXPHOgG5_65d_0s/view?usp=drive_link"
+     ]
+    ]
+   },
+   {
+    "title": "Fashion Show at CHARUSAT",
+    "img": "assets/img/Cer/images.jpg",
+    "alt": "Fashion Show at CHARUSAT",
+    "badge": "Participate",
+    "pill": "Event",
+    "meta": "January 2024",
+    "desc": "Participated in the Fashion Show at CHARUSAT from January 2024 to January 31, 2024.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1IRuyOF6duBgI-eoogG8NFqtXFABg8gwL/view?usp=drive_link"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "04 / HACKATHONS & WORKSHOPS",
+  "items": [
+   {
+    "title": "HackConclave'24",
+    "img": "assets/img/Cer/9.jpg",
+    "alt": "HackConclave'24 at IIT Guwahati",
+    "badge": "Hackathon",
+    "pill": "IIT Guwahati",
+    "meta": "IIT Guwahati",
+    "desc": "Participated in HackConclave'24 at IIT Guwahati under Research & Industrial Conclave.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1hQlBOnd_6l6sxh_WfEebbOSisrFK-vbj/view?usp=drive_link"
+     ]
+    ]
+   },
+   {
+    "title": "Game Dev Workshop IIT Bombay 2k24",
+    "img": "assets/img/Cer/3.jpg",
+    "alt": "Game Dev Workshop by IIT Bombay",
+    "badge": "Workshop",
+    "pill": "IIT Bombay",
+    "meta": "Techfest IIT Bombay",
+    "desc": "Completed a Game Development workshop by Techfest, IIT Bombay.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1PjZ4lNQndANnHXuRkUS_TX4LJZbVidDn/view?usp=sharing"
+     ]
+    ]
+   },
+   {
+    "title": "Game Dev Workshop IIT Bombay 2k25",
+    "img": "assets/img/Cer/3.jpg",
+    "alt": "Game Dev Workshop by IIT Bombay 2k25",
+    "badge": "Workshop",
+    "pill": "IIT Bombay",
+    "meta": "Techfest IIT Bombay",
+    "desc": "Completed a Game Development workshop by Techfest, IIT Bombay.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1TtLgU6UvrrdXN5o-Z8B2bIZNIb2FEwgs/view?usp=sharing"
+     ]
+    ]
+   },
+   {
+    "title": "Frolic 2024 Code-A-Thon",
+    "img": "assets/img/Cer/7.jpg",
+    "alt": "Frolic 2024 Code-A-Thon",
+    "badge": "Hackathon",
+    "pill": "Code-A-Thon",
+    "meta": "Darshan University",
+    "desc": "Participated in the Code-A-Thon at Frolic 2024, Darshan University.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1-8-FclZrcfDBBsgiGnSmgvbdIRDRSyYj/view?usp=drive_link"
+     ]
+    ]
+   },
+   {
+    "title": "Odoo x CHARUSAT Hackathon '25",
+    "img": "assets/img/Cer/odoo-logo.png",
+    "alt": "Odoo x CHARUSAT Hackathon '25",
+    "badge": "Hackathon",
+    "pill": "24 Hours",
+    "meta": "02 March 2025",
+    "desc": "Participated in 24 hours hackathon organized by Odoo and CHARUSAT University. Collaborated on innovative solutions using Odoo ERP platform.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/12fys1NzUmmp_FV90M4Q1UICbLymCuxpB/view?usp=sharing"
+     ]
+    ]
+   },
+   {
+    "title": "Hackron – TEKRON 2025",
+    "img": "assets/img/Cer/blinkit-logo.jpeg",
+    "alt": "Hackron - TEKRON 2025",
+    "badge": "Hackathon",
+    "pill": "TEKRON 2025",
+    "meta": "5-6 March 2025",
+    "desc": "Participated in 24-hour Hackron hackathon at Newton School of Technology, ADYPU, Pune. Presented by Ajeenkya DY Patil University with Blinkit.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1FwSXx26Y0FBstvT0_QDVmKSaNcPj4_dK/view?usp=sharing"
+     ]
+    ]
+   },
+   {
+    "title": "CodeArena 1.0",
+    "img": "assets/img/Cer/namespace-logo.png",
+    "alt": "CodeArena 1.0 Hackathon",
+    "badge": "Hackathon",
+    "pill": "24 Hours",
+    "meta": "19-20 July 2025",
+    "desc": "Participated in 24-hour CodeArena 1.0 hackathon at Department of CSE, Darshan University, Rajkot.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/16yRoF11VewDCZTzrboE3j6QtOm1P9YZ2/view?usp=sharing"
+     ]
+    ]
+   },
+   {
+    "title": "HACKHAZARDS '25",
+    "img": "assets/img/Cer/darshan-logo.webp",
+    "alt": "HACKHAZARDS '25",
+    "badge": "Hackathon",
+    "pill": "Online - Global",
+    "meta": "11-27 April 2025",
+    "desc": "World's largest independent community-run hackathon by The NAMESPACE Community. 17,000+ hackers across 25+ countries. Team: BUG BUSTER.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1Xg8-frN80p4Tkt7gfA1Q_pHKq0-CtnMe/view?usp=sharing"
+     ],
+     [
+      "Verify",
+      "https://verification.givemycertificate.com/v/943311c9-5253-44b2-b3b4-ac970fbf0e24"
+     ]
+    ]
+   },
+   {
+    "title": "DATAQUEST HACKATHON 2025",
+    "img": "assets/img/Cer/msbc-logo.png",
+    "alt": "DATAQUEST HACKATHON 2025",
+    "badge": "Hackathon",
+    "pill": "Data Science",
+    "meta": "20 September 2025",
+    "desc": "Participated in DATAQUEST organized by MSBC Group and CHARUSAT University. Data science and ML challenges. Team: Bug Busters.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1CZaBgfBQyZ2sm3V--lHwVT8a0bQaksxZ/view?usp=sharing"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "05 / RAPID SYSTEM DESIGN",
+  "items": [
+   {
+    "title": "Global Game Jam 2026",
+    "img": "assets/img/Cer/game-jam-logo.jpg",
+    "alt": "Global Game Jam 2026 Certificate",
+    "badge": "Game Jam",
+    "pill": "48 Hours",
+    "meta": "January 2026",
+    "desc": "Participated in the world's largest game creation event, developing an innovative game prototype within 48 hours alongside developers worldwide.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1XBBhHxxZfTfY78IHJhOuH5v1uZJfGhJf/view?usp=sharing"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "name": "06 / EXTRA ACTIVITY",
+  "items": [
+   {
+    "title": "Sardar Patel College Event",
+    "img": "assets/img/Cer/images.png",
+    "alt": "Sardar Patel College Event",
+    "badge": "Extra Activity",
+    "pill": "Event",
+    "meta": "February 7-8, 2024",
+    "desc": "Participated in an event at Sardar Patel College of Engineering on February 7-8, 2024.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1hzybXykrM3v1E1owfTEkHFGqo9baY6YP/view?usp=drive_link"
+     ]
+    ]
+   },
+   {
+    "title": "Box Soccer at CHARUSAT",
+    "img": "assets/img/Cer/111.jpg",
+    "alt": "Box Soccer at CHARUSAT",
+    "badge": "Extra Activity",
+    "pill": "Sports",
+    "meta": "January 18-19, 2024",
+    "desc": "Participated in Box Soccer during Cognizance'24 at CHARUSAT on January 18-19, 2024.",
+    "links": [
+     [
+      "View Certificate",
+      "https://drive.google.com/file/d/1Iju-iIfXOetg38L4LPhM5TVhgSau1fhN/view?usp=drive_link"
+     ]
+    ]
+   }
+  ]
+ }
+]

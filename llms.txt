@@ -44,13 +44,13 @@ For complete technical details, specifications, and Q&A context, see [llms-full.
 
 ## Shipped Games & Showcase Pages
 
-- [Mavericks Battlegrounds](https://dharmikgohil.xyz/game4.html): 10-player competitive Unity 6 & Photon PUN multiplayer 3D FPS arena showcased to 5,000+ visitors at CHARUSAT Expo 3.0 ([Play on itch.io](https://dharmikgohil.itch.io/mavericks-battlegrounds))
+- [Mavericks Battlegrounds](https://dharmikgohil.xyz/game4.html): 10-player competitive Unity 6 & Photon PUN multiplayer 3D FPS arena showcased to 5,000+ visitors at CHARUSAT Expo 3.0 ([Play on itch.io](https://dharmikgohil.itch.io/mavericks-battlegrounds-the-war-zone))
 - [Ludo Game UI](https://dharmikgohil.xyz/ludo-game-ui.html): Freelance mobile multiplayer board game UI/UX design system & interactive Figma prototype for iOS, Android, and Unity
 - [LowXena](https://lowxena.dharmikgohil.art/): Real-time multiplayer 3D least-count card game built with React 19 and WebSockets ([Engineering write-up](https://dharmikgohil.xyz/blog/lowxena-game-development-insights.html))
-- [Hook Shot](https://dharmikgohil.xyz/game6.html): Fast-paced Unity 2D mobile grappling hook physics game with DistanceJoint2D pendulum swing controls ([Play on itch.io](https://dharmikgohil.itch.io/hook-shot))
-- [Bloom Loop](https://dharmikgohil.xyz/game7.html): Bloom Loop is an offline Unity 6 garden puzzle for Android: send bee drones around a vine loop, clear flowers by colour and keep the hive from jamming. 1,000 levels.
-- [Candy Crown](https://dharmikgohil.xyz/game8.html): Candy Crown is a Unity 6 match-3 puzzle adventure with 10,000 procedurally generated levels, special candies, boosters and an offline-first cloud save backend.
-- [Ludo Boom King](https://dharmikgohil.xyz/game9.html): Ludo Boom King is a Unity 6 mobile Ludo game with online matches, private friend rooms, vs computer and pass-and-play, backed by a custom Node.js game server.
+- [Hook Shot](https://dharmikgohil.xyz/game6.html): Top-down Unity puzzle game about timing: launch the ball while its direction rotates, break blocks and reach the goal ([Free on itch.io](https://dharmikgohil.itch.io/hook-shot))
+- [Bloom Loop](https://dharmikgohil.xyz/game7.html): Offline colour-matching garden puzzle for Android made in Unity 6, with 30 levels in five chapters ([Free APK on itch.io](https://dharmikgohil.itch.io/bloom-loop))
+- [Candy Crown](https://dharmikgohil.xyz/game8.html): In development. Candy Crown is a Unity 6 match-3 puzzle adventure with 10,000 procedurally generated levels, special candies, boosters and an offline-first cloud save backend.
+- [Ludo Boom King](https://dharmikgohil.xyz/game9.html): Unity 6 mobile Ludo with online matches, friend rooms, vs computer and pass-and-play on a custom Node.js server ([Google Play](https://play.google.com/store/apps/details?id=com.hewncraftstudio.ludoboomking))
 - [Floppy Ball](https://dharmikgohil.xyz/game1.html): 60 FPS Unity 2D mobile arcade game engineered with C# Rigidbody2D impulse and object pooling ([Play on itch.io](https://dharmik086.itch.io/floppy-bird-860))
 - [MiniMario](https://dharmikgohil.xyz/game3.html): Unity 2D retro platformer with Tilemap levels and enemy patrols created at IIT Bombay TechFest workshop ([Play on itch.io](https://dharmikgohil.itch.io/minimario))
 - [Animal Hunting Game](https://dharmikgohil.xyz/game5.html): Unity 3D wildlife hunting simulation with NavMesh animal AI behaviors and dynamic weather

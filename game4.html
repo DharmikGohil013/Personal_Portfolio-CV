@@ -1,362 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="google-adsense-account" content="ca-pub-4658801537271443">
-  <!-- Google tag (gtag.js) -->
-  <link rel="stylesheet" href="/assets/css/analytics-consent.css?v=20261222.4">
-  <script src="/assets/js/analytics-consent.js?v=20261223.1" defer></script>
-
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4658801537271443" crossorigin="anonymous"></script>
   <meta charset="utf-8">
   <!-- theme:head -->
   <script src="assets/js/theme.js?v=20261221.2"></script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
   <!-- /theme:head -->
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>(function(d){if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('motion-ok');setTimeout(function(){if(!window.__motionReady)d.classList.remove('motion-ok')},4500)}})(document.documentElement)</script>
+  <noscript><style>[data-reveal],[data-kinetic]{opacity:1!important;transform:none!important;clip-path:none!important}.post-cover{clip-path:none!important;animation:none!important}</style></noscript>
   <title>Mavericks Battlegrounds | Unity 6 Multiplayer FPS | Dharmik Gohil</title>
 
-  <!-- Favicons - Dharmik Gohil Logo -->
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/dlogo.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/dlogo.png">
-  <link rel="shortcut icon" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="152x152" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="144x144" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="120x120" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="114x114" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="76x76" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="72x72" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="60x60" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="57x57" href="assets/img/dlogo.png">
-  <meta name="msapplication-TileImage" content="assets/img/dlogo.png">
-  <meta name="msapplication-TileColor" content="#2d89ef">
-  <meta name="theme-color" content="#2d89ef">
-  <meta name="apple-mobile-web-app-title" content="Dharmik Gohil">
-  <meta name="application-name" content="Dharmik Gohil">
+  <meta name="author" content="Dharmik Gohil">
+  <meta name="theme-color" content="#f2f0eb">
 
-  <!-- Resource Hints -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
-  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
-  <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+  <link rel="author" href="https://www.linkedin.com/in/dharmikgohil086/">
 
-  <!-- Critical CSS (render-blocking - needed for first paint) -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- Consolidated Stylesheets (Synchronized for Robust Offline & Local Protocol compatibility) -->
-  <link href="index.css" rel="stylesheet">
-  <link href="assets/css/blog-post.css" rel="stylesheet">
-  <link href="assets/css/responsive-global.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-  <!-- Custom Styles (Brutalist Swiper & Details overrides) -->
-  <style>
-    /* Clean overrides to integrate Swiper and details elements with Broadsheet Editorial design */
-    .portfolio-details {
-      padding: 3rem 0 !important;
-      position: relative;
-      background: transparent !important;
-    }
-    
-    .portfolio-details-slider {
-      position: relative !important;
-      border: 4px solid var(--ink) !important;
-      box-shadow: 8px 8px 0px var(--ink) !important;
-      background: var(--ink) !important;
-      margin-bottom: 2rem;
-    }
-
-    /* Restore standard Swiper horizontal sliding layout on details pages (overriding index.css list styling) */
-    .portfolio-details-slider.swiper {
-      overflow: hidden !important;
-      display: block !important;
-    }
-    
-    .portfolio-details-slider .swiper-wrapper {
-      display: flex !important;
-      flex-direction: row !important;
-      overflow: visible !important;
-    }
-    
-    .portfolio-details-slider .swiper-slide {
-      width: 100% !important;
-      flex-shrink: 0 !important;
-      margin-bottom: 0 !important;
-    }
-
-    /* Pagination flex logic defined below */
-
-    .portfolio-details-slider .swiper-button-prev,
-    .portfolio-details-slider .swiper-button-next {
-      display: flex !important;
-    }
-
-    .portfolio-details-slider img {
-      width: 100% !important;
-      height: auto !important;
-      object-fit: cover !important;
-      filter: grayscale(0.2) contrast(1.1) !important;
-      transition: filter 0.3s ease !important;
-      border-radius: 0 !important;
-    }
-
-    .portfolio-details-slider img:hover {
-      filter: grayscale(0) contrast(1) !important;
-    }
-
-    /* Magnifier Zoom overlay on gameplay screenshots */
-    .portfolio-details-slider a.glightbox {
-      display: block !important;
-      position: relative !important;
-      cursor: zoom-in !important;
-    }
-    
-    .portfolio-details-slider a.glightbox::after {
-      content: '\F652'; /* Bootstrap Icon for search/zoom */
-      font-family: 'bootstrap-icons' !important;
-      position: absolute !important;
-      top: 50% !important;
-      left: 50% !important;
-      transform: translate(-50%, -50%) scale(0.8) !important;
-      background: var(--ink) !important;
-      color: var(--paper) !important;
-      border: 2px solid var(--paper) !important;
-      width: 44px !important;
-      height: 44px !important;
-      line-height: 40px !important;
-      text-align: center !important;
-      font-size: 20px !important;
-      opacity: 0 !important;
-      transition: all 0.2s ease !important;
-      z-index: 10 !important;
-      pointer-events: none !important;
-    }
-
-    .portfolio-details-slider a.glightbox:hover::after {
-      opacity: 1 !important;
-      transform: translate(-50%, -50%) scale(1) !important;
-    }
-
-    .portfolio-details-slider .swiper-pagination {
-      display: flex !important;
-      justify-content: center !important;
-      align-items: center !important;
-      gap: 10px !important;
-      position: relative !important;
-      margin: 1.5rem auto 0 auto !important;
-      bottom: 0 !important;
-      height: 24px !important;
-      width: 100% !important;
-      overflow: visible !important;
-      z-index: 10 !important;
-    }
-
-    .portfolio-details-slider .swiper-pagination-bullet {
-      background: var(--ink) !important;
-      opacity: 0.35 !important;
-      width: 12px !important;
-      height: 12px !important;
-      border-radius: 0 !important; /* Brutalist sharp blocks */
-      transition: all 0.2s ease !important;
-      margin: 0 !important; /* Reset default Swiper bullet margins for flex gap */
-      cursor: pointer !important;
-      display: inline-block !important;
-    }
-
-    .portfolio-details-slider .swiper-pagination-bullet-active {
-      background: var(--crimson) !important;
-      opacity: 1 !important;
-      box-shadow: 2px 2px 0px var(--ink) !important;
-      transform: translate(-1px, -1px) !important;
-    }
-
-    /* Premium Swiper Next/Prev Brutalist Buttons */
-    .swiper-button-prev,
-    .swiper-button-next {
-      color: var(--paper) !important;
-      background: var(--ink) !important;
-      width: 40px !important;
-      height: 40px !important;
-      border: 2px solid var(--ink) !important;
-      box-shadow: 3px 3px 0 var(--crimson) !important;
-      transition: all 0.2s ease !important;
-      border-radius: 0 !important;
-    }
-
-    .swiper-button-prev:after,
-    .swiper-button-next:after {
-      font-size: 16px !important;
-      font-weight: 900 !important;
-    }
-
-    .swiper-button-prev:hover,
-    .swiper-button-next:hover {
-      background: var(--crimson) !important;
-      color: var(--paper) !important;
-      transform: translate(-1px, -1px) !important;
-      box-shadow: 4px 4px 0 var(--ink) !important;
-    }
-
-    .portfolio-info {
-      border: 2px solid var(--ink) !important;
-      box-shadow: 6px 6px 0px var(--ink) !important;
-      padding: 1.5rem !important;
-      background: var(--paper) !important;
-      margin-bottom: 2rem;
-    }
-
-    .portfolio-info h3 {
-      font-family: var(--font-display) !important;
-      font-size: 1.8rem !important;
-      text-transform: uppercase !important;
-      letter-spacing: 0.05em !important;
-      border-bottom: 2px solid var(--ink) !important;
-      padding-bottom: 0.5rem !important;
-      margin-bottom: 1rem !important;
-    }
-
-    .portfolio-info ul {
-      list-style: none !important;
-      padding: 0 !important;
-      margin: 0 !important;
-    }
-
-    .portfolio-info ul li {
-      padding: 0.5rem 0 !important;
-      border-bottom: 1px solid var(--rule) !important;
-      font-family: var(--font-mono) !important;
-      font-size: 13px !important;
-    }
-
-    .portfolio-info ul li:last-child {
-      border-bottom: none !important;
-    }
-
-    .portfolio-info ul li strong {
-      color: var(--crimson) !important;
-      text-transform: uppercase !important;
-      font-size: 11px !important;
-      letter-spacing: 0.05em !important;
-      display: inline-block;
-      width: 120px;
-    }
-
-    .portfolio-info ul li a {
-      color: var(--ink) !important;
-      text-decoration: none !important;
-      border-bottom: 1px dashed var(--crimson) !important;
-      font-weight: bold !important;
-    }
-
-    .portfolio-info ul li a:hover {
-      color: var(--crimson) !important;
-      border-bottom-style: solid !important;
-    }
-
-    .portfolio-description h2 {
-      font-family: var(--font-display) !important;
-      font-size: 2.2rem !important;
-      text-transform: uppercase !important;
-      margin-bottom: 1rem !important;
-      border-bottom: 2px solid var(--ink) !important;
-      padding-bottom: 0.25rem !important;
-    }
-
-    .portfolio-description p {
-      font-family: var(--font-mono) !important;
-      font-size: 13.5px !important;
-      opacity: 0.75 !important;
-      line-height: 1.7 !important;
-      margin-bottom: 1.5rem !important;
-    }
-
-    .technical-details-card {
-      border: 2px solid var(--ink) !important;
-      box-shadow: 6px 6px 0px var(--ink) !important;
-      padding: 1.5rem !important;
-      background: var(--paper) !important;
-      margin-top: 2rem;
-    }
-
-    .technical-details-card h3 {
-      font-family: var(--font-display) !important;
-      font-size: 1.8rem !important;
-      text-transform: uppercase !important;
-      border-bottom: 2px solid var(--ink) !important;
-      padding-bottom: 0.5rem !important;
-      margin-bottom: 1rem !important;
-    }
-
-    .editorial-pull-quote {
-      font-family: var(--font-editorial) !important;
-      font-style: italic !important;
-      font-weight: 900 !important;
-      font-size: 1.35rem !important;
-      line-height: 1.4 !important;
-      color: var(--ink) !important;
-      border-left: 4px solid var(--crimson) !important;
-      padding-left: 1rem !important;
-      margin: 1.5rem 0 !important;
-    }
-
-    .btn-brutalist-play {
-      font-family: var(--font-mono) !important;
-      font-size: 11px !important;
-      font-weight: 700 !important;
-      text-transform: uppercase !important;
-      letter-spacing: 0.15em !important;
-      color: var(--paper) !important;
-      background-color: var(--ink) !important;
-      border: 2px solid var(--ink) !important;
-      box-shadow: 4px 4px 0px var(--crimson) !important;
-      padding: 0.8rem 1.5rem !important;
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 0.5rem !important;
-      text-decoration: none !important;
-      transition: transform 0.2s ease, box-shadow 0.2s ease !important;
-    }
-
-    .btn-brutalist-play:hover {
-      transform: translate(-2px, -2px) !important;
-      box-shadow: 6px 6px 0px var(--crimson) !important;
-      color: var(--paper) !important;
-      background-color: var(--ink) !important;
-    }
-
-    .btn-brutalist-play i {
-      color: var(--paper) !important;
-    }
-  </style>
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/icon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="assets/img/icons/icon-192.png"><link rel="apple-touch-icon" href="assets/img/icons/icon-180.png">
+  <link rel="alternate" type="application/rss+xml" title="Dharmik Gohil – Blog" href="https://dharmikgohil.xyz/feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,900;1,900&display=swap">
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="assets/css/responsive-global.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/vendor/glightbox/css/glightbox.min.css">
   <link rel="stylesheet" href="assets/css/global-multilingual.css">
-
+  <link rel="stylesheet" href="assets/css/blog-post.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261226.2">
+  <meta name="google-adsense-account" content="ca-pub-4658801537271443">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4658801537271443" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/css/analytics-consent.css?v=20261222.4">
+  <script src="/assets/js/analytics-consent.js?v=20261223.1" defer></script>
+  
 <meta name="description" content="Explore Mavericks Battlegrounds, a 10-player Unity 6 multiplayer FPS built with Photon PUN and showcased to 5,000+ visitors at CHARUSAT Expo 3.0.">
 <link rel="canonical" href="https://dharmikgohil.xyz/game4.html">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -366,291 +45,103 @@
 <meta property="og:url" content="https://dharmikgohil.xyz/game4.html">
 <meta property="og:title" content="Mavericks Battlegrounds | Unity 6 Multiplayer FPS | Dharmik Gohil">
 <meta property="og:description" content="Explore Mavericks Battlegrounds, a 10-player Unity 6 multiplayer FPS built with Photon PUN and showcased to 5,000+ visitors at CHARUSAT Expo 3.0.">
-<meta property="og:image" content="https://dharmikgohil.xyz/assets/img/mavericks-gameplay-1.png">
+<meta property="og:image" content="https://dharmikgohil.xyz/assets/img/portfolio/mavericks-battleground-thumbnail.jpg">
 <meta property="og:image:alt" content="Mavericks Battlegrounds Unity 6 Photon PUN multiplayer gameplay screenshot">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@Dharmik086">
 <meta name="twitter:creator" content="@Dharmik086">
 <meta name="twitter:title" content="Mavericks Battlegrounds | Unity 6 Multiplayer FPS | Dharmik Gohil">
 <meta name="twitter:description" content="Explore Mavericks Battlegrounds, a 10-player Unity 6 multiplayer FPS built with Photon PUN and showcased to 5,000+ visitors at CHARUSAT Expo 3.0.">
-<meta name="twitter:image" content="https://dharmikgohil.xyz/assets/img/mavericks-gameplay-1.png">
+<meta name="twitter:image" content="https://dharmikgohil.xyz/assets/img/portfolio/mavericks-battleground-thumbnail.jpg">
 <meta name="twitter:image:alt" content="Mavericks Battlegrounds Unity 6 Photon PUN multiplayer gameplay screenshot">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://dharmikgohil.xyz/#person", "name": "Dharmik Gohil", "alternateName": ["dharmikgohil", "gohil dharmik", "Dharmik Gohil Unity Developer"], "url": "https://dharmikgohil.xyz/about.html", "jobTitle": "Unity Game Developer, Multiplayer & XR Engineer", "description": "Unity game developer, multiplayer networking engineer, and XR/full-stack developer based in Surat, Gujarat, India. Builds Unity 2D/3D games, Photon PUN/Fusion multiplayer systems, OpenXR/AR Foundation apps, and MERN web applications for clients worldwide.", "image": "https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg", "email": "mailto:dharmikgohil.work@gmail.com", "telephone": "+91-9624105887", "address": {"@type": "PostalAddress", "streetAddress": "7, Dharmanandan Bungalows, Katargam", "addressLocality": "Surat", "addressRegion": "Gujarat", "postalCode": "395004", "addressCountry": "IN"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "CHARUSAT University (DEPSTAR College)", "sameAs": "https://www.charusat.ac.in/"}, "worksFor": {"@type": "Organization", "name": "Qevaron Technology", "url": "https://www.qevaron.com/"}, "knowsAbout": ["Unity 6", "Unity 3D Game Development", "Unity 2D Game Development", "C# Game Programming", "Photon PUN", "Photon Fusion", "Multiplayer Networking", "WebSockets", "Unity XR Interaction Toolkit", "OpenXR", "AR Foundation", "Meta Quest SDK", "Mobile Game Optimization", "Universal Render Pipeline (URP)", "Game UI/UX Design (Figma)", "React.js", "Node.js", "MongoDB", "WebGL / HTML5 Games"], "award": ["IIT Bombay Techfest 2025 Winner", "Code Raider Clash 1st Rank", "Hack-A-Vation Winner", "CHARUSAT Expo 3.0 Featured Project (Mavericks Battlegrounds)", "Global Game Jam 2026 Participant"], "sameAs": ["https://github.com/DharmikGohil013", "https://www.linkedin.com/in/dharmikgohil086/", "https://x.com/Dharmik086", "https://dharmikgohil.itch.io/", "https://play.google.com/store/apps/details?id=com.dharmikgohilfun.crossout"]}, {"@type": "WebSite", "@id": "https://dharmikgohil.xyz/#website", "url": "https://dharmikgohil.xyz/", "name": "Dharmik Gohil", "inLanguage": "en", "publisher": {"@id": "https://dharmikgohil.xyz/#person"}}, {"@type": "WebPage", "@id": "https://dharmikgohil.xyz/game4.html#webpage", "url": "https://dharmikgohil.xyz/game4.html", "name": "Mavericks Battlegrounds | Unity 6 Multiplayer FPS | Dharmik Gohil", "description": "Explore Mavericks Battlegrounds, a 10-player Unity 6 multiplayer FPS built with Photon PUN and showcased to 5,000+ visitors at CHARUSAT Expo 3.0.", "inLanguage": "en", "isPartOf": {"@id": "https://dharmikgohil.xyz/#website"}, "about": {"@id": "https://dharmikgohil.xyz/#person"}, "mainEntity": {"@id": "https://dharmikgohil.xyz/game4.html#game"}}, {"@type": ["SoftwareApplication", "VideoGame"], "@id": "https://dharmikgohil.xyz/game4.html#game", "name": "Mavericks Battlegrounds", "url": "https://dharmikgohil.xyz/game4.html", "description": "Explore Mavericks Battlegrounds, a 10-player Unity 6 multiplayer FPS built with Photon PUN and showcased to 5,000+ visitors at CHARUSAT Expo 3.0.", "image": "https://dharmikgohil.xyz/assets/img/mavericks-gameplay-1.png", "applicationCategory": "GameApplication", "operatingSystem": "Windows, Web Browser", "gamePlatform": ["PC", "Windows", "WebGL"], "genre": ["Multiplayer FPS", "Battle Arena", "Tactical Shooter"], "author": {"@id": "https://dharmikgohil.xyz/#person"}, "publisher": {"@id": "https://dharmikgohil.xyz/#person"}, "datePublished": "2025-06-12", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://dharmikgohil.itch.io/mavericks-battlegrounds"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dharmikgohil.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://dharmikgohil.xyz/portfolio.html"}, {"@type": "ListItem", "position": 3, "name": "Mavericks Battlegrounds", "item": "https://dharmikgohil.xyz/game4.html"}]}, {"@type": "FAQPage", "@id": "https://dharmikgohil.xyz/game4.html#faq", "mainEntity": [{"@type": "Question", "name": "What engine and networking stack power Mavericks Battlegrounds?", "acceptedAnswer": {"@type": "Answer", "text": "Mavericks Battlegrounds is engineered in Unity 6 (C#) with Photon PUN2 for real-time matchmaking, room lobbies, RPC combat events, and 10-player position/animation synchronization."}}, {"@type": "Question", "name": "How many visitors and matches tested Mavericks Battlegrounds at CHARUSAT Expo 3.0?", "acceptedAnswer": {"@type": "Answer", "text": "Selected as the only IT Department project for CHARUSAT Expo 3.0, the game was played by 5,000+ exhibition visitors across thousands of live multiplayer matches."}}, {"@type": "Question", "name": "How does Mavericks Battlegrounds handle network lag and hit validation?", "acceptedAnswer": {"@type": "Answer", "text": "It combines custom client-side state interpolation/extrapolation to smooth remote player movement with authoritative hit checks and low-overhead rigidbody colliders to keep frame rates and bandwidth stable."}}, {"@type": "Question", "name": "Is there a sequel to Mavericks Battlegrounds in development?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Mavericks Battleground 2.0: The Pack Unites expands the universe with 5v5 tactical combat, AI-coordinated squads, aerial combat vehicles, and procedural city maps, planned for June 12, 2028."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://dharmikgohil.xyz/#person", "name": "Dharmik Gohil", "alternateName": ["dharmikgohil", "gohil dharmik", "Dharmik Gohil Unity Developer"], "url": "https://dharmikgohil.xyz/about.html", "jobTitle": "Unity Game Developer, Multiplayer & XR Engineer", "description": "Unity game developer, multiplayer networking engineer, and XR/full-stack developer based in Surat, Gujarat, India. Builds Unity 2D/3D games, Photon PUN/Fusion multiplayer systems, OpenXR/AR Foundation apps, and MERN web applications for clients worldwide.", "image": "https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg", "email": "mailto:dharmikgohil.work@gmail.com", "telephone": "+91-9624105887", "address": {"@type": "PostalAddress", "streetAddress": "7, Dharmanandan Bungalows, Katargam", "addressLocality": "Surat", "addressRegion": "Gujarat", "postalCode": "395004", "addressCountry": "IN"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "CHARUSAT University (DEPSTAR College)", "sameAs": "https://www.charusat.ac.in/"}, "worksFor": {"@type": "Organization", "name": "Qevaron Technology", "url": "https://www.qevaron.com/"}, "knowsAbout": ["Unity 6", "Unity 3D Game Development", "Unity 2D Game Development", "C# Game Programming", "Photon PUN", "Photon Fusion", "Multiplayer Networking", "WebSockets", "Unity XR Interaction Toolkit", "OpenXR", "AR Foundation", "Meta Quest SDK", "Mobile Game Optimization", "Universal Render Pipeline (URP)", "Game UI/UX Design (Figma)", "React.js", "Node.js", "MongoDB", "WebGL / HTML5 Games"], "award": ["IIT Bombay Techfest 2025 Winner", "Code Raider Clash 1st Rank", "Hack-A-Vation Winner", "CHARUSAT Expo 3.0 Featured Project (Mavericks Battlegrounds)", "Global Game Jam 2026 Participant"], "sameAs": ["https://github.com/DharmikGohil013", "https://www.linkedin.com/in/dharmikgohil086/", "https://x.com/Dharmik086", "https://dharmikgohil.itch.io/", "https://play.google.com/store/apps/details?id=com.dharmikgohilfun.crossout"]}, {"@type": "WebSite", "@id": "https://dharmikgohil.xyz/#website", "url": "https://dharmikgohil.xyz/", "name": "Dharmik Gohil", "inLanguage": "en", "publisher": {"@id": "https://dharmikgohil.xyz/#person"}}, {"@type": "WebPage", "@id": "https://dharmikgohil.xyz/game4.html#webpage", "url": "https://dharmikgohil.xyz/game4.html", "name": "Mavericks Battlegrounds | Unity 6 Multiplayer FPS | Dharmik Gohil", "description": "Explore Mavericks Battlegrounds, a 10-player Unity 6 multiplayer FPS built with Photon PUN and showcased to 5,000+ visitors at CHARUSAT Expo 3.0.", "inLanguage": "en", "isPartOf": {"@id": "https://dharmikgohil.xyz/#website"}, "about": {"@id": "https://dharmikgohil.xyz/#person"}, "mainEntity": {"@id": "https://dharmikgohil.xyz/game4.html#game"}}, {"@type": ["SoftwareApplication", "VideoGame"], "@id": "https://dharmikgohil.xyz/game4.html#game", "name": "Mavericks Battlegrounds", "url": "https://dharmikgohil.xyz/game4.html", "description": "Explore Mavericks Battlegrounds, a 10-player Unity 6 multiplayer FPS built with Photon PUN and showcased to 5,000+ visitors at CHARUSAT Expo 3.0.", "image": "https://dharmikgohil.xyz/assets/img/portfolio/mavericks-battleground-thumbnail.jpg", "applicationCategory": "GameApplication", "operatingSystem": "Windows", "gamePlatform": ["PC", "Windows"], "genre": ["Multiplayer FPS", "Battle Arena", "Tactical Shooter"], "author": {"@id": "https://dharmikgohil.xyz/#person"}, "publisher": {"@id": "https://dharmikgohil.xyz/#person"}, "datePublished": "2025-06-12", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://dharmikgohil.itch.io/mavericks-battlegrounds-the-war-zone"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dharmikgohil.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://dharmikgohil.xyz/portfolio.html"}, {"@type": "ListItem", "position": 3, "name": "Mavericks Battlegrounds", "item": "https://dharmikgohil.xyz/game4.html"}]}, {"@type": "FAQPage", "@id": "https://dharmikgohil.xyz/game4.html#faq", "mainEntity": [{"@type": "Question", "name": "What engine and networking stack power Mavericks Battlegrounds?", "acceptedAnswer": {"@type": "Answer", "text": "Mavericks Battlegrounds is engineered in Unity 6 (C#) with Photon PUN2 for real-time matchmaking, room lobbies, RPC combat events, and 10-player position/animation synchronization."}}, {"@type": "Question", "name": "How many visitors and matches tested Mavericks Battlegrounds at CHARUSAT Expo 3.0?", "acceptedAnswer": {"@type": "Answer", "text": "Selected as the only IT Department project for CHARUSAT Expo 3.0, the game was played by 5,000+ exhibition visitors across thousands of live multiplayer matches."}}, {"@type": "Question", "name": "How does Mavericks Battlegrounds handle network lag and hit validation?", "acceptedAnswer": {"@type": "Answer", "text": "It combines custom client-side state interpolation/extrapolation to smooth remote player movement with authoritative hit checks and low-overhead rigidbody colliders to keep frame rates and bandwidth stable."}}, {"@type": "Question", "name": "Is there a sequel to Mavericks Battlegrounds in development?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Mavericks Battleground 2.0: The Pack Unites expands the universe with 5v5 tactical combat, AI-coordinated squads, aerial combat vehicles, and procedural city maps, planned for June 12, 2028."}}]}]}</script>
 </head>
-<body class="index-page">
-  <div class="custom-cursor"></div>
-  <!-- Header -->
-
-  <main class="main">
-
-    <!-- Broadsheet Masthead (Header) -->
-    <!-- Broadsheet Masthead (Header) -->
-    <!-- Broadsheet Masthead (Header) -->
-    <header class="masthead container">
-      <div class="masthead-top">
-        <div>EST. 2006 · SURAT, GUJARAT, INDIA · 🌐 GLOBAL REMOTE <button type="button" class="masthead-lang-trigger" aria-label="Choose from 200+ Languages">🌐 200+ LANGUAGES</button></div>
-        <div class="text-end">VOL. 1.0 · THE DHARMIK GOHIL CHRONICLE</div>
-      </div>
-      <div class="masthead-main">
-        <p class="masthead-brand">Dh<span class="accent-text">a</span>rmik Gohil</p>
-      </div>
-      <div class="masthead-nav-bar">
-        <nav class="nav-links">
-          <a href="index.html">HOME</a> · 
-          <a href="services.html">ABILITIES</a> · 
-          
-          <div class="nav-dropdown">
-            <span class="dropdown-trigger">MY GAMES <span class="arrow-down">▼</span></span>
-            <div class="dropdown-content">
-              <a href="https://dharmikgohil.itch.io/mavericks-battlegrounds" target="_blank">MAVERICKS BATTLEGROUND</a>
-              <a href="https://dharmik086.itch.io/floppy-bird-860" target="_blank">FLOPPY BIRD</a>
-              <a href="https://dharmikgohil.itch.io/facade" target="_blank">FACADE</a>
-              <a href="https://dharmikgohil.itch.io/go-galaxy" target="_blank">GO GALAXY</a>
-              <a href="https://dharmikgohil.itch.io/drone-training" target="_blank">DRONE TRAINING</a>
-              <a href="https://dharmikgohil.itch.io/hook-shot" target="_blank">HOOK SHOT</a>
-              <a href="https://lowxena.dharmikgohil.art/" target="_blank">LOWXENA</a>
-            </div>
-          </div> · 
-          
-          <div class="nav-dropdown">
-            <span class="dropdown-trigger">LIVE PROJECTS <span class="arrow-down">▼</span></span>
-            <div class="dropdown-content">
-              <a href="assets/Fit Sync.apk" download>FITSYNC APP (APK)</a>
-              <a href="https://actify.dharmikgohil.art/" target="_blank">ACTIFY</a>
-              <a href="https://learnlink.dharmikgohil.art" target="_blank">LEARN LINK</a>
-              <a href="https://www.playzyy.me/" target="_blank">GDGS GAMES</a>
-              <a href="http://flipcart.dharmikgohil.art/" target="_blank">FLIPKART CLONE</a>
-              <a href="http://krishna.dharmikgohil.art/" target="_blank">KRISHNA CONSTRUCTION</a>
-              <a href="https://fkm.vercel.app/" target="_blank">WIFI SERVICE</a>
-            </div>
-          </div> · 
-          
-          <a href="Achivemtn.html">ACHIEVEMENTS</a> · 
-          <a href="blog.html">BLOG</a> · 
-          <a href="contact.html">CONTACT</a> · 
-          <a href="assets/img/Dharmik Gohil Game Desginer.pdf" target="_blank">RESUME</a>
-        </nav>
-        <div class="social-links-minimal">
-
-          <a href="https://github.com/DharmikGohil013" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
-          <a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-          <a href="https://x.com/Dharmik086" target="_blank" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
-          <a href="https://dharmikgohil.itch.io/" target="_blank" aria-label="Itch.io"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;"><path d="M10.387 1.414c-1.34.02-2.887.235-4.238.653C2.863 3.085.922 5.378.13 8.358c-.378 1.423-.197 2.766.453 3.961.503.926 1.34 1.636 2.378 1.996.126.044.254.088.384.133L5 18h14l1.656-3.553c.13-.044.258-.088.385-.133 1.037-.36 1.874-1.07 2.377-1.996.65-1.195.83-2.538.453-3.961-.793-2.98-2.734-5.273-6.02-6.29-1.35-.42-2.898-.633-4.238-.653h-.626zm1.096 4.707c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.789 0-3.24-1.45-3.24-3.24 0-1.79 1.451-3.24 3.24-3.24zm-6.48 1.08c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.79 0-3.24-1.45-3.24-3.24 0-1.79 1.45-3.24 3.24-3.24z"/></svg></a>
-          <a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener noreferrer" aria-label="Fiverr" title="Hire me on Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a>
+<body class="blog-post-page index-page pg">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="sh-brand" href="index.html" aria-label="Dharmik Gohil, home">Dh<b>a</b>rmik Gohil</a>
+    <nav class="sh-nav" aria-label="Primary">
+      <div class="sh-item" data-menu><a class="sh-link" href="portfolio.html" aria-current="page">Projects</a><button type="button" class="sh-caret" aria-expanded="false" aria-controls="sh-projects" aria-label="Show projects menu"><i class="bi bi-chevron-down" aria-hidden="true"></i></button><div class="sh-panel" id="sh-projects"><div class="sh-cols"><div class="sh-wide"><p class="sh-head">Case studies</p><ul class="sh-two"><li><a href="game4.html">Mavericks Battlegrounds<small>Unity 6 multiplayer FPS</small></a></li><li><a href="game9.html">Ludo Boom King<small>On Google Play</small></a></li><li><a href="game7.html">Bloom Loop<small>Offline puzzle, free APK</small></a></li><li><a href="game8.html">Candy Crown<small>Match-3, in development</small></a></li><li><a href="game6.html">Hook Shot<small>Precision puzzle</small></a></li><li><a href="game3.html">MiniMario<small>2D platformer</small></a></li><li><a href="game1.html">Floppy Ball<small>One-tap arcade</small></a></li><li><a href="game2.html">Simple Car Game<small>3D driving prototype</small></a></li><li><a href="game5.html">Animal Hunting Game<small>3D wildlife simulation</small></a></li></ul></div><div><p class="sh-head">Design &amp; concepts</p><ul><li><a href="mb-the-pack-unites.html">The Pack Unites<small>Mavericks 2.0 preview</small></a></li><li><a href="ludo-game-ui.html">Ludo Game UI<small>Figma client work</small></a></li><li><a href="logo.html">Logo &amp; poster design<small>Brand and print</small></a></li></ul><a class="sh-all" href="portfolio.html">All projects &rarr;</a></div><div><p class="sh-head">Play &amp; use live</p><ul><li><a href="https://play.google.com/store/apps/details?id=com.hewncraftstudio.ludoboomking" target="_blank" rel="noopener">Ludo Boom King<small>Google Play</small></a></li><li><a href="https://dharmikgohil.itch.io/bloom-loop" target="_blank" rel="noopener">Bloom Loop<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/go-galaxy" target="_blank" rel="noopener">Go Galaxy<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/facade" target="_blank" rel="noopener">Facade<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/skypilot" target="_blank" rel="noopener">Sky Pilot Trainer<small>itch.io</small></a></li><li><a href="https://lowxena.dharmikgohil.art/" target="_blank" rel="noopener">LowXena<small>Browser</small></a></li></ul></div></div></div></div>
+      <a class="sh-link" href="services.html">Services</a>
+      <a class="sh-link" href="about.html">About</a>
+      <a class="sh-link" href="Achivemtn.html">Achievements</a>
+      <div class="sh-item" data-menu><a class="sh-link" href="blog.html">Blog</a><button type="button" class="sh-caret" aria-expanded="false" aria-controls="sh-blog" aria-label="Show blog menu"><i class="bi bi-chevron-down" aria-hidden="true"></i></button><div class="sh-panel" id="sh-blog"><div class="sh-cols sh-cols-1"><div><p class="sh-head">Topics</p><ul><li><a href="blog/topics/unity-game-development.html">Unity<small>4 articles</small></a></li><li><a href="blog/topics/xr-vr-ar-development.html">XR<small>3 articles</small></a></li><li><a href="blog/topics/multiplayer-game-development.html">Multiplayer<small>4 articles</small></a></li><li><a href="blog/topics/web-development.html">Web<small>3 articles</small></a></li><li><a href="blog/topics/hackathons-and-events.html">Events<small>4 articles</small></a></li><li><a href="blog/topics/career-and-learning.html">Career<small>3 articles</small></a></li></ul><a class="sh-all" href="blog.html">All 16 articles &rarr;</a></div></div></div></div>
+    </nav>
+    <div class="sh-tools" data-theme-slot>
+      <button type="button" class="sh-search" data-open-search aria-label="Search the site"><i class="bi bi-search" aria-hidden="true"></i><span>Search</span><kbd>Ctrl K</kbd></button>
+      <button type="button" class="masthead-lang-trigger" aria-label="Choose language"></button>
+      <a class="sh-cta" href="contact.html">Hire me</a>
+      <button type="button" class="sh-menu" data-open-menu aria-haspopup="dialog"><span>Menu</span><i class="bi bi-list" aria-hidden="true"></i></button>
+    </div>
+  </header>
+  <dialog class="site-menu" id="siteMenu" aria-label="Site menu">
+    <div class="sm-top"><span class="sh-brand">Dh<b>a</b>rmik Gohil</span><button type="button" class="sm-close" data-close>Close <i class="bi bi-x-lg" aria-hidden="true"></i></button></div>
+    <button type="button" class="sm-search" data-open-search><i class="bi bi-search" aria-hidden="true"></i> Search projects, services, articles</button>
+    <nav aria-label="Menu">
+      <a href="index.html">Home</a>
+      <details open><summary>Projects</summary><ul><li><a href="portfolio.html"><strong>All projects</strong></a></li><li><a href="game4.html">Mavericks Battlegrounds<small>Unity 6 multiplayer FPS</small></a></li><li><a href="game9.html">Ludo Boom King<small>On Google Play</small></a></li><li><a href="game7.html">Bloom Loop<small>Offline puzzle, free APK</small></a></li><li><a href="game8.html">Candy Crown<small>Match-3, in development</small></a></li><li><a href="game6.html">Hook Shot<small>Precision puzzle</small></a></li><li><a href="game3.html">MiniMario<small>2D platformer</small></a></li><li><a href="game1.html">Floppy Ball<small>One-tap arcade</small></a></li><li><a href="game2.html">Simple Car Game<small>3D driving prototype</small></a></li><li><a href="game5.html">Animal Hunting Game<small>3D wildlife simulation</small></a></li><li><a href="mb-the-pack-unites.html">The Pack Unites<small>Mavericks 2.0 preview</small></a></li><li><a href="ludo-game-ui.html">Ludo Game UI<small>Figma client work</small></a></li><li><a href="logo.html">Logo &amp; poster design<small>Brand and print</small></a></li></ul></details>
+      <details><summary>Play live</summary><ul><li><a href="https://play.google.com/store/apps/details?id=com.hewncraftstudio.ludoboomking" target="_blank" rel="noopener">Ludo Boom King<small>Google Play</small></a></li><li><a href="https://dharmikgohil.itch.io/bloom-loop" target="_blank" rel="noopener">Bloom Loop<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/go-galaxy" target="_blank" rel="noopener">Go Galaxy<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/facade" target="_blank" rel="noopener">Facade<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/skypilot" target="_blank" rel="noopener">Sky Pilot Trainer<small>itch.io</small></a></li><li><a href="https://lowxena.dharmikgohil.art/" target="_blank" rel="noopener">LowXena<small>Browser</small></a></li><li><a href="https://www.playzyy.me/" target="_blank" rel="noopener">Playzy<small>Browser</small></a></li><li><a href="https://actify.dharmikgohil.art/" target="_blank" rel="noopener">Actify<small>Web app</small></a></li></ul></details>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="Achivemtn.html">Achievements</a>
+      <details><summary>Blog</summary><ul><li><a href="blog.html"><strong>All articles</strong></a></li><li><a href="blog/topics/unity-game-development.html">Unity<small>4 articles</small></a></li><li><a href="blog/topics/xr-vr-ar-development.html">XR<small>3 articles</small></a></li><li><a href="blog/topics/multiplayer-game-development.html">Multiplayer<small>4 articles</small></a></li><li><a href="blog/topics/web-development.html">Web<small>3 articles</small></a></li><li><a href="blog/topics/hackathons-and-events.html">Events<small>4 articles</small></a></li><li><a href="blog/topics/career-and-learning.html">Career<small>3 articles</small></a></li></ul></details>
+      <a href="contact.html">Contact</a>
+      <a href="assets/img/Dharmik Gohil Game Desginer.pdf" target="_blank" rel="noopener">R&eacute;sum&eacute; (PDF)</a>
+    </nav>
+    <div class="sm-foot"><div class="social-row"><a href="https://github.com/DharmikGohil013" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a><a href="https://x.com/Dharmik086" target="_blank" rel="noopener" aria-label="X / Twitter" title="X / Twitter"><i class="bi bi-twitter-x" aria-hidden="true"></i></a><a href="https://www.instagram.com/dharmik.086/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a><a href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener" aria-label="itch.io" title="itch.io"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;"><path d="M10.387 1.414c-1.34.02-2.887.235-4.238.653C2.863 3.085.922 5.378.13 8.358c-.378 1.423-.197 2.766.453 3.961.503.926 1.34 1.636 2.378 1.996.126.044.254.088.384.133L5 18h14l1.656-3.553c.13-.044.258-.088.385-.133 1.037-.36 1.874-1.07 2.377-1.996.65-1.195.83-2.538.453-3.961-.793-2.98-2.734-5.273-6.02-6.29-1.35-.42-2.898-.633-4.238-.653h-.626zm1.096 4.707c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.789 0-3.24-1.45-3.24-3.24 0-1.79 1.451-3.24 3.24-3.24zm-6.48 1.08c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.79 0-3.24-1.45-3.24-3.24 0-1.79 1.45-3.24 3.24-3.24z"/></svg></a><a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener" aria-label="Fiverr" title="Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a></div><button type="button" class="masthead-lang-trigger" aria-label="Choose language"></button></div>
+  </dialog>
+  <dialog class="site-search" id="siteSearch" aria-label="Search the site">
+    <div class="ss-bar"><i class="bi bi-search" aria-hidden="true"></i><input type="search" id="siteSearchInput" placeholder="Search projects, services, articles" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="siteSearchResults"><button type="button" data-close aria-label="Close search">Esc</button></div>
+    <div class="ss-results" id="siteSearchResults" aria-live="polite"></div>
+  </dialog>
+  <main class="main" id="main" tabindex="-1">
+    <div class="post-shell">
+      <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li><a href="portfolio.html">Projects</a></li><li><span aria-current="page">Mavericks Battlegrounds</span></li></ol></nav>
+      <header class="case-hero ">
+        <div><p class="status is-live">Released, free to play</p>
+          <h1 class="post-title">Mavericks Battlegrounds</h1>
+          <p class="post-deck">A 10-player first-person shooter built in Unity 6 with Photon PUN: private rooms, bot battles and online matches.</p>
+          <div class="btn-row"><a class="cta-btn is-main" href="https://dharmikgohil.itch.io/mavericks-battlegrounds-the-war-zone" target="_blank" rel="noopener">Download on itch.io</a><a class="cta-btn is-line" href="mb-the-pack-unites.html">See the sequel</a></div>
         </div>
-      </div>
-    </header>
-
-    <!-- Portfolio Details Section -->
-    <section id="portfolio-details" class="portfolio-details section">
-      <div class="container section-title" data-aos="fade-up">
-        <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li><a href="portfolio.html">Portfolio</a></li><li><span aria-current="page">Mavericks Battlegrounds</span></li></ol></nav>
-        <h1>Mavericks Battlegrounds</h1>
-        <p>A CHRONICLE OF 10-PLAYER UNITY 6 MULTIPLAYER WARFARE &amp; REAL-TIME PHOTON PUN NETWORKING SYNC</p>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row gy-4 align-items-start">
-          
-          <!-- Slider Showcase Column -->
-          <div class="col-lg-8">
-            <div class="portfolio-details-slider swiper init-swiper">
-              <script type="application/json" class="swiper-config">
-                {
-                  "loop": true,
-                  "speed": 600,
-                  "autoplay": {
-                    "delay": 5000,
-                    "disableOnInteraction": false
-                  },
-                  "slidesPerView": 1,
-                  "pagination": {
-                    "el": ".swiper-pagination",
-                    "type": "bullets",
-                    "clickable": true
-                  },
-                  "navigation": {
-                    "nextEl": ".swiper-button-next",
-                    "prevEl": ".swiper-button-prev"
-                  }
-                }
-              </script>
-              <div class="swiper-wrapper align-items-center">
-                <div class="swiper-slide">
-                  <a href="assets/img/mavericks-gameplay-1.png" class="glightbox" data-gallery="mavericks-gallery" data-title="Multiplayer Firefight" data-description="Tactical shooter combat built on stable Photon PUN networking.">
-                    <img loading="lazy" decoding="async" src="assets/img/mavericks-gameplay-1.png" alt="Mavericks Battlegrounds - Multiplayer Firefight Gameplay Screenshot by Dharmik Gohil">
-                  </a>
-                </div>
-                <div class="swiper-slide">
-                  <a href="assets/img/mavericks-gameplay-2.png" class="glightbox" data-gallery="mavericks-gallery" data-title="Unity 3D Level Design" data-description="Immersive low-overhead character colliders tuned for dense 3D multiplayer levels.">
-                    <img loading="lazy" decoding="async" src="assets/img/mavericks-gameplay-2.png" alt="Mavericks Battlegrounds - Level Design and Map Layout in Unity 3D">
-                  </a>
-                </div>
-                <div class="swiper-slide">
-                  <a href="assets/img/mavericks-gameplay-6.png" class="glightbox" data-gallery="mavericks-gallery" data-title="Real-time Combat Sync" data-description="Custom state sync interpolation and extrapolation algorithms to combat network jitter.">
-                    <img loading="lazy" decoding="async" src="assets/img/mavericks-gameplay-6.png" alt="Mavericks Battlegrounds - Real-time Network Synchronised Tactical Combat">
-                  </a>
-                </div>
-                <div class="swiper-slide">
-                  <a href="assets/img/mavericks-platform-showcase-1.png" class="glightbox" data-gallery="mavericks-gallery" data-title="Multiplatform Architecture" data-description="Engineered to support room registration, dynamic lobbies, and multiplatform handoffs.">
-                    <img loading="lazy" decoding="async" src="assets/img/mavericks-platform-showcase-1.png" alt="Mavericks Battlegrounds - Multiplatform Deployment Settings and Menus">
-                  </a>
-                </div>
-                <div class="swiper-slide">
-                  <a href="assets/img/mavericks-gameplay-3.png" class="glightbox" data-gallery="mavericks-gallery" data-title="Physics-Based Gunplay" data-description="Multi-layered validation of player fire hits and ballistic calculation lobbies.">
-                    <img loading="lazy" decoding="async" src="assets/img/mavericks-gameplay-3.png" alt="Mavericks Battlegrounds - Physics-Based Gunplay Arena Matchup">
-                  </a>
-                </div>
-              </div>
-              <div class="swiper-pagination"></div>
-              <!-- Swiper navigation buttons styled in Brutalist broadsheet format -->
-              <div class="swiper-button-prev"></div>
-              <div class="swiper-button-next"></div>
-            </div>
-
-            <!-- Technical Deep Dive Cards -->
-            <div class="technical-details-card">
-              <h3>Engineering Architecture & Stack</h3>
-              <p>
-                Mavericks Battlegrounds represents a high-octane technical execution in real-time network synchronisation. Fusing <strong>Unity 6 Engine</strong> with low-latency <strong>Photon PUN</strong> networking, it is designed from the ground up to support stable 10-player competitive lobbies.
-              </p>
-              
-              <div class="editorial-pull-quote">
-                "Showcased at CHARUSAT Expo 3.0, Mavericks Battlegrounds handled over 5,000+ matches under real combat conditions, proving the stability of our network interpolation algorithms."
-              </div>
-
-              <h4 class="fw-bold mt-4 mb-2" style="font-family: var(--font-mono); font-size: 14px; color: var(--crimson);">KEY TECHNICAL HIGHLIGHTS:</h4>
-              <ul style="font-family: var(--font-mono); font-size: 13px; padding-left: 1.5rem; line-height: 1.8;">
-                <li><strong>State Interpolation & Extrapolation</strong>: Custom state sync routines to combat packet loss and eliminate player jitter.</li>
-                <li><strong>Authoritative Damage Calculations</strong>: Multi-layered validation of player fire hits to maintain game integrity.</li>
-                <li><strong>Optimised Rigid-Body Physics</strong>: Custom low-overhead character colliders tuned for dense 3D multiplayer levels.</li>
-                <li><strong>Dynamic Matchmaking & Lobbies</strong>: Fully operational room registration, game staging, and real-time state handoffs.</li>
-              </ul>
-            </div>
+        <figure class="post-cover"><video src="assets/img/portfolio/mavericks-battleground.mp4" poster="assets/img/opt/mavericks-battleground-thumbnail-e4d1ee-960.webp" autoplay muted loop playsinline controls preload="metadata" aria-label="Mavericks Battlegrounds gameplay" width="1280" height="720"></video></figure>
+      </header>
+      <div class="post-grid">
+        <article>
+          <div class="article-body" style="max-width:none">
+            <h2>Online matches, bots and custom rooms</h2><p>Create a room, invite friends and fight it out on several maps, or practise your aim against AI opponents first. Matches are elimination-based with a live leaderboard and a weapon-heat system that punishes holding the trigger.</p><p>Read how it was made: <a href="blog/mavericks-battlegrounds-game-development-journey.html">the development story</a>, <a href="blog/multiplayer-games-photon-unity.html">the Photon PUN2 guide</a> and <a href="blog/charusat-expo-3-mavericks-battlegrounds-showcase.html">the CHARUSAT Expo 3.0 showcase</a>.</p>
+            <h2>Engineering Architecture & Stack</h2><p>Mavericks Battlegrounds is built on <strong>Unity 6</strong> with <strong>Photon PUN</strong> handling rooms, matchmaking and state sync for lobbies of up to 10 players. It was the only IT Department project selected for CHARUSAT Expo 3.0, where more than 5,000 visitors came through.</p><ul class="feature-list"><li><strong>State Interpolation &amp; Extrapolation</strong>Custom state sync routines to combat packet loss and eliminate player jitter.</li><li><strong>Authoritative Damage Calculations</strong>Multi-layered validation of player fire hits to maintain game integrity.</li><li><strong>Optimised Rigid-Body Physics</strong>Custom low-overhead character colliders tuned for dense 3D multiplayer levels.</li><li><strong>Dynamic Matchmaking &amp; Lobbies</strong>Fully operational room registration, game staging, and real-time state handoffs.</li></ul>
+            <h2>Screenshots</h2><div class="shots odd"><a class="glightbox" href="assets/img/opt/mavericks-gameplay-2-ad438c-1600.webp" data-gallery="shots" aria-label="Enlarge: Mavericks Battlegrounds main menu with lava arena"><img src="assets/img/opt/mavericks-gameplay-2-ad438c-960.webp" alt="Mavericks Battlegrounds main menu with lava arena" loading="lazy" decoding="async" data-o="assets/img/mavericks-gameplay-2.png" srcset="assets/img/opt/mavericks-gameplay-2-ad438c-480.webp 480w, assets/img/opt/mavericks-gameplay-2-ad438c-960.webp 960w, assets/img/opt/mavericks-gameplay-2-ad438c-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1919" height="1079"></a><a class="glightbox" href="assets/img/opt/mavericks-gameplay-5-8197c4-1600.webp" data-gallery="shots" aria-label="Enlarge: First-person view of an arena with sniper rifle and enemy counter"><img src="assets/img/opt/mavericks-gameplay-5-8197c4-960.webp" alt="First-person view of an arena with sniper rifle and enemy counter" loading="lazy" decoding="async" data-o="assets/img/mavericks-gameplay-5.png" srcset="assets/img/opt/mavericks-gameplay-5-8197c4-480.webp 480w, assets/img/opt/mavericks-gameplay-5-8197c4-960.webp 960w, assets/img/opt/mavericks-gameplay-5-8197c4-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1919" height="1079"></a><a class="glightbox" href="assets/img/opt/mavericks-gameplay-1-03abdc-1600.webp" data-gallery="shots" aria-label="Enlarge: Open map with stairways and cover"><img src="assets/img/opt/mavericks-gameplay-1-03abdc-960.webp" alt="Open map with stairways and cover" loading="lazy" decoding="async" data-o="assets/img/mavericks-gameplay-1.png" srcset="assets/img/opt/mavericks-gameplay-1-03abdc-480.webp 480w, assets/img/opt/mavericks-gameplay-1-03abdc-960.webp 960w, assets/img/opt/mavericks-gameplay-1-03abdc-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1919" height="1079"></a><a class="glightbox" href="assets/img/opt/mavericks-gameplay-3-7d84bb-1600.webp" data-gallery="shots" aria-label="Enlarge: Player profile screen with kills and crowns"><img src="assets/img/opt/mavericks-gameplay-3-7d84bb-960.webp" alt="Player profile screen with kills and crowns" loading="lazy" decoding="async" data-o="assets/img/mavericks-gameplay-3.png" srcset="assets/img/opt/mavericks-gameplay-3-7d84bb-480.webp 480w, assets/img/opt/mavericks-gameplay-3-7d84bb-960.webp 960w, assets/img/opt/mavericks-gameplay-3-7d84bb-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1919" height="1071"></a><a class="glightbox" href="assets/img/opt/mavericks-gameplay-7-69aae7-1600.webp" data-gallery="shots" aria-label="Enlarge: Room name entry screen"><img src="assets/img/opt/mavericks-gameplay-7-69aae7-960.webp" alt="Room name entry screen" loading="lazy" decoding="async" data-o="assets/img/mavericks-gameplay-7.png" srcset="assets/img/opt/mavericks-gameplay-7-69aae7-480.webp 480w, assets/img/opt/mavericks-gameplay-7-69aae7-960.webp 960w, assets/img/opt/mavericks-gameplay-7-69aae7-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1919" height="1079"></a><a class="glightbox" href="assets/img/opt/mavericks-gameplay-9-d6b0bb-1600.webp" data-gallery="shots" aria-label="Enlarge: Online match with round timer"><img src="assets/img/opt/mavericks-gameplay-9-d6b0bb-960.webp" alt="Online match with round timer" loading="lazy" decoding="async" data-o="assets/img/mavericks-gameplay-9.png" srcset="assets/img/opt/mavericks-gameplay-9-d6b0bb-480.webp 480w, assets/img/opt/mavericks-gameplay-9-d6b0bb-960.webp 960w, assets/img/opt/mavericks-gameplay-9-d6b0bb-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1919" height="1063"></a><a class="glightbox" href="assets/img/opt/mavericks-gameplay-10-cdf72a-1600.webp" data-gallery="shots" aria-label="Enlarge: Round over leaderboard"><img src="assets/img/opt/mavericks-gameplay-10-cdf72a-960.webp" alt="Round over leaderboard" loading="lazy" decoding="async" data-o="assets/img/mavericks-gameplay-10.png" srcset="assets/img/opt/mavericks-gameplay-10-cdf72a-480.webp 480w, assets/img/opt/mavericks-gameplay-10-cdf72a-960.webp 960w, assets/img/opt/mavericks-gameplay-10-cdf72a-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1919" height="1079"></a><a class="glightbox" href="assets/img/opt/mavericks-gameplay-11-61a62b-1600.webp" data-gallery="shots" aria-label="Enlarge: Weapon overheated warning during a match"><img src="assets/img/opt/mavericks-gameplay-11-61a62b-960.webp" alt="Weapon overheated warning during a match" loading="lazy" decoding="async" data-o="assets/img/mavericks-gameplay-11.png" srcset="assets/img/opt/mavericks-gameplay-11-61a62b-480.webp 480w, assets/img/opt/mavericks-gameplay-11-61a62b-960.webp 960w, assets/img/opt/mavericks-gameplay-11-61a62b-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1919" height="1079"></a><a class="glightbox" href="assets/img/opt/game1-6-45bd7e-1600.webp" data-gallery="shots" aria-label="Enlarge: Early build main menu with find room and make room"><img src="assets/img/opt/game1-6-45bd7e-960.webp" alt="Early build main menu with find room and make room" loading="lazy" decoding="async" data-o="assets/img/game1 (6).png" srcset="assets/img/opt/game1-6-45bd7e-480.webp 480w, assets/img/opt/game1-6-45bd7e-960.webp 960w, assets/img/opt/game1-6-45bd7e-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1919" height="1079"></a><a class="glightbox" href="assets/img/opt/game1-2-c8c39b-1600.webp" data-gallery="shots" aria-label="Enlarge: Early build first-person combat test"><img src="assets/img/opt/game1-2-c8c39b-960.webp" alt="Early build first-person combat test" loading="lazy" decoding="async" data-o="assets/img/game1 (2).png" srcset="assets/img/opt/game1-2-c8c39b-480.webp 480w, assets/img/opt/game1-2-c8c39b-960.webp 960w, assets/img/opt/game1-2-c8c39b-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1919" height="1079"></a><a class="glightbox" href="assets/img/opt/mavericks-platform-showcase-1-db5edc-1536.webp" data-gallery="shots" aria-label="Enlarge: Mavericks Battlegrounds promotional key art"><img src="assets/img/opt/mavericks-platform-showcase-1-db5edc-960.webp" alt="Mavericks Battlegrounds promotional key art" loading="lazy" decoding="async" data-o="assets/img/mavericks-platform-showcase-1.png" srcset="assets/img/opt/mavericks-platform-showcase-1-db5edc-480.webp 480w, assets/img/opt/mavericks-platform-showcase-1-db5edc-960.webp 960w, assets/img/opt/mavericks-platform-showcase-1-db5edc-1536.webp 1536w" sizes="(max-width: 700px) 92vw, 640px" width="1536" height="1024"></a></div>
           </div>
-
-          <!-- Metadata & Details Column -->
-          <div class="col-lg-4">
-            <!-- Project Information Table -->
-            <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
-              <h3>Project Information</h3>
-              <ul>
-                <li><strong>Category</strong>: Unity Multiplayer</li>
-                <li><strong>Role</strong>: Lead Engineer</li>
-                <li><strong>Project Date</strong>: May, 2025</li>
-                <li><strong>Engine</strong>: Unity 6 Engine</li>
-                <li><strong>Networking</strong>: Photon PUN</li>
-                <li><strong>Showcased At</strong>: CHARUSAT Expo 3.0</li>
-                <li><strong>Itch.io Hub</strong>: <a href="https://dharmikgohil.itch.io/mavericks-battlegrounds" target="_blank">Play Mavericks</a></li>
-              </ul>
-            </div>
-
-            <!-- Description -->
-            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
-              <h2>Multiplayer Battle Royale</h2>
-              <p>
-                Drop into intense, competitive matches, coordinate tactics with teams, and outlast opposition in a fully dynamic, custom-mapped arena. Mavericks Battlegrounds fuses low-level networking optimizations with heavy tactical shooter mechanics to create an uncompromised gameplay experience.
-              </p>
-              <p>
-                Created by game engineer Dharmik Gohil to demonstrate production-grade multiplayer capabilities, this title has been fully integrated into the global browser distribution networks.
-              </p>
-            </div>
-
-            <!-- Play Button CTA -->
-            <div class="d-flex flex-column gap-2 mt-4 pt-2">
-              <a href="https://dharmikgohil.itch.io/mavericks-battlegrounds" target="_blank" rel="noopener" class="btn-brutalist-play justify-content-center">
-                <i class="bi bi-cloud-download-fill"></i> Download / Play on itch.io
-              </a>
-              <a href="mb-the-pack-unites.html" class="btn-brutalist-play justify-content-center" style="background:var(--crimson) !important;">
-                <i class="bi bi-rocket-takeoff-fill"></i> Explore 2.0 Sequel: The Pack Unites
-              </a>
-            </div>
-            <p class="mt-3" style="font-family:var(--font-mono);font-size:12px;">
-              Deep dive: <a href="blog/mavericks-battlegrounds-game-development-journey.html">Unity 6 Multiplayer Case Study</a> &middot; <a href="blog/multiplayer-games-photon-unity.html">Photon PUN2 Architecture Guide</a> &middot; <a href="blog/charusat-expo-3-mavericks-battlegrounds-showcase.html">CHARUSAT Expo 3.0 Showcase</a>
-            </p>
-          </div>
-
-        </div>
-
-        <section class="faq" aria-labelledby="faq-game4">
-          <h2 class="block-label" id="faq-game4">Mavericks Battlegrounds FAQ</h2>
-          <details>
-            <summary>What engine and networking stack power Mavericks Battlegrounds?</summary>
-            <div class="answer"><p>Mavericks Battlegrounds is engineered in Unity 6 (C#) with Photon PUN2 for real-time matchmaking, room lobbies, RPC combat events, and 10-player position/animation synchronization.</p></div>
-          </details>
-          <details>
-            <summary>How many visitors and matches tested Mavericks Battlegrounds at CHARUSAT Expo 3.0?</summary>
-            <div class="answer"><p>Selected as the only IT Department project for CHARUSAT Expo 3.0, the game was played by 5,000+ exhibition visitors across thousands of live multiplayer matches.</p></div>
-          </details>
-          <details>
-            <summary>How does Mavericks Battlegrounds handle network lag and hit validation?</summary>
-            <div class="answer"><p>It combines custom client-side state interpolation/extrapolation to smooth remote player movement with authoritative hit checks and low-overhead rigidbody colliders to keep frame rates and bandwidth stable.</p></div>
-          </details>
-          <details>
-            <summary>Is there a sequel to Mavericks Battlegrounds in development?</summary>
-            <div class="answer"><p>Yes. Mavericks Battleground 2.0: The Pack Unites expands the universe with 5v5 tactical combat, AI-coordinated squads, aerial combat vehicles, and procedural city maps, planned for June 12, 2028.</p></div>
-          </details>
-        </section>
+          <section class="faq pg-section" aria-labelledby="faq-h"><h2 class="block-label" id="faq-h">Mavericks Battlegrounds FAQ</h2><details><summary>What engine and networking stack power Mavericks Battlegrounds?</summary><div class="answer"><p>Mavericks Battlegrounds is engineered in Unity 6 (C#) with Photon PUN2 for real-time matchmaking, room lobbies, RPC combat events, and 10-player position/animation synchronization.</p></div></details><details><summary>How many visitors and matches tested Mavericks Battlegrounds at CHARUSAT Expo 3.0?</summary><div class="answer"><p>Selected as the only IT Department project for CHARUSAT Expo 3.0, the game was played by 5,000+ exhibition visitors across thousands of live multiplayer matches.</p></div></details><details><summary>How does Mavericks Battlegrounds handle network lag and hit validation?</summary><div class="answer"><p>It combines custom client-side state interpolation/extrapolation to smooth remote player movement with authoritative hit checks and low-overhead rigidbody colliders to keep frame rates and bandwidth stable.</p></div></details><details><summary>Is there a sequel to Mavericks Battlegrounds in development?</summary><div class="answer"><p>Yes. Mavericks Battleground 2.0: The Pack Unites expands the universe with 5v5 tactical combat, AI-coordinated squads, aerial combat vehicles, and procedural city maps, planned for June 12, 2028.</p></div></details></section>
+          <nav class="post-nav" aria-label="Projects"><a class="prev" href="mb-the-pack-unites.html"><small>&larr; Previous project</small><strong>The Pack Unites</strong></a><a class="next" href="game9.html"><small>Next project &rarr;</small><strong>Ludo Boom King</strong></a></nav>
+        </article>
+        <aside class="post-aside" aria-label="Project details"><div class="aside-card"><h2>Project details</h2><dl class="spec"><div><dt>Category</dt><dd>Unity Multiplayer</dd></div><div><dt>Role</dt><dd>Lead Engineer</dd></div><div><dt>Project Date</dt><dd>May, 2025</dd></div><div><dt>Engine</dt><dd>Unity 6 Engine</dd></div><div><dt>Networking</dt><dd>Photon PUN</dd></div><div><dt>Showcased At</dt><dd>CHARUSAT Expo 3.0</dd></div><div><dt>Itch.io Hub</dt><dd><a href="https://dharmikgohil.itch.io/mavericks-battlegrounds-the-war-zone" target="_blank" rel="noopener">Mavericks Battlegrounds: The War Zone</a></dd></div><div><dt>Platforms</dt><dd>Windows</dd></div></dl></div><div class="aside-cta"><h3>Need something like this?</h3><p>I take on Unity, XR, multiplayer and full-stack projects. Free consultation, reply within 24 hours.</p><a href="contact.html">Start a project &rarr;</a></div></aside>
       </div>
-    </section>
+      <section class="pg-section" aria-labelledby="more-h"><h2 class="block-label" id="more-h">More projects</h2><div class="work-grid"><a class="post-card" href="mb-the-pack-unites.html" data-tags="games 3d multiplayer pc"><div class="thumb "><img src="assets/img/opt/mb-pack-unites-834f80-960.webp" alt="The Pack Unites by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/mb-pack-unites.jpg" srcset="assets/img/opt/mb-pack-unites-834f80-480.webp 480w, assets/img/opt/mb-pack-unites-834f80-960.webp 960w, assets/img/opt/mb-pack-unites-834f80-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1920" height="1075"></div><div class="body"><span class="tag">Planned 2028</span><h3>The Pack Unites</h3><p>The planned sequel to Mavericks: 5v5 squads, AI hordes and flying vehicles.</p><span class="foot">Unity 6 concept</span></div></a><a class="post-card" href="game2.html" data-tags="games 3d pc"><div class="thumb "><img src="assets/img/opt/p1-4-deb06d-960.webp" alt="Simple Car Game by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/masonry-portfolio/p1 (4).png" srcset="assets/img/opt/p1-4-deb06d-480.webp 480w, assets/img/opt/p1-4-deb06d-960.webp 960w, assets/img/opt/p1-4-deb06d-1496.webp 1496w" sizes="(max-width: 700px) 92vw, 640px" width="1496" height="764"></div><div class="body"><span class="tag">Prototype</span><h3>Simple Car Game</h3><p>An arcade driving prototype with obstacles and power-ups.</p><span class="foot">Unity 3D, C#</span></div></a><a class="post-card" href="game5.html" data-tags="games 3d pc"><div class="thumb "><img src="assets/img/opt/dharmik-gohil-animal-kill-game-project-cc958b-960.webp" alt="Animal Hunting Game by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/masonry-portfolio/dharmik-gohil-animal-kill-game-project.png" srcset="assets/img/opt/dharmik-gohil-animal-kill-game-project-cc958b-480.webp 480w, assets/img/opt/dharmik-gohil-animal-kill-game-project-cc958b-960.webp 960w, assets/img/opt/dharmik-gohil-animal-kill-game-project-cc958b-1502.webp 1502w" sizes="(max-width: 700px) 92vw, 640px" width="1502" height="770"></div><div class="body"><span class="tag">Prototype</span><h3>Animal Hunting Game</h3><p>A wildlife simulation with animals that roam, listen and flee.</p><span class="foot">Unity 3D, NavMesh AI</span></div></a></div></section>
+    </div>
   </main>
-
-  <footer id="footer" class="footer">
-    <div class="container">
-      <div class="copyright text-center">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Dharmik</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://github.com/DharmikGohil013"><i class="bi bi-github"></i></a>
-        <a href="https://www.linkedin.com/in/dharmikgohil086/"><i class="bi bi-linkedin"></i></a>
-        <a href="https://www.instagram.com/dharmik.086/?next=%2F"><i class="bi bi-instagram"></i></a>
-        <a href="https://x.com/Dharmik086"><i class="bi bi-twitter"></i></a>
-        <a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener noreferrer" aria-label="Fiverr" title="Hire me on Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a>
-      </div>
+  <footer class="site-footer">
+    <div class="sf-cta">
+      <div><p class="sf-cta-title">Have a game to build?</p><p>Unity, multiplayer, XR and web projects. Free consultation, reply within 24 hours.</p></div>
+      <div class="sf-cta-links"><a class="sf-btn" href="contact.html">Start a project &rarr;</a><a class="sf-mail" href="mailto:dharmikgohil.work@gmail.com">dharmikgohil.work@gmail.com</a></div>
+    </div>
+    <nav class="sf-grid" aria-label="Footer">
+      <div><h2>Explore</h2><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services &amp; pricing</a></li><li><a href="portfolio.html">Projects</a></li><li><a href="Achivemtn.html">Achievements</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="assets/img/Dharmik Gohil Game Desginer.pdf">R&eacute;sum&eacute; (PDF)</a></li><li><a href="sitemap-page.html">Sitemap</a></li></ul></div>
+      <div><h2>Projects</h2><ul><li><a href="game4.html">Mavericks Battlegrounds</a></li><li><a href="game9.html">Ludo Boom King</a></li><li><a href="game7.html">Bloom Loop</a></li><li><a href="game8.html">Candy Crown</a></li><li><a href="game6.html">Hook Shot</a></li><li><a href="game3.html">MiniMario</a></li><li><a href="mb-the-pack-unites.html">The Pack Unites</a></li><li><a href="ludo-game-ui.html">Ludo Game UI</a></li><li><a href="logo.html">Logo &amp; poster design</a></li></ul></div>
+      <div><h2>Blog topics</h2><ul><li><a href="blog/topics/unity-game-development.html">Unity</a></li><li><a href="blog/topics/xr-vr-ar-development.html">XR</a></li><li><a href="blog/topics/multiplayer-game-development.html">Multiplayer</a></li><li><a href="blog/topics/web-development.html">Web</a></li><li><a href="blog/topics/hackathons-and-events.html">Events</a></li><li><a href="blog/topics/career-and-learning.html">Career</a></li></ul></div>
+      <div><h2>Latest articles</h2><ul><li><a href="blog/lowxena-game-development-insights.html">LOWXENA: Designing and Engineering a 3D Multiplayer…</a></li><li><a href="blog/getting-started-unity-game-development.html">Getting Started with Unity Game Development: A…</a></li><li><a href="blog/react-vs-nextjs-which-to-choose.html">React vs Next.js: Which Framework Should You Choose…</a></li><li><a href="blog/multiplayer-games-photon-unity.html">Building Multiplayer Games with Photon &amp; Unity: A…</a></li><li><a href="blog/git-github-essential-commands.html">Git &amp; GitHub Essential Commands: The Complete…</a></li></ul></div>
+    </nav>
+    <div class="sf-base">
+      <a class="sf-wordmark" href="index.html">Dh<b>a</b>rmik Gohil</a>
+      <div class="social-row"><a href="https://github.com/DharmikGohil013" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a><a href="https://x.com/Dharmik086" target="_blank" rel="noopener" aria-label="X / Twitter" title="X / Twitter"><i class="bi bi-twitter-x" aria-hidden="true"></i></a><a href="https://www.instagram.com/dharmik.086/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a><a href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener" aria-label="itch.io" title="itch.io"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;"><path d="M10.387 1.414c-1.34.02-2.887.235-4.238.653C2.863 3.085.922 5.378.13 8.358c-.378 1.423-.197 2.766.453 3.961.503.926 1.34 1.636 2.378 1.996.126.044.254.088.384.133L5 18h14l1.656-3.553c.13-.044.258-.088.385-.133 1.037-.36 1.874-1.07 2.377-1.996.65-1.195.83-2.538.453-3.961-.793-2.98-2.734-5.273-6.02-6.29-1.35-.42-2.898-.633-4.238-.653h-.626zm1.096 4.707c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.789 0-3.24-1.45-3.24-3.24 0-1.79 1.451-3.24 3.24-3.24zm-6.48 1.08c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.79 0-3.24-1.45-3.24-3.24 0-1.79 1.45-3.24 3.24-3.24z"/></svg></a><a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener" aria-label="Fiverr" title="Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a></div>
+      <p>&copy; 2026 Dharmik Gohil &middot; Unity game developer &middot; Surat, India &middot; working worldwide</p>
     </div>
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-  <!-- Preloader -->
-  <div id="preloader">
-    <div class="cube-loader">
-      <div class="cube-top"></div>
-      <div class="cube-wrapper">
-        <span style="--i:0" class="cube-span"></span>
-        <span style="--i:1" class="cube-span"></span>
-        <span style="--i:2" class="cube-span"></span>
-        <span style="--i:3" class="cube-span"></span>
-      </div>
-    </div>
-  </div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-  <script src="assets/vendor/php-email-form/validate.js" defer></script>
-  <script src="assets/vendor/aos/aos.js" defer></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js" defer></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js" defer></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js" defer></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js" defer></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-  <!-- Main JS File -->
-  <script src="assets/js/main.js" defer></script>
-  <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      AOS.init({ duration: 1000, once: true });
-      // Mobile navigation toggle
-      const mobileNavToggle = document.querySelector('.mobile-nav-toggle');
-      const navmenu = document.querySelector('.navmenu ul');
-      if(mobileNavToggle && navmenu) {
-        mobileNavToggle.addEventListener('click', function () {
-          navmenu.classList.toggle('show');
-        });
-      }
-    });
-  </script>
-  
+  <script src="assets/js/site.js?v=20261226.2" defer></script>
+  <script src="assets/js/blog-post.js" defer></script>
+  <script src="assets/js/motion.js" defer></script>
   <script src="assets/js/global-multilingual.js?v=20261221.2" defer></script>
 </body>
 </html>

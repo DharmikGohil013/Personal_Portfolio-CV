@@ -130,7 +130,7 @@ POSTS = {
         'links': [('Unity', 'getting-started-unity-game-development'), ('Git', 'git-github-essential-commands'), ('mobile', 'mobile-game-optimization'), ('VR', 'vr-ar-future-gaming')],
     },
     'getting-started-unity-xr': {
-        'cover': '../assets/dharmik-gohil-vr-ar-technology-showcase-1.png',
+        'cover': '../assets/img/portfolio/vr-architectural-tour-poster.webp',
         'seo_title': 'Getting Started with Unity XR: VR & AR Guide',
         'description': 'Build your first VR and AR apps in Unity: set up the XR environment, learn VR basics, use AR Foundation and apply performance and comfort best practices.',
         'date': '2025-08-05', 'topic': 'xr-vr-ar-development', 'also': [],

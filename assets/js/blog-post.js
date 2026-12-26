@@ -1,30 +1,6 @@
-/* Blog pages: mobile drawer, reading progress, TOC scroll-spy, copy-link, lightbox. */
+/* Blog pages: reading progress, TOC scroll-spy, copy-link. Menu, search and lightbox live in site.js. */
 (function () {
   'use strict';
-
-  /* ---------- Mobile drawer ---------- */
-  var drawer = document.getElementById('mobileDrawer');
-  var overlay = document.getElementById('drawerOverlay');
-  var toggle = document.getElementById('menuToggleBtn');
-  var closeBtn = document.getElementById('closeDrawerBtn');
-  function setDrawer(open) {
-    if (!drawer || !overlay) return;
-    drawer.classList.toggle('open', open);
-    overlay.classList.toggle('active', open);
-    document.body.style.overflow = open ? 'hidden' : '';
-  }
-  if (toggle) toggle.addEventListener('click', function (e) { e.preventDefault(); setDrawer(true); });
-  if (closeBtn) closeBtn.addEventListener('click', function () { setDrawer(false); });
-  if (overlay) overlay.addEventListener('click', function () { setDrawer(false); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setDrawer(false); });
-  document.querySelectorAll('.drawer-accordion-trigger').forEach(function (t) {
-    t.addEventListener('click', function (e) {
-      e.stopPropagation();
-      var p = t.parentElement;
-      document.querySelectorAll('.drawer-accordion').forEach(function (a) { if (a !== p) a.classList.remove('active'); });
-      p.classList.toggle('active');
-    });
-  });
 
   /* ---------- Reading progress ---------- */
   var bar = document.querySelector('.read-progress > i');
@@ -69,10 +45,5 @@
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, done);
       else { var ta = document.createElement('textarea'); ta.value = url; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} ta.remove(); done(); }
     });
-  });
-
-  /* ---------- Lightbox ---------- */
-  window.addEventListener('load', function () {
-    if (window.GLightbox && document.querySelector('.glightbox')) GLightbox({ selector: '.glightbox', touchNavigation: true, loop: true });
   });
 })();

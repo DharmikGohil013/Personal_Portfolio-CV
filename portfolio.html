@@ -1,646 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta name="google-adsense-account" content="ca-pub-4658801537271443">
-  <!-- Google tag (gtag.js) -->
-  <link rel="stylesheet" href="/assets/css/analytics-consent.css?v=20261222.4">
-  <script src="/assets/js/analytics-consent.js?v=20261223.1" defer></script>
-
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4658801537271443"
-    crossorigin="anonymous"></script>
   <meta charset="utf-8">
   <!-- theme:head -->
   <script src="assets/js/theme.js?v=20261221.2"></script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
   <!-- /theme:head -->
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>(function(d){if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('motion-ok');setTimeout(function(){if(!window.__motionReady)d.classList.remove('motion-ok')},4500)}})(document.documentElement)</script>
+  <noscript><style>[data-reveal],[data-kinetic]{opacity:1!important;transform:none!important;clip-path:none!important}.post-cover{clip-path:none!important;animation:none!important}</style></noscript>
   <title>Unity Game Developer Portfolio | Dharmik Gohil</title>
 
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Press+Start+2P&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="preload" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Press+Start+2P&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet"></noscript></noscript>
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="preload" href="assets/vendor/bootstrap-icons/bootstrap-icons.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="preload" href="assets/vendor/bootstrap-icons/bootstrap-icons.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet"></noscript></noscript>
-  <link rel="preload" href="assets/vendor/aos/aos.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="preload" href="assets/vendor/aos/aos.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="assets/vendor/aos/aos.css" rel="stylesheet"></noscript></noscript>
-  <link rel="preload" href="assets/vendor/swiper/swiper-bundle.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="preload" href="assets/vendor/swiper/swiper-bundle.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet"></noscript></noscript>
-  <link rel="preload" href="assets/vendor/glightbox/css/glightbox.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="preload" href="assets/vendor/glightbox/css/glightbox.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet"></noscript></noscript>
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-  <link href="assets/css/navigation.css" rel="stylesheet">
-
-  <!-- Custom Styles -->
-  <style>
-    /* Global Styles */
-    body {
-      background: #0a0f1f;
-      color: #fff;
-      font-family: 'JetBrains Mono', monospace;
-      overflow-x: hidden;
-      position: relative;
-      cursor: url('assets/img/cursor-default.png'), auto;
-    }
-
-    /* Header */
-    .header {
-      background: #1a1e34;
-      border-bottom: 1px solid rgba(0, 234, 255, 0.2);
-      padding: 15px 0;
-      transition: all 0.5s;
-      z-index: 997;
-    }
-
-    .header h1 {
-      font-family: 'Press Start 2P', cursive;
-      font-size: 2rem;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      color: #00eaff;
-      text-shadow: 0 0 10px #00eaff;
-      animation: neonGlow 1.5s ease-in-out infinite alternate;
-    }
-
-    @keyframes neonGlow {
-      from { text-shadow: 0 0 5px #00eaff, 0 0 10px #00eaff; }
-      to { text-shadow: 0 0 15px #00eaff, 0 0 25px #00eaff; }
-    }
-
-    .header .header-social-links a {
-      color: #00eaff;
-      transition: all 0.3s ease;
-    }
-
-    .header .header-social-links a:hover {
-      color: #15ff00;
-      text-shadow: 0 0 15px #15ff00;
-    }
-
-    /* Portfolio Section */
-    .portfolio {
-      position: relative;
-      min-height: 100vh;
-      padding: 80px 0;
-      background: linear-gradient(135deg, #1a1e34, #2b3557);
-      overflow: hidden;
-    }
-
-    .portfolio::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"><rect width="20" height="20" fill="none" stroke="rgba(0,234,255,0.1)" stroke-width="1"/></svg>') repeat;
-      animation: gridMove 20s linear infinite;
-      z-index: 0;
-    }
-
-    @keyframes gridMove {
-      0% { background-position: 0 0; }
-      100% { background-position: 100px 100px; }
-    }
-
-    .portfolio .particles {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 1;
-    }
-
-    .portfolio .particle {
-      position: absolute;
-      width: 8px;
-      height: 8px;
-      background: rgba(0, 234, 255, 0.7);
-      border-radius: 50%;
-      animation: float 6s infinite ease-in-out;
-    }
-
-    @keyframes float {
-      0%, 100% { transform: translateY(0); opacity: 0.5; }
-      50% { transform: translateY(-30px); opacity: 1; }
-    }
-
-    .portfolio .container {
-      position: relative;
-      z-index: 2;
-    }
-
-    .section-title h2 {
-      font-family: 'Press Start 2P', cursive;
-      font-size: 2.5rem;
-      color: #fff;
-      text-shadow: 0 0 15px #00eaff;
-      animation: flicker 3s infinite alternate;
-    }
-
-    @keyframes flicker {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.8; }
-    }
-
-    .section-title p {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 1.2rem;
-      color: #15ff00;
-      text-shadow: 0 0 10px #15ff00;
-    }
-
-    /* Updated Portfolio Filters */
-    .portfolio-filters {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 15px;
-      margin-bottom: 40px;
-    }
-
-    .portfolio-filters .filter-btn {
-      font-family: 'JetBrains Mono', monospace;
-      background: rgba(26, 30, 52, 0.9);
-      color: #00eaff;
-      padding: 10px 20px;
-      border: 2px solid #00eaff;
-      border-radius: 25px;
-      text-transform: uppercase;
-      font-size: 0.9rem;
-      font-weight: bold;
-      text-shadow: 0 0 5px #00eaff;
-      transition: all 0.3s ease;
-      cursor: pointer;
-    }
-
-    .portfolio-filters .filter-btn:hover,
-    .portfolio-filters .filter-btn.filter-active {
-      background: #15ff00;
-      color: #0a0f1f;
-      border-color: #15ff00;
-      box-shadow: 0 0 15px #15ff00;
-      text-shadow: none;
-    }
-
-    .portfolio-item img {
-      border: 2px solid #00eaff;
-      box-shadow: 0 0 15px rgba(0, 234, 255, 0.5);
-      transition: transform 0.3s ease;
-    }
-
-    .portfolio-item:hover img {
-      transform: scale(1.05);
-    }
-
-    .portfolio-info {
-      background: rgba(26, 30, 52, 0.9);
-      border: 1px solid rgba(0, 234, 255, 0.2);
-    }
-
-    .portfolio-info h4 {
-      font-family: 'JetBrains Mono', monospace;
-      color: #00eaff;
-      text-shadow: 0 0 5px #00eaff;
-    }
-
-    .portfolio-info p {
-      color: #15ff00;
-      text-shadow: 0 0 5px #15ff00;
-    }
-
-    .portfolio-info a {
-      color: #00eaff;
-    }
-
-    .portfolio-info a:hover {
-      color: #15ff00;
-      text-shadow: 0 0 10px #15ff00;
-    }
-
-    /* Notification */
-    .notification {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background: linear-gradient(135deg, #1a2c34, #00eaff);
-      border-radius: 15px;
-      padding: 20px;
-      width: 350px;
-      max-width: 90vw;
-      z-index: 1000;
-      text-align: center;
-      font-family: 'JetBrains Mono', monospace;
-      color: #fff;
-      box-shadow: 0 0 20px rgba(0, 234, 255, 0.5);
-      animation: slideIn 1s ease-in-out;
-    }
-
-    .notification img {
-      width: 100%;
-      height: auto;
-      border-radius: 8px;
-      margin-bottom: 10px;
-      border: 2px solid #15ff00;
-    }
-
-    .notification h3 {
-      font-family: 'Press Start 2P', cursive;
-      font-size: 1.5rem;
-      color: #15ff00;
-      text-shadow: 0 0 10px #15ff00;
-    }
-
-    .notification p {
-      font-size: 1rem;
-      color: #d0d0d0;
-    }
-
-    .notification .button-container {
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      margin-top: 10px;
-    }
-
-    .notification .preview-btn,
-    .notification .close-btn {
-      font-family: 'JetBrains Mono', monospace;
-      background: #00eaff;
-      color: #0a0f1f;
-      padding: 10px 20px;
-      border-radius: 50px;
-      border: none;
-      font-weight: bold;
-      transition: all 0.3s ease;
-      box-shadow: 0 0 15px rgba(0, 234, 255, 0.5);
-    }
-
-    .notification .preview-btn:hover,
-    .notification .close-btn:hover {
-      background: #15ff00;
-      color: #0a0f1f;
-      box-shadow: 0 0 25px rgba(21, 255, 0, 0.8);
-      transform: scale(1.1);
-    }
-
-    @keyframes slideIn {
-      from { opacity: 0; transform: translateX(100%); }
-      to { opacity: 1; transform: translateX(0); }
-    }
-
-    /* Footer */
-    .footer {
-      background: #1a1e34;
-      padding: 20px 0;
-      border-top: 1px solid rgba(0, 234, 255, 0.2);
-    }
-
-    .footer .copyright p {
-      color: #d0d0d0;
-      font-family: 'JetBrains Mono', monospace;
-    }
-
-    .footer .sitename {
-      color: #00eaff;
-      text-shadow: 0 0 10px #00eaff;
-    }
-
-    .footer .social-links a {
-      color: #00eaff;
-      transition: all 0.3s ease;
-    }
-
-    .footer .social-links a:hover {
-      color: #15ff00;
-      text-shadow: 0 0 15px #15ff00;
-    }
-
-    /* Preloader */
-    #preloader {
-      position: fixed;
-      inset: 0;
-      z-index: 9999;
-      background-color: #1A1F2E;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: opacity 0.8s ease-out, visibility 0.8s ease-out;
-    }
-
-    #preloader.hidden {
-      opacity: 0;
-      visibility: hidden;
-    }
-
-    .cube-loader {
-      position: relative;
-      width: 75px;
-      height: 75px;
-      transform-style: preserve-3d;
-      transform: rotateX(-30deg);
-      animation: cube-animate 4s linear infinite;
-    }
-
-    @keyframes cube-animate {
-      0% { transform: rotateX(-30deg) rotateY(0); }
-      100% { transform: rotateX(-30deg) rotateY(360deg); }
-    }
-
-    .cube-loader .cube-wrapper {
-      position: absolute;
-      width: 100%;
-      height: 100%;
-      transform-style: preserve-3d;
-    }
-
-    .cube-loader .cube-wrapper .cube-span {
-      position: absolute;
-      width: 100%;
-      height: 100%;
-      transform: rotateY(calc(90deg * var(--i))) translateZ(37.5px);
-      background: linear-gradient(
-        to bottom,
-        hsl(330, 3.13%, 25.1%) 0%,
-        hsl(177.27, 21.71%, 32.06%) 5.5%,
-        hsl(176.67, 34.1%, 36.88%) 12.1%,
-        hsl(176.61, 42.28%, 40.7%) 19.6%,
-        hsl(176.63, 48.32%, 43.88%) 27.9%,
-        hsl(176.66, 53.07%, 46.58%) 36.6%,
-        hsl(176.7, 56.94%, 48.91%) 45.6%,
-        hsl(176.74, 62.39%, 50.91%) 54.6%,
-        hsl(176.77, 69.86%, 52.62%) 63.4%,
-        hsl(176.8, 76.78%, 54.08%) 71.7%,
-        hsl(176.83, 83.02%, 55.29%) 79.4%,
-        hsl(176.85, 88.44%, 56.28%) 86.2%,
-        hsl(176.86, 92.9%, 57.04%) 91.9%,
-        hsl(176.88, 96.24%, 57.59%) 96.3%,
-        hsl(176.88, 98.34%, 57.93%) 99%,
-        hsl(176.89, 99.07%, 58.04%) 100%
-      );
-    }
-
-    .cube-top {
-      position: absolute;
-      width: 75px;
-      height: 75px;
-      background: hsl(330, 3.13%, 25.1%);
-      transform: rotateX(90deg) translateZ(37.5px);
-      transform-style: preserve-3d;
-    }
-
-    .cube-top::before {
-      content: '';
-      position: absolute;
-      width: 75px;
-      height: 75px;
-      background: hsl(176.61, 42.28%, 40.7%);
-      transform: translateZ(-90px);
-      filter: blur(10px);
-      box-shadow: 0 0 10px #323232,
-                  0 0 20px hsl(176.61, 42.28%, 40.7%),
-                  0 0 30px #323232,
-                  0 0 40px hsl(176.61, 42.28%, 40.7%);
-    }
-
-    /* Scroll Top */
-    .scroll-top {
-      background: #00eaff;
-      box-shadow: 0 0 15px rgba(0, 234, 255, 0.5);
-    }
-
-    .scroll-top:hover {
-      background: #15ff00;
-      box-shadow: 0 0 25px rgba(21, 255, 0, 0.8);
-    }
-
-    .scroll-top i {
-      color: #0a0f1f;
-    }
-    /* ============= EXPENSIVE SCRATCH CARD ============= */
-
-.scratch-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 99999;
-  background: linear-gradient(145deg, #0f1117, #1c1f27);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  animation: fadeSlide 0.8s ease-out forwards;
-}
-
-@keyframes fadeSlide {
-  0% {
-    opacity: 0;
-    transform: scale(0.95) translateY(30px);
-  }
-  100% {
-    opacity: 1;
-    transform: scale(1) translateY(0);
-  }
-}
-
-/* Glowing border canvas */
-#scratchCanvas {
-  position: absolute;
-  width: 90vw;
-  height: 350px;
-  max-width: 520px;
-  border-radius: 30px;
-  box-shadow: 0 0 25px rgba(255, 255, 255, 0.08), 0 0 45px rgba(255, 255, 255, 0.06) inset;
-  cursor: crosshair;
-  border: 2px solid rgba(255, 215, 0, 0.4);
-  background: repeating-linear-gradient(
-    45deg,
-    #222,
-    #222 10px,
-    #2c2c2c 10px,
-    #2c2c2c 20px
-  );
-}
-/* Scratch Card Overlay */
-.scratch-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 99999;
-  background: linear-gradient(145deg, #0f1117, #1c1f27);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  animation: fadeSlide 0.8s ease-out forwards;
-}
-
-@keyframes fadeSlide {
-  0% { opacity: 0; transform: scale(0.95) translateY(30px); }
-  100% { opacity: 1; transform: scale(1) translateY(0); }
-}
-
-/* Scratch Canvas */
-#scratchCanvas {
-  position: absolute;
-  width: 90vw;
-  height: 350px;
-  max-width: 520px;
-  border-radius: 30px;
-  box-shadow: 0 0 25px rgba(255, 255, 255, 0.08), 0 0 45px rgba(255, 255, 255, 0.06) inset;
-  cursor: crosshair;
-  border: 2px solid rgba(255, 215, 0, 0.4);
-  background: repeating-linear-gradient(
-    45deg,
-    #222,
-    #222 10px,
-    #2c2c2c 10px,
-    #2c2c2c 20px
-  );
-}
-
-/* Content over Canvas */
-.scratch-content {
-  position: absolute;
-  width: 90vw;
-  max-width: 520px;
-  height: 350px;
-  border-radius: 30px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 215, 0, 0.2);
-  backdrop-filter: blur(20px);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  pointer-events: none;
-  padding: 30px;
-  text-align: center;
-  z-index: 2;
-}
-
-.scratch-content h3 {
-  font-family: 'Press Start 2P', cursive;
-  font-size: 1.5rem;
-  color: #ffd700;
-  text-shadow: 0 0 10px rgba(255, 215, 0, 0.9), 0 0 20px rgba(255, 215, 0, 0.7);
-  animation: flickerGold 2s infinite ease-in-out;
-  letter-spacing: 1px;
-}
-
-@keyframes flickerGold {
-  0%, 100% { text-shadow: 0 0 10px rgba(255, 215, 0, 1); }
-  50% { text-shadow: 0 0 2px rgba(255, 215, 0, 0.4); }
-}
-
-.scratch-reveal {
-  display: none;
-  margin-top: 20px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 1.1rem;
-  background: linear-gradient(90deg, #ff007f, #ffdf00);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  text-shadow: 0 0 10px #ff007f99;
-  animation: glowText 1.5s ease-in-out infinite;
-}
-
-@keyframes glowText {
-  0%, 100% { text-shadow: 0 0 10px #ff007f88; }
-  50% { text-shadow: 0 0 20px #ffdf00cc; }
-}
-
-.scratch-close {
-  pointer-events: auto;
-  margin-top: 25px;
-  padding: 12px 30px;
-  border-radius: 50px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 1rem;
-  font-weight: bold;
-  background: linear-gradient(145deg, #ffdf00, #ff007f);
-  border: none;
-  color: #0a0f1f;
-  box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
-  transition: all 0.3s ease;
-  cursor: pointer;
-  display: inline-block; /* now always visible */
-}
-
-.scratch-close:hover {
-  transform: scale(1.1);
-  background: linear-gradient(145deg, #ff007f, #ffdf00);
-  box-shadow: 0 0 35px rgba(255, 0, 127, 0.8);
-}
-
-@media screen and (max-width: 600px) {
-  .scratch-content h3 {
-    font-size: 1.2rem;
-  }
-  .scratch-reveal {
-    font-size: 1rem;
-  }
-  .scratch-close {
-    font-size: 0.9rem;
-    padding: 10px 20px;
-  }
-}
-
-  </style>
-
-  <!-- Favicons - Dharmik Gohil Logo -->
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/dlogo.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/dlogo.png">
-  <link rel="shortcut icon" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="152x152" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="144x144" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="120x120" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="114x114" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="76x76" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="72x72" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="60x60" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="57x57" href="assets/img/dlogo.png">
-  <meta name="msapplication-TileImage" content="assets/img/dlogo.png">
-  <meta name="msapplication-TileColor" content="#2d89ef">
-  <meta name="theme-color" content="#2d89ef">
-  <meta name="apple-mobile-web-app-title" content="Dharmik Gohil">
-  <meta name="application-name" content="Dharmik Gohil">
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet"></noscript>
-  <link rel="preload" href="index.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link href="index.css" rel="stylesheet"></noscript>
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
+  <meta name="author" content="Dharmik Gohil">
+  <meta name="theme-color" content="#f2f0eb">
+
+  <link rel="author" href="https://www.linkedin.com/in/dharmikgohil086/">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/icon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="assets/img/icons/icon-192.png"><link rel="apple-touch-icon" href="assets/img/icons/icon-180.png">
+  <link rel="alternate" type="application/rss+xml" title="Dharmik Gohil – Blog" href="https://dharmikgohil.xyz/feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,900;1,900&display=swap">
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="assets/css/responsive-global.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/vendor/glightbox/css/glightbox.min.css">
   <link rel="stylesheet" href="assets/css/global-multilingual.css">
-
-<!-- motion:head -->
-<script>(function(d){if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('motion-ok');setTimeout(function(){if(!window.__motionReady)d.classList.remove('motion-ok')},4500)}})(document.documentElement)</script>
-  <noscript><style>[data-reveal],[data-kinetic]{opacity:1!important;transform:none!important;clip-path:none!important}</style></noscript>
   <link rel="stylesheet" href="assets/css/blog-post.css">
   <link rel="stylesheet" href="assets/css/motion.css">
-<!-- /motion:head -->
-
+  <link rel="stylesheet" href="assets/css/site.css?v=20261226.2">
+  <meta name="google-adsense-account" content="ca-pub-4658801537271443">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4658801537271443" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/css/analytics-consent.css?v=20261222.4">
+  <script src="/assets/js/analytics-consent.js?v=20261223.1" defer></script>
+  
 <meta name="description" content="Explore Unity 2D/3D games, Photon multiplayer FPS titles, XR apps, LowXena, and Ludo Game UI by Unity developer Dharmik Gohil in India.">
 <link rel="canonical" href="https://dharmikgohil.xyz/portfolio.html">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -659,531 +54,94 @@
 <meta name="twitter:description" content="Explore Unity 2D/3D games, Photon multiplayer FPS titles, XR apps, LowXena, and Ludo Game UI by Unity developer Dharmik Gohil in India.">
 <meta name="twitter:image" content="https://dharmikgohil.xyz/assets/img/portfolio/mavericks-battleground-thumbnail.jpg">
 <meta name="twitter:image:alt" content="Unity games, multiplayer FPS, and XR portfolio by Dharmik Gohil">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://dharmikgohil.xyz/#person", "name": "Dharmik Gohil", "alternateName": ["dharmikgohil", "gohil dharmik", "Dharmik Gohil Unity Developer"], "url": "https://dharmikgohil.xyz/about.html", "jobTitle": "Unity Game Developer, Multiplayer & XR Engineer", "description": "Unity game developer, multiplayer networking engineer, and XR/full-stack developer based in Surat, Gujarat, India. Builds Unity 2D/3D games, Photon PUN/Fusion multiplayer systems, OpenXR/AR Foundation apps, and MERN web applications for clients worldwide.", "image": "https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg", "email": "mailto:dharmikgohil.work@gmail.com", "telephone": "+91-9624105887", "address": {"@type": "PostalAddress", "streetAddress": "7, Dharmanandan Bungalows, Katargam", "addressLocality": "Surat", "addressRegion": "Gujarat", "postalCode": "395004", "addressCountry": "IN"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "CHARUSAT University (DEPSTAR College)", "sameAs": "https://www.charusat.ac.in/"}, "worksFor": {"@type": "Organization", "name": "Qevaron Technology", "url": "https://www.qevaron.com/"}, "knowsAbout": ["Unity 6", "Unity 3D Game Development", "Unity 2D Game Development", "C# Game Programming", "Photon PUN", "Photon Fusion", "Multiplayer Networking", "WebSockets", "Unity XR Interaction Toolkit", "OpenXR", "AR Foundation", "Meta Quest SDK", "Mobile Game Optimization", "Universal Render Pipeline (URP)", "Game UI/UX Design (Figma)", "React.js", "Node.js", "MongoDB", "WebGL / HTML5 Games"], "award": ["IIT Bombay Techfest 2025 Winner", "Code Raider Clash 1st Rank", "Hack-A-Vation Winner", "CHARUSAT Expo 3.0 Featured Project (Mavericks Battlegrounds)", "Global Game Jam 2026 Participant"], "sameAs": ["https://github.com/DharmikGohil013", "https://www.linkedin.com/in/dharmikgohil086/", "https://x.com/Dharmik086", "https://dharmikgohil.itch.io/", "https://play.google.com/store/apps/details?id=com.dharmikgohilfun.crossout"]}, {"@type": "WebSite", "@id": "https://dharmikgohil.xyz/#website", "url": "https://dharmikgohil.xyz/", "name": "Dharmik Gohil", "inLanguage": "en", "publisher": {"@id": "https://dharmikgohil.xyz/#person"}}, {"@type": "CollectionPage", "@id": "https://dharmikgohil.xyz/portfolio.html#webpage", "url": "https://dharmikgohil.xyz/portfolio.html", "name": "Unity Game Developer Portfolio | Dharmik Gohil", "description": "Explore Unity 2D/3D games, Photon multiplayer FPS titles, XR apps, LowXena, and Ludo Game UI by Unity developer Dharmik Gohil in India.", "inLanguage": "en", "isPartOf": {"@id": "https://dharmikgohil.xyz/#website"}, "about": {"@id": "https://dharmikgohil.xyz/#person"}, "mainEntity": {"@type": "ItemList", "numberOfItems": 8, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://dharmikgohil.xyz/game4.html", "name": "Mavericks Battlegrounds"}, {"@type": "ListItem", "position": 2, "url": "https://dharmikgohil.xyz/ludo-game-ui.html", "name": "Ludo Game UI"}, {"@type": "ListItem", "position": 3, "url": "https://dharmikgohil.xyz/game1.html", "name": "Floppy Ball"}, {"@type": "ListItem", "position": 4, "url": "https://dharmikgohil.xyz/game3.html", "name": "MiniMario"}, {"@type": "ListItem", "position": 5, "url": "https://dharmikgohil.xyz/game6.html", "name": "Hook Shot"}, {"@type": "ListItem", "position": 6, "url": "https://dharmikgohil.xyz/game5.html", "name": "Animal Hunting Game"}, {"@type": "ListItem", "position": 7, "url": "https://dharmikgohil.xyz/game2.html", "name": "Simple Car Game"}, {"@type": "ListItem", "position": 8, "url": "https://dharmikgohil.xyz/mb-the-pack-unites.html", "name": "Mavericks Battleground 2.0: The Pack Unites"}]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dharmikgohil.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Unity Game Developer Portfolio", "item": "https://dharmikgohil.xyz/portfolio.html"}]}, {"@type": "FAQPage", "@id": "https://dharmikgohil.xyz/portfolio.html#faq", "mainEntity": [{"@type": "Question", "name": "How many playable games has Dharmik Gohil published?", "acceptedAnswer": {"@type": "Answer", "text": "Dharmik Gohil has built 40+ projects and published 10+ playable titles on itch.io and Google Play, spanning 2D mobile arcade games, Photon PUN multiplayer FPS titles, WebSocket card games, and Unity XR simulations."}}, {"@type": "Question", "name": "Which portfolio project is the flagship multiplayer showcase?", "acceptedAnswer": {"@type": "Answer", "text": "Mavericks Battlegrounds (Unity 6 + Photon PUN) is the flagship multiplayer shooter, selected as the only IT Department project at CHARUSAT Expo 3.0 and stress-tested by 5,000+ exhibition visitors."}}, {"@type": "Question", "name": "Does this portfolio include freelance client projects?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Featured client deliveries include Gain Live (custom gaming platform for a Bangladesh client) and Ludo Game UI (interactive Figma mobile board game design system)."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://dharmikgohil.xyz/#person", "name": "Dharmik Gohil", "alternateName": ["dharmikgohil", "gohil dharmik", "Dharmik Gohil Unity Developer"], "url": "https://dharmikgohil.xyz/about.html", "jobTitle": "Unity Game Developer, Multiplayer & XR Engineer", "description": "Unity game developer, multiplayer networking engineer, and XR/full-stack developer based in Surat, Gujarat, India. Builds Unity 2D/3D games, Photon PUN/Fusion multiplayer systems, OpenXR/AR Foundation apps, and MERN web applications for clients worldwide.", "image": "https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg", "email": "mailto:dharmikgohil.work@gmail.com", "telephone": "+91-9624105887", "address": {"@type": "PostalAddress", "streetAddress": "7, Dharmanandan Bungalows, Katargam", "addressLocality": "Surat", "addressRegion": "Gujarat", "postalCode": "395004", "addressCountry": "IN"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "CHARUSAT University (DEPSTAR College)", "sameAs": "https://www.charusat.ac.in/"}, "worksFor": {"@type": "Organization", "name": "Qevaron Technology", "url": "https://www.qevaron.com/"}, "knowsAbout": ["Unity 6", "Unity 3D Game Development", "Unity 2D Game Development", "C# Game Programming", "Photon PUN", "Photon Fusion", "Multiplayer Networking", "WebSockets", "Unity XR Interaction Toolkit", "OpenXR", "AR Foundation", "Meta Quest SDK", "Mobile Game Optimization", "Universal Render Pipeline (URP)", "Game UI/UX Design (Figma)", "React.js", "Node.js", "MongoDB", "WebGL / HTML5 Games"], "award": ["IIT Bombay Techfest 2025 Winner", "Code Raider Clash 1st Rank", "Hack-A-Vation Winner", "CHARUSAT Expo 3.0 Featured Project (Mavericks Battlegrounds)", "Global Game Jam 2026 Participant"], "sameAs": ["https://github.com/DharmikGohil013", "https://www.linkedin.com/in/dharmikgohil086/", "https://x.com/Dharmik086", "https://dharmikgohil.itch.io/", "https://play.google.com/store/apps/details?id=com.dharmikgohilfun.crossout"]}, {"@type": "WebSite", "@id": "https://dharmikgohil.xyz/#website", "url": "https://dharmikgohil.xyz/", "name": "Dharmik Gohil", "inLanguage": "en", "publisher": {"@id": "https://dharmikgohil.xyz/#person"}}, {"@type": "CollectionPage", "@id": "https://dharmikgohil.xyz/portfolio.html#webpage", "url": "https://dharmikgohil.xyz/portfolio.html", "name": "Unity Game Developer Portfolio | Dharmik Gohil", "description": "Explore Unity 2D/3D games, Photon multiplayer FPS titles, XR apps, LowXena, and Ludo Game UI by Unity developer Dharmik Gohil in India.", "inLanguage": "en", "isPartOf": {"@id": "https://dharmikgohil.xyz/#website"}, "about": {"@id": "https://dharmikgohil.xyz/#person"}, "mainEntity": {"@type": "ItemList", "numberOfItems": 11, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://dharmikgohil.xyz/game4.html", "name": "Mavericks Battlegrounds"}, {"@type": "ListItem", "position": 2, "url": "https://dharmikgohil.xyz/game9.html", "name": "Ludo Boom King"}, {"@type": "ListItem", "position": 3, "url": "https://dharmikgohil.xyz/game7.html", "name": "Bloom Loop"}, {"@type": "ListItem", "position": 4, "url": "https://dharmikgohil.xyz/game8.html", "name": "Candy Crown"}, {"@type": "ListItem", "position": 5, "url": "https://dharmikgohil.xyz/ludo-game-ui.html", "name": "Ludo Game UI"}, {"@type": "ListItem", "position": 6, "url": "https://dharmikgohil.xyz/game6.html", "name": "Hook Shot"}, {"@type": "ListItem", "position": 7, "url": "https://dharmikgohil.xyz/game3.html", "name": "MiniMario"}, {"@type": "ListItem", "position": 8, "url": "https://dharmikgohil.xyz/game1.html", "name": "Floppy Ball"}, {"@type": "ListItem", "position": 9, "url": "https://dharmikgohil.xyz/game2.html", "name": "Simple Car Game"}, {"@type": "ListItem", "position": 10, "url": "https://dharmikgohil.xyz/game5.html", "name": "Animal Hunting Game"}, {"@type": "ListItem", "position": 11, "url": "https://dharmikgohil.xyz/mb-the-pack-unites.html", "name": "Mavericks Battleground 2.0: The Pack Unites"}]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dharmikgohil.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Unity Game Developer Portfolio", "item": "https://dharmikgohil.xyz/portfolio.html"}]}, {"@type": "FAQPage", "@id": "https://dharmikgohil.xyz/portfolio.html#faq", "mainEntity": [{"@type": "Question", "name": "How many playable games has Dharmik Gohil published?", "acceptedAnswer": {"@type": "Answer", "text": "Dharmik Gohil has built 40+ projects and published 10+ playable titles on itch.io and Google Play, spanning 2D mobile games, Photon multiplayer shooters, browser card games and Unity XR experiences."}}, {"@type": "Question", "name": "Which portfolio project is the flagship multiplayer showcase?", "acceptedAnswer": {"@type": "Answer", "text": "Mavericks Battlegrounds, built with Unity 6 and Photon PUN. It was the only IT Department project selected for CHARUSAT Expo 3.0, an event with 5,000+ visitors."}}, {"@type": "Question", "name": "Does this portfolio include freelance client projects?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Client work includes Gain Live, a custom gaming platform for a client in Bangladesh, and Ludo Game UI, a mobile board game design system in Figma."}}]}]}</script>
 </head>
-<body class="index-page">
-
-<div id="scratchCard" class="scratch-overlay">
-  <canvas id="scratchCanvas"></canvas>
-  <div class="scratch-content">
-    <h3>🎁 Scratch & Win</h3>
-    <p class="scratch-reveal">please bro this is Gambling</p>
-    <button class="scratch-close scratch-visible" onclick="closeScratch()">❌ Close</button>
-  </div>
-</div>
-
-  <div class="custom-cursor"></div>
-
-  <main class="main">
-    <!-- Broadsheet Masthead (Header) -->
-    <!-- Broadsheet Masthead (Header) -->
-    <!-- Broadsheet Masthead (Header) -->
-    <!-- Broadsheet Masthead (Header) -->
-    <header class="masthead container">
-      <div class="masthead-top">
-        <div>EST. 2006 · SURAT, GUJARAT, INDIA · 🌐 GLOBAL REMOTE <button type="button" class="masthead-lang-trigger" aria-label="Choose from 200+ Languages">🌐 200+ LANGUAGES</button></div>
-        <div class="text-end">VOL. 1.0 · THE DHARMIK GOHIL CHRONICLE</div>
-      </div>
-      <div class="masthead-main">
-        <p class="masthead-brand">Dh<span class="accent-text">a</span>rmik Gohil</p>
-      </div>
-      <div class="masthead-nav-bar">
-        <nav class="nav-links">
-          <a href="index.html">HOME</a> · 
-          <a href="services.html">ABILITIES</a> · 
-          
-          <div class="nav-dropdown">
-            <span class="dropdown-trigger">MY GAMES <span class="arrow-down">▼</span></span>
-            <div class="dropdown-content">
-              <a href="https://dharmikgohil.itch.io/mavericks-battlegrounds" target="_blank">MAVERICKS BATTLEGROUND</a>
-              <a href="https://dharmik086.itch.io/floppy-bird-860" target="_blank">FLOPPY BIRD</a>
-              <a href="https://dharmikgohil.itch.io/facade" target="_blank">FACADE</a>
-              <a href="https://dharmikgohil.itch.io/go-galaxy" target="_blank">GO GALAXY</a>
-              <a href="https://dharmikgohil.itch.io/drone-training" target="_blank">DRONE TRAINING</a>
-              <a href="https://dharmikgohil.itch.io/hook-shot" target="_blank">HOOK SHOT</a>
-              <a href="https://lowxena.dharmikgohil.art/" target="_blank">LOWXENA</a>
-            </div>
-          </div> · 
-          
-          <div class="nav-dropdown">
-            <span class="dropdown-trigger">LIVE PROJECTS <span class="arrow-down">▼</span></span>
-            <div class="dropdown-content">
-              <a href="ludo-game-ui.html" style="color: #00eaff; font-weight: bold;">★ LUDO GAME UI (FIGMA)</a>
-              <a href="assets/Fit Sync.apk" download>FITSYNC APP (APK)</a>
-              <a href="https://actify.dharmikgohil.art/" target="_blank">ACTIFY</a>
-              <a href="https://learnlink.dharmikgohil.art" target="_blank">LEARN LINK</a>
-              <a href="https://www.playzyy.me/" target="_blank">GDGS GAMES</a>
-              <a href="http://flipcart.dharmikgohil.art/" target="_blank">FLIPKART CLONE</a>
-              <a href="http://krishna.dharmikgohil.art/" target="_blank">KRISHNA CONSTRUCTION</a>
-              <a href="https://fkm.vercel.app/" target="_blank">WIFI SERVICE</a>
-            </div>
-          </div> · 
-          
-          <a href="Achivemtn.html">ACHIEVEMENTS</a> · 
-          <a href="blog.html">BLOG</a> · 
-          <a href="contact.html">CONTACT</a> · 
-          <a href="assets/img/Dharmik Gohil Game Desginer.pdf" target="_blank">RESUME</a>
-        </nav>
-        <div class="social-links-minimal">
-
-          <a href="https://github.com/DharmikGohil013" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
-          <a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-          <a href="https://x.com/Dharmik086" target="_blank" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
-          <a href="https://dharmikgohil.itch.io/" target="_blank" aria-label="Itch.io"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;"><path d="M10.387 1.414c-1.34.02-2.887.235-4.238.653C2.863 3.085.922 5.378.13 8.358c-.378 1.423-.197 2.766.453 3.961.503.926 1.34 1.636 2.378 1.996.126.044.254.088.384.133L5 18h14l1.656-3.553c.13-.044.258-.088.385-.133 1.037-.36 1.874-1.07 2.377-1.996.65-1.195.83-2.538.453-3.961-.793-2.98-2.734-5.273-6.02-6.29-1.35-.42-2.898-.633-4.238-.653h-.626zm1.096 4.707c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.789 0-3.24-1.45-3.24-3.24 0-1.79 1.451-3.24 3.24-3.24zm-6.48 1.08c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.79 0-3.24-1.45-3.24-3.24 0-1.79 1.45-3.24 3.24-3.24z"/></svg></a>
-          <a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener noreferrer" aria-label="Fiverr" title="Hire me on Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a>
-        </div>
-      </div>
-    </header>
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio section">
-      <div class="particles">
-        <div class="particle" style="left: 10%; top: 20%; animation-delay: 0s;"></div>
-        <div class="particle" style="left: 30%; top: 50%; animation-delay: 1s;"></div>
-        <div class="particle" style="left: 70%; top: 30%; animation-delay: 2s;"></div>
-        <div class="particle" style="left: 90%; top: 60%; animation-delay: 3s;"></div>
-        <div class="particle" style="left: 50%; top: 80%; animation-delay: 4s;"></div>
-      </div>
-      <div class="container section-title" data-aos="fade-up">
-        <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li><span aria-current="page">Portfolio</span></li></ol></nav>
-        <h1>Unity Game Development Projects</h1>
-        <p>Explore shipped Unity 2D/3D games, Photon multiplayer shooters, XR simulations, Figma game UI/UX, and international client work.</p>
-      </div>
-      <div class="container">
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
-          <!-- Updated Filters as Buttons -->
-          <div class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
-          <button class="filter-btn filter-active" data-filter="*">All Games</button>
-          <button class="filter-btn" data-filter=".filter-client">Client Work</button>
-          <button class="filter-btn" data-filter=".filter-app">2D Game</button>
-          <button class="filter-btn" data-filter=".filter-app3d">3D Game</button>
-          <button class="filter-btn" data-filter=".filter-product">Multiplayer</button>
-          <button class="filter-btn" data-filter=".filter-appmobile">Mobile Game</button>
-          <button class="filter-btn" data-filter=".filter-appsingleplayer">Singleplayer</button>
-          <button class="filter-btn" data-filter=".filter-productpc">PC Game</button>
-          <!-- Add below for AR/VR -->
-          <button class="filter-btn" data-filter=".filter-arvr">AR/VR</button>
-        </div>
-          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
-            <!-- Bangladesh Client Project: Gain Live -->
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-client filter-product filter-app3d filter-appmobile filter-app">
-              <div style="background: rgba(15, 21, 37, 0.9); backdrop-filter: blur(8px); border: 1px solid rgba(0, 234, 255, 0.3); border-radius: 14px; padding: 25px; text-align: center; height: 100%; transition: all 0.3s ease; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);">
-                <div style="background: radial-gradient(circle at center, rgba(16, 24, 45, 0.95) 0%, rgba(8, 12, 22, 0.98) 100%); padding: 25px 15px; border-radius: 10px; margin-bottom: 18px; border: 1px solid rgba(0, 234, 255, 0.2);">
-                  <img src="assets/img/clients/gain-live-logo.png" class="img-fluid" alt="Gain Live Bangladesh Client Project Logo" loading="lazy" decoding="async" width="1024" height="1024" style="max-height: 110px; margin: 0 auto; object-fit: contain; filter: drop-shadow(0 0 12px rgba(0, 234, 255, 0.4));">
-                </div>
-                <div class="portfolio-info" style="opacity: 1; position: relative; background: transparent; padding: 0;">
-                  <div style="display: inline-block; background: rgba(0, 234, 255, 0.1); border: 1px solid rgba(0, 234, 255, 0.3); color: #00eaff; font-size: 0.68rem; font-weight: 700; padding: 3px 10px; border-radius: 12px; letter-spacing: 1px; margin-bottom: 10px;">
-                    INTERNATIONAL CLIENT • BANGLADESH 🇧🇩
-                  </div>
-                  <h4 style="color: #ffffff; font-family: 'Press Start 2P', cursive; font-size: 0.95rem; margin-bottom: 6px;">Gain Live</h4>
-                  <p style="color: #00eaff; font-weight: bold; font-size: 0.8rem; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px;">"PLAY SMART. WIN BIG."</p>
-                  <p style="color: rgba(220, 225, 235, 0.85); font-size: 0.82rem; line-height: 1.5; margin-bottom: 0;">
-                    Custom gaming platform engineered for our Bangladesh client. Includes custom UI/UX design, real-time gaming mechanics, player telemetry systems, and responsive cross-device optimization.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <!-- Freelance Client Work: Ludo Game UI -->
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-client filter-app filter-appmobile filter-product">
-              <div style="background: rgba(15, 21, 37, 0.9); backdrop-filter: blur(8px); border: 1px solid rgba(250, 204, 21, 0.35); border-radius: 14px; padding: 25px; text-align: center; height: 100%; transition: all 0.3s ease; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4); display: flex; flex-direction: column;">
-                <div style="position: relative; border-radius: 10px; overflow: hidden; margin-bottom: 18px; border: 1px solid rgba(250, 204, 21, 0.25); background: #0b1120;">
-                  <img src="assets/img/portfolio/ludo-game-ui-cover.webp" class="img-fluid" alt="Ludo Game UI Design - Freelance Work by Dharmik Gohil" loading="lazy" decoding="async" width="800" height="450" style="width: 100%; height: 160px; object-fit: cover;">
-                  <span style="position: absolute; top: 10px; right: 10px; background: #e63946; color: #fff; font-family: 'Press Start 2P', cursive; font-size: 0.55rem; padding: 4px 8px; border-radius: 4px; letter-spacing: 0.5px;">FREELANCE</span>
-                </div>
-                <div class="portfolio-info" style="opacity: 1; position: relative; background: transparent; padding: 0; flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between;">
-                  <div>
-                    <div style="display: inline-block; background: rgba(250, 204, 21, 0.12); border: 1px solid rgba(250, 204, 21, 0.4); color: #facc15; font-size: 0.68rem; font-weight: 700; padding: 3px 10px; border-radius: 12px; letter-spacing: 1px; margin-bottom: 10px;">
-                      FREELANCE WORK • FIGMA UI/UX 🎨
-                    </div>
-                    <h4 style="color: #ffffff; font-family: 'Press Start 2P', cursive; font-size: 0.95rem; margin-bottom: 6px;">Ludo Game UI</h4>
-                    <p style="color: #facc15; font-weight: bold; font-size: 0.8rem; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px;">"MODERN MULTIPLAYER BOARD UI"</p>
-                    <p style="color: rgba(220, 225, 235, 0.85); font-size: 0.82rem; line-height: 1.5; margin-bottom: 16px;">
-                      Complete mobile game UI/UX system crafted in Figma: 4-player board layout, 3D dice roll HUD, player coin lobby, responsive tokens, and dev-ready assets.
-                    </p>
-                  </div>
-                  <div style="display: flex; gap: 8px; justify-content: center; margin-top: auto;">
-                    <a href="ludo-game-ui.html" style="background: #e63946; color: #fff; text-decoration: none; font-size: 0.75rem; font-weight: 700; padding: 8px 14px; border-radius: 6px; letter-spacing: 0.5px; display: inline-flex; align-items: center; gap: 4px; transition: background 0.2s;">
-                      Showcase &amp; Figma <i class="bi bi-arrow-right"></i>
-                    </a>
-                    <a href="https://www.figma.com/design/1riYFqAteXL5Zz4OncxwdS/Ludo-Game-Ui?node-id=0-1&m=dev&t=D2U2XI2rwMpYMC00-1" target="_blank" rel="noopener noreferrer" style="background: rgba(255,255,255,0.1); color: #fff; text-decoration: none; font-size: 0.75rem; font-weight: 700; padding: 8px 12px; border-radius: 6px; display: inline-flex; align-items: center; gap: 4px; border: 1px solid rgba(255,255,255,0.2);">
-                      <i class="bi bi-box-arrow-up-right"></i> Figma
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app filter-appsingleplayer filter-productpc">
-              <img src="assets/img/floopy.webp" class="img-fluid" alt="Floppy Ball - simple arcade game by Dharmik Gohil" loading="lazy" decoding="async" width="810" height="456">
-              <div class="portfolio-info">
-                <h4>Floppy Ball</h4>
-                <p>First Simple Game</p>
-                <a href="assets/img/masonry-portfolio/dharmik-gohil-floppy-ball-mobile-game.png" title="Floppy Ball Unity 2D Mobile Game" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="game1.html" title="Floppy Ball Case Study &amp; Play" class="details-link"><i class="bi bi-link-45deg"></i></a>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app3d filter-appsingleplayer filter-productpc">
-              <img src="assets/img/masonry-portfolio/dharmik-gohil-unity-game-development-project.png" class="img-fluid" alt="Simple Car Game Unity 3D driving prototype by Dharmik Gohil" loading="lazy" decoding="async">
-              <div class="portfolio-info">
-                <h4>Simple Car Game</h4>
-                <p>Unity 3D Driving Prototype</p>
-                <a href="assets/img/masonry-portfolio/dharmik-gohil-unity-game-development-project.png" title="Simple Car Game Unity Prototype" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="game2.html" title="Simple Car Game Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app3d filter-appsingleplayer filter-productpc">
-              <img src="assets/img/masonry-portfolio/dharmik-gohil-animal-kill-game-project.png" class="img-fluid" alt="Animal Hunting Game - Unity 3D wildlife hunting simulation by Dharmik Gohil" loading="lazy" decoding="async" width="1502" height="770">
-              <div class="portfolio-info">
-                <h4>Animal Hunting Game</h4>
-                <p>Unity 3D Wildlife Simulation</p>
-                <a href="assets/img/masonry-portfolio/dharmik-gohil-animal-kill-game-project.png" title="Animal Hunting Game Unity 3D" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="game5.html" title="Animal Hunting Game Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app filter-productpc filter-appmobile filter-appsingleplayer">
-              <img src="assets/img/masonry-portfolio/dharmik-gohil-mario-clone-game-project.png" class="img-fluid" alt="MiniMario - Unity 2D retro platformer by Dharmik Gohil" loading="lazy" decoding="async" width="383" height="215">
-              <div class="portfolio-info">
-                <h4>MiniMario</h4>
-                <p>Unity 2D Platformer (Mobile &amp; PC)</p>
-                <a href="assets/img/masonry-portfolio/dharmik-gohil-mario-clone-game-project.png" title="MiniMario Unity 2D Platformer" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="game3.html" title="MiniMario Case Study &amp; Play" class="details-link"><i class="bi bi-link-45deg"></i></a>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app3d filter-productpc filter-product">
-              <img src="assets/img/portfolio/mavericks-battleground-thumbnail.jpg" class="img-fluid" alt="Mavericks Battlegrounds - multiplayer war zone shooter by Dharmik Gohil" loading="lazy" decoding="async" width="1000" height="560">
-              <div class="portfolio-info">
-                <h4>Mavericks Battlegrounds</h4>
-                <p>Unity 6 + Photon PUN Multiplayer FPS</p>
-                <a href="assets/img/mavericks-gameplay-1.png" title="Mavericks Battlegrounds Gameplay" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="game4.html" title="Mavericks Battlegrounds Case Study" class="details-link"><i class="bi bi-link-45deg"></i></a>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app filter-appmobile filter-appsingleplayer filter-product filter-productpc">
-              <img src="assets/img/blog/lowxena/cover.jpg" class="img-fluid" alt="LowXena Card Game by Dharmik Gohil" loading="lazy" decoding="async">
-              <div class="portfolio-info">
-                <h4>LowXena</h4>
-                <p>Multiplayer Card Game</p>
-                <a href="assets/img/blog/lowxena/cover.jpg" title="LowXena" data-gallery="portfolio-gallery-lowxena" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="https://lowxena.dharmikgohil.art/" title="Play Now" target="_blank" rel="noopener" class="details-link"><i class="bi bi-link-45deg"></i></a>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-appmobile filter-appsingleplayer filter-app">
-              <img src="assets/img/portfolio/bloom-loop-cover.webp" class="img-fluid" alt="Bloom Loop mobile game by Dharmik Gohil" loading="lazy" decoding="async" width="1600" height="900">
-              <div class="portfolio-info">
-                <h4>Bloom Loop</h4>
-                <p>Unity Mobile Puzzle Game</p>
-                <a href="assets/img/portfolio/bloom-loop-cover.webp" title="Bloom Loop" data-gallery="portfolio-gallery-game7" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="game7.html" title="Bloom Loop Case Study" class="details-link"><i class="bi bi-link-45deg"></i></a>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-appmobile filter-appsingleplayer filter-app">
-              <img src="assets/img/portfolio/candy-crown-cover.webp" class="img-fluid" alt="Candy Crown mobile game by Dharmik Gohil" loading="lazy" decoding="async" width="1600" height="900">
-              <div class="portfolio-info">
-                <h4>Candy Crown</h4>
-                <p>Unity Match-3 Mobile Game</p>
-                <a href="assets/img/portfolio/candy-crown-cover.webp" title="Candy Crown" data-gallery="portfolio-gallery-game8" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="game8.html" title="Candy Crown Case Study" class="details-link"><i class="bi bi-link-45deg"></i></a>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-appmobile filter-appsingleplayer filter-app filter-product">
-              <img src="assets/img/portfolio/ludo-boom-king-cover.webp" class="img-fluid" alt="Ludo Boom King mobile game by Dharmik Gohil" loading="lazy" decoding="async" width="889" height="500">
-              <div class="portfolio-info">
-                <h4>Ludo Boom King</h4>
-                <p>Unity Online Multiplayer Board Game</p>
-                <a href="assets/img/portfolio/ludo-boom-king-cover.webp" title="Ludo Boom King" data-gallery="portfolio-gallery-game9" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="game9.html" title="Ludo Boom King Case Study" class="details-link"><i class="bi bi-link-45deg"></i></a>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item   filter-appmobile filter-appsingleplayer filter-app3d">
-              <img src="assets/img/portfolio/dharmik-gohil-industry-game-project.jpg" class="img-fluid" alt="Hotel H - hotel management simulation game by Dharmik Gohil" loading="lazy" decoding="async" width="1563" height="1563">
-              <div class="portfolio-info">
-                <h4>Hotel H</h4>
-                <p>Unity 3D Hotel Simulation</p>
-                <a href="assets/img/portfolio/dharmik-gohil-industry-game-project.jpg" title="Hotel H Simulation Game" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="https://dharmikgohil.itch.io/" title="Play on itch.io" target="_blank" rel="noopener" class="details-link"><i class="bi bi-link-45deg"></i></a>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item   filter-appmobile filter-appsingleplayer filter-app3d">
-              <img src="assets/img/portfolio/dharmik-gohil-creative-design-portfolio-showcase.jpg" class="img-fluid" alt="Trash In Pro - clean city recycling game by Dharmik Gohil" loading="lazy" decoding="async" width="1563" height="1563">
-              <div class="portfolio-info">
-                <h4>Trash In Pro</h4>
-                <p>Unity 3D Environmental Action Game</p>
-                <a href="assets/img/portfolio/dharmik-gohil-creative-design-portfolio-showcase.jpg" title="Trash In Pro Game" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="https://dharmikgohil.itch.io/" title="Play on itch.io" target="_blank" rel="noopener" class="details-link"><i class="bi bi-link-45deg"></i></a>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-arvr filter-app3d filter-productpc">
-  <img src="assets/dharmik-gohil-vr-gaming-expertise-showcase.jpg" class="img-fluid" alt="Space Explorer VR - immersive virtual reality space adventure by Dharmik Gohil" loading="lazy" decoding="async" width="518" height="345">
-  <div class="portfolio-info">
-    <h4>Space Explorer VR</h4>
-    <p>Immersive space adventure in virtual reality</p>
-    <a href="assets/dharmik-gohil-vr-ar-technology-showcase-1.png" title="Space Explorer VR" data-gallery="portfolio-gallery-vr" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-    <a href="blog/getting-started-unity-xr.html" title="Read Unity XR Guide" class="details-link"><i class="bi bi-link-45deg"></i></a>
-  </div>
-</div>
-
-<!-- VR Game 2 -->
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-arvr filter-app3d filter-appsingleplayer">
-  <img src="assets/dharmik-gohil-ar-vr-development-skills.svg" class="img-fluid" alt="Escape Room VR - Unity XR puzzle game by Dharmik Gohil" loading="lazy" decoding="async">
-  <div class="portfolio-info">
-    <h4>Escape Room VR</h4>
-    <p>Unity XR puzzle &amp; spatial interaction</p>
-    <a href="assets/dharmik-gohil-vr-ar-technology-showcase-2.png" title="Escape Room VR" data-gallery="portfolio-gallery-vr" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-    <a href="services.html" title="Explore XR Services" class="details-link"><i class="bi bi-link-45deg"></i></a>
-  </div>
-</div>
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-appmobile filter-appsingleplayer filter-app">
-              <img src="assets/img/portfolio/hookshot-cover.webp" class="img-fluid" alt="Hook Shot mobile game by Dharmik Gohil" loading="lazy" decoding="async" width="1920" height="1071">
-              <div class="portfolio-info">
-                <h4>Hook Shot</h4>
-                <p>Unity 2D Mobile Grappling Game</p>
-                <a href="assets/img/portfolio/hookshot-cover.webp" title="Hook Shot" data-gallery="portfolio-gallery-hookshot" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="game6.html" title="Hook Shot Case Study &amp; Play" class="details-link"><i class="bi bi-link-45deg"></i></a>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-appmobile filter-appsingleplayer filter-app">
-              <img src="assets/img/portfolio/just-divide-cover.webp" class="img-fluid" alt="Just Divide Kid Mode math puzzle game by Dharmik Gohil" loading="lazy" decoding="async" width="1919" height="971">
-              <div class="portfolio-info">
-                <h4>Just Divide</h4>
-                <p>Math Puzzle Game for Kids</p>
-                <a href="assets/img/portfolio/just-divide-cover.webp" title="Just Divide" data-gallery="portfolio-gallery-justdivide" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="https://dharmikgohil.itch.io/just-divide" title="Play Now" target="_blank" rel="noopener noreferrer" class="details-link"><i class="bi bi-link-45deg"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <section class="mt-5" aria-labelledby="portfolio-matrix-heading" style="background: rgba(15, 21, 37, 0.9); border: 1px solid rgba(0, 234, 255, 0.3); border-radius: 12px; padding: 1.75rem; color: #e2e8f0;">
-          <h2 id="portfolio-matrix-heading" style="color: #00eaff; font-family: 'JetBrains Mono', monospace; font-size: 1.3rem; margin-bottom: 1rem; text-transform: uppercase;">Shipped Games &amp; Client Portfolio Index</h2>
-          <div class="table-responsive">
-            <table class="table table-dark table-striped mb-0" style="font-family: 'JetBrains Mono', monospace; font-size: 0.85rem;">
-              <thead>
-                <tr>
-                  <th scope="col">Project Title</th>
-                  <th scope="col">Engine &amp; Stack</th>
-                  <th scope="col">Genre / Platform</th>
-                  <th scope="col">Case Study</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><td>Mavericks Battlegrounds</td><td>Unity 6, C#, Photon PUN</td><td>10-Player Multiplayer 3D FPS (PC / WebGL)</td><td><a href="game4.html" style="color:#00eaff;">View Case Study</a></td></tr>
-                <tr><td>LowXena</td><td>React 19, WebSockets, Node.js</td><td>Real-Time Multiplayer Card Game (Web)</td><td><a href="blog/lowxena-game-development-insights.html" style="color:#00eaff;">Read Engineering Notes</a></td></tr>
-                <tr><td>Ludo Game UI</td><td>Figma, Dev Mode, Auto-Layout</td><td>Freelance Mobile Board Game UI/UX</td><td><a href="ludo-game-ui.html" style="color:#00eaff;">Interactive Showcase</a></td></tr>
-                <tr><td>Gain Live</td><td>Custom Gaming Platform, UI/UX</td><td>International Client Project (Bangladesh)</td><td><a href="contact.html" style="color:#00eaff;">Request Similar Build</a></td></tr>
-                <tr><td>Hook Shot</td><td>Unity 2D, C#, 2D Joints</td><td>Mobile Grappling Physics Arcade</td><td><a href="game6.html" style="color:#00eaff;">View Game Page</a></td></tr>
-                <tr><td>Floppy Ball</td><td>Unity 2D, C#, Object Pooling</td><td>60 FPS Mobile &amp; WebGL Endless Arcade</td><td><a href="game1.html" style="color:#00eaff;">View Game Page</a></td></tr>
-                <tr><td>MiniMario</td><td>Unity 2D, Tilemap, C#</td><td>Retro Platformer (IIT Bombay Workshop)</td><td><a href="game3.html" style="color:#00eaff;">View Game Page</a></td></tr>
-                <tr><td>Animal Hunting Game</td><td>Unity 3D, C#, NavMesh AI</td><td>3D Wildlife Hunting Simulation</td><td><a href="game5.html" style="color:#00eaff;">View Game Page</a></td></tr>
-                <tr><td>Simple Car Game</td><td>Unity 3D, C# Physics</td><td>3D Arcade Driving Prototype</td><td><a href="game2.html" style="color:#00eaff;">View Game Page</a></td></tr>
-                <tr><td>Bloom Loop</td><td>Unity 6, C#, Level Generator &amp; Solver</td><td>Offline Mobile Colour-Matching Puzzle</td><td><a href="game7.html" style="color:#00eaff;">View Game Page</a></td></tr>
-                <tr><td>Candy Crown</td><td>Unity 6, URP, C#, Procedural Levels</td><td>Mobile Match-3 Puzzle</td><td><a href="game8.html" style="color:#00eaff;">View Game Page</a></td></tr>
-                <tr><td>Ludo Boom King</td><td>Unity 6, C#, Node.js, SQLite</td><td>Mobile Multiplayer Board Game</td><td><a href="game9.html" style="color:#00eaff;">View Game Page</a></td></tr>
-                <tr><td>Mavericks Battleground 2.0: The Pack Unites</td><td>Unity 6, AI Squads, Aerial Combat</td><td>5v5 Tactical Shooter (Scheduled 2028)</td><td><a href="mb-the-pack-unites.html" style="color:#00eaff;">Explore 2.0 Preview</a></td></tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <section class="faq mt-5" aria-labelledby="faq-portfolio" style="background: rgba(15, 21, 37, 0.9); border: 1px solid rgba(0, 234, 255, 0.3); border-radius: 12px; padding: 1.75rem; color: #e2e8f0; max-width: none;">
-          <h2 class="block-label" id="faq-portfolio" style="color: #00eaff;">Portfolio &amp; Game Engineering FAQ</h2>
-          <details>
-            <summary style="color:#0f172a;background:#e2e8f0;">How many playable games has Dharmik Gohil published?</summary>
-            <div class="answer"><p>Dharmik Gohil has built 40+ projects and published 10+ playable titles on itch.io and Google Play, spanning 2D mobile arcade games, Photon PUN multiplayer FPS titles, WebSocket card games, and Unity XR simulations.</p></div>
-          </details>
-          <details>
-            <summary style="color:#0f172a;background:#e2e8f0;">Which portfolio project is the flagship multiplayer showcase?</summary>
-            <div class="answer"><p>Mavericks Battlegrounds (Unity 6 + Photon PUN) is the flagship multiplayer shooter, selected as the only IT Department project at CHARUSAT Expo 3.0 and stress-tested by 5,000+ exhibition visitors.</p></div>
-          </details>
-          <details>
-            <summary style="color:#0f172a;background:#e2e8f0;">Does this portfolio include freelance client projects?</summary>
-            <div class="answer"><p>Yes. Featured client deliveries include Gain Live (custom gaming platform for a Bangladesh client) and Ludo Game UI (interactive Figma mobile board game design system).</p></div>
-          </details>
-        </section>
-      </div>
-    </section>
-
-    <!-- Notification -->
-    <div id="notification" class="notification">
-      <img src="assets/img/portfolio/mavericks-battleground-thumbnail.jpg" alt="Mavericks Battlegrounds preview - launching soon" loading="lazy" decoding="async" width="1000" height="560">
-      <h3>Launching Soon</h3>
-      <h3>Mavericks Battlegrounds</h3>
-      <p>Check out the preview now!</p>
-      <div class="button-container">
-        <button class="preview-btn" onclick="window.location.href='game4.html'">Preview Game</button>
-        <button class="close-btn" onclick="closeNotification()">Close</button>
-      </div>
+<body class="blog-post-page index-page pg">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="sh-brand" href="index.html" aria-label="Dharmik Gohil, home">Dh<b>a</b>rmik Gohil</a>
+    <nav class="sh-nav" aria-label="Primary">
+      <div class="sh-item" data-menu><a class="sh-link" href="portfolio.html" aria-current="page">Projects</a><button type="button" class="sh-caret" aria-expanded="false" aria-controls="sh-projects" aria-label="Show projects menu"><i class="bi bi-chevron-down" aria-hidden="true"></i></button><div class="sh-panel" id="sh-projects"><div class="sh-cols"><div class="sh-wide"><p class="sh-head">Case studies</p><ul class="sh-two"><li><a href="game4.html">Mavericks Battlegrounds<small>Unity 6 multiplayer FPS</small></a></li><li><a href="game9.html">Ludo Boom King<small>On Google Play</small></a></li><li><a href="game7.html">Bloom Loop<small>Offline puzzle, free APK</small></a></li><li><a href="game8.html">Candy Crown<small>Match-3, in development</small></a></li><li><a href="game6.html">Hook Shot<small>Precision puzzle</small></a></li><li><a href="game3.html">MiniMario<small>2D platformer</small></a></li><li><a href="game1.html">Floppy Ball<small>One-tap arcade</small></a></li><li><a href="game2.html">Simple Car Game<small>3D driving prototype</small></a></li><li><a href="game5.html">Animal Hunting Game<small>3D wildlife simulation</small></a></li></ul></div><div><p class="sh-head">Design &amp; concepts</p><ul><li><a href="mb-the-pack-unites.html">The Pack Unites<small>Mavericks 2.0 preview</small></a></li><li><a href="ludo-game-ui.html">Ludo Game UI<small>Figma client work</small></a></li><li><a href="logo.html">Logo &amp; poster design<small>Brand and print</small></a></li></ul><a class="sh-all" href="portfolio.html">All projects &rarr;</a></div><div><p class="sh-head">Play &amp; use live</p><ul><li><a href="https://play.google.com/store/apps/details?id=com.hewncraftstudio.ludoboomking" target="_blank" rel="noopener">Ludo Boom King<small>Google Play</small></a></li><li><a href="https://dharmikgohil.itch.io/bloom-loop" target="_blank" rel="noopener">Bloom Loop<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/go-galaxy" target="_blank" rel="noopener">Go Galaxy<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/facade" target="_blank" rel="noopener">Facade<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/skypilot" target="_blank" rel="noopener">Sky Pilot Trainer<small>itch.io</small></a></li><li><a href="https://lowxena.dharmikgohil.art/" target="_blank" rel="noopener">LowXena<small>Browser</small></a></li></ul></div></div></div></div>
+      <a class="sh-link" href="services.html">Services</a>
+      <a class="sh-link" href="about.html">About</a>
+      <a class="sh-link" href="Achivemtn.html">Achievements</a>
+      <div class="sh-item" data-menu><a class="sh-link" href="blog.html">Blog</a><button type="button" class="sh-caret" aria-expanded="false" aria-controls="sh-blog" aria-label="Show blog menu"><i class="bi bi-chevron-down" aria-hidden="true"></i></button><div class="sh-panel" id="sh-blog"><div class="sh-cols sh-cols-1"><div><p class="sh-head">Topics</p><ul><li><a href="blog/topics/unity-game-development.html">Unity<small>4 articles</small></a></li><li><a href="blog/topics/xr-vr-ar-development.html">XR<small>3 articles</small></a></li><li><a href="blog/topics/multiplayer-game-development.html">Multiplayer<small>4 articles</small></a></li><li><a href="blog/topics/web-development.html">Web<small>3 articles</small></a></li><li><a href="blog/topics/hackathons-and-events.html">Events<small>4 articles</small></a></li><li><a href="blog/topics/career-and-learning.html">Career<small>3 articles</small></a></li></ul><a class="sh-all" href="blog.html">All 16 articles &rarr;</a></div></div></div></div>
+    </nav>
+    <div class="sh-tools" data-theme-slot>
+      <button type="button" class="sh-search" data-open-search aria-label="Search the site"><i class="bi bi-search" aria-hidden="true"></i><span>Search</span><kbd>Ctrl K</kbd></button>
+      <button type="button" class="masthead-lang-trigger" aria-label="Choose language"></button>
+      <a class="sh-cta" href="contact.html">Hire me</a>
+      <button type="button" class="sh-menu" data-open-menu aria-haspopup="dialog"><span>Menu</span><i class="bi bi-list" aria-hidden="true"></i></button>
     </div>
-  </main>
-
-  <!-- motion:related -->
-<aside class="related-reading" aria-label="Related articles" style="max-width:1200px;margin:3rem auto 0;padding:0 clamp(1.2rem,5vw,3.5rem)">
-    <h2 class="block-label">Project write-ups</h2>
-    <div class="card-grid"><a class="post-card" href="blog/mavericks-battlegrounds-game-development-journey.html">
-      <div class="thumb"><img src="assets/img/mavericks-battlegrounds-logo.png" alt="Mavericks Battlegrounds Logo - Best Multiplayer Battle Arena Game 2025 by Game Developer Dharmik Gohil" loading="lazy" decoding="async" width="640" height="360"></div>
+  </header>
+  <dialog class="site-menu" id="siteMenu" aria-label="Site menu">
+    <div class="sm-top"><span class="sh-brand">Dh<b>a</b>rmik Gohil</span><button type="button" class="sm-close" data-close>Close <i class="bi bi-x-lg" aria-hidden="true"></i></button></div>
+    <button type="button" class="sm-search" data-open-search><i class="bi bi-search" aria-hidden="true"></i> Search projects, services, articles</button>
+    <nav aria-label="Menu">
+      <a href="index.html">Home</a>
+      <details open><summary>Projects</summary><ul><li><a href="portfolio.html"><strong>All projects</strong></a></li><li><a href="game4.html">Mavericks Battlegrounds<small>Unity 6 multiplayer FPS</small></a></li><li><a href="game9.html">Ludo Boom King<small>On Google Play</small></a></li><li><a href="game7.html">Bloom Loop<small>Offline puzzle, free APK</small></a></li><li><a href="game8.html">Candy Crown<small>Match-3, in development</small></a></li><li><a href="game6.html">Hook Shot<small>Precision puzzle</small></a></li><li><a href="game3.html">MiniMario<small>2D platformer</small></a></li><li><a href="game1.html">Floppy Ball<small>One-tap arcade</small></a></li><li><a href="game2.html">Simple Car Game<small>3D driving prototype</small></a></li><li><a href="game5.html">Animal Hunting Game<small>3D wildlife simulation</small></a></li><li><a href="mb-the-pack-unites.html">The Pack Unites<small>Mavericks 2.0 preview</small></a></li><li><a href="ludo-game-ui.html">Ludo Game UI<small>Figma client work</small></a></li><li><a href="logo.html">Logo &amp; poster design<small>Brand and print</small></a></li></ul></details>
+      <details><summary>Play live</summary><ul><li><a href="https://play.google.com/store/apps/details?id=com.hewncraftstudio.ludoboomking" target="_blank" rel="noopener">Ludo Boom King<small>Google Play</small></a></li><li><a href="https://dharmikgohil.itch.io/bloom-loop" target="_blank" rel="noopener">Bloom Loop<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/go-galaxy" target="_blank" rel="noopener">Go Galaxy<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/facade" target="_blank" rel="noopener">Facade<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/skypilot" target="_blank" rel="noopener">Sky Pilot Trainer<small>itch.io</small></a></li><li><a href="https://lowxena.dharmikgohil.art/" target="_blank" rel="noopener">LowXena<small>Browser</small></a></li><li><a href="https://www.playzyy.me/" target="_blank" rel="noopener">Playzy<small>Browser</small></a></li><li><a href="https://actify.dharmikgohil.art/" target="_blank" rel="noopener">Actify<small>Web app</small></a></li></ul></details>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="Achivemtn.html">Achievements</a>
+      <details><summary>Blog</summary><ul><li><a href="blog.html"><strong>All articles</strong></a></li><li><a href="blog/topics/unity-game-development.html">Unity<small>4 articles</small></a></li><li><a href="blog/topics/xr-vr-ar-development.html">XR<small>3 articles</small></a></li><li><a href="blog/topics/multiplayer-game-development.html">Multiplayer<small>4 articles</small></a></li><li><a href="blog/topics/web-development.html">Web<small>3 articles</small></a></li><li><a href="blog/topics/hackathons-and-events.html">Events<small>4 articles</small></a></li><li><a href="blog/topics/career-and-learning.html">Career<small>3 articles</small></a></li></ul></details>
+      <a href="contact.html">Contact</a>
+      <a href="assets/img/Dharmik Gohil Game Desginer.pdf" target="_blank" rel="noopener">R&eacute;sum&eacute; (PDF)</a>
+    </nav>
+    <div class="sm-foot"><div class="social-row"><a href="https://github.com/DharmikGohil013" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a><a href="https://x.com/Dharmik086" target="_blank" rel="noopener" aria-label="X / Twitter" title="X / Twitter"><i class="bi bi-twitter-x" aria-hidden="true"></i></a><a href="https://www.instagram.com/dharmik.086/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a><a href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener" aria-label="itch.io" title="itch.io"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;"><path d="M10.387 1.414c-1.34.02-2.887.235-4.238.653C2.863 3.085.922 5.378.13 8.358c-.378 1.423-.197 2.766.453 3.961.503.926 1.34 1.636 2.378 1.996.126.044.254.088.384.133L5 18h14l1.656-3.553c.13-.044.258-.088.385-.133 1.037-.36 1.874-1.07 2.377-1.996.65-1.195.83-2.538.453-3.961-.793-2.98-2.734-5.273-6.02-6.29-1.35-.42-2.898-.633-4.238-.653h-.626zm1.096 4.707c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.789 0-3.24-1.45-3.24-3.24 0-1.79 1.451-3.24 3.24-3.24zm-6.48 1.08c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.79 0-3.24-1.45-3.24-3.24 0-1.79 1.45-3.24 3.24-3.24z"/></svg></a><a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener" aria-label="Fiverr" title="Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a></div><button type="button" class="masthead-lang-trigger" aria-label="Choose language"></button></div>
+  </dialog>
+  <dialog class="site-search" id="siteSearch" aria-label="Search the site">
+    <div class="ss-bar"><i class="bi bi-search" aria-hidden="true"></i><input type="search" id="siteSearchInput" placeholder="Search projects, services, articles" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="siteSearchResults"><button type="button" data-close aria-label="Close search">Esc</button></div>
+    <div class="ss-results" id="siteSearchResults" aria-live="polite"></div>
+  </dialog>
+  <main class="main" id="main" tabindex="-1">
+    <div class="post-shell">
+      <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li><span aria-current="page">Projects</span></li></ol></nav>
+      <header class="hub-hero"><h1 class="post-title">Projects</h1><p class="post-deck">Games you can download today, client work, XR prototypes and design. Pick a category or start with the flagship.</p></header>
+      <div class="filters" data-filters role="group" aria-label="Filter projects"><button type="button" value="all" aria-pressed="true">All</button><button type="button" value="games" aria-pressed="false">Games</button><button type="button" value="multiplayer" aria-pressed="false">Multiplayer</button><button type="button" value="mobile" aria-pressed="false">Mobile</button><button type="button" value="pc" aria-pressed="false">PC</button><button type="button" value="2d" aria-pressed="false">2D</button><button type="button" value="3d" aria-pressed="false">3D</button><button type="button" value="xr" aria-pressed="false">AR / VR</button><button type="button" value="web" aria-pressed="false">Web</button><button type="button" value="design" aria-pressed="false">Design</button><button type="button" value="client" aria-pressed="false">Client work</button><span data-filter-status role="status"></span></div>
+      <div class="work-grid"><a class="post-card is-wide" href="game4.html" data-tags="games 3d multiplayer pc"><div class="thumb "><img src="assets/img/opt/mavericks-battleground-thumbnail-e4d1ee-960.webp" alt="Mavericks Battlegrounds by Dharmik Gohil" fetchpriority="high" decoding="async" data-o="assets/img/portfolio/mavericks-battleground-thumbnail.jpg" srcset="assets/img/opt/mavericks-battleground-thumbnail-e4d1ee-480.webp 480w, assets/img/opt/mavericks-battleground-thumbnail-e4d1ee-960.webp 960w, assets/img/opt/mavericks-battleground-thumbnail-e4d1ee-1000.webp 1000w" sizes="(max-width: 700px) 92vw, min(1200px, 100vw)" width="1000" height="560"><video data-clip="assets/img/portfolio/mavericks-battleground.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div><div class="body"><span class="tag">Playable</span><h3>Mavericks Battlegrounds</h3><p>A 10-player online shooter with private rooms and bot battles. The only IT Department project selected for CHARUSAT Expo 3.0.</p><span class="foot">Unity 6, C#, Photon PUN</span></div></a><a class="post-card" href="game9.html" data-tags="games 2d multiplayer mobile"><div class="thumb "><img src="assets/img/opt/ludo-boom-king-cover-96cc22-889.webp" alt="Ludo Boom King by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/ludo-boom-king-cover.webp" srcset="assets/img/opt/ludo-boom-king-cover-96cc22-480.webp 480w, assets/img/opt/ludo-boom-king-cover-96cc22-889.webp 889w" sizes="(max-width: 700px) 92vw, 640px" width="889" height="500"></div><div class="body"><span class="tag">On Google Play</span><h3>Ludo Boom King</h3><p>Mobile Ludo with online matches, friend rooms and a custom game server.</p><span class="foot">Unity 6, Node.js, SQLite</span></div></a><a class="post-card" href="game7.html" data-tags="games 2d mobile"><div class="thumb "><img src="assets/img/opt/bloom-loop-cover-08817b-960.webp" alt="Bloom Loop by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/bloom-loop-cover.webp" srcset="assets/img/opt/bloom-loop-cover-08817b-480.webp 480w, assets/img/opt/bloom-loop-cover-08817b-960.webp 960w, assets/img/opt/bloom-loop-cover-08817b-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1600" height="900"></div><div class="body"><span class="tag">Playable</span><h3>Bloom Loop</h3><p>A calm, offline colour-matching puzzle with bees, flowers and 30 garden levels.</p><span class="foot">Unity 6, C#, level solver</span></div></a><a class="post-card" href="https://lowxena.dharmikgohil.art/" target="_blank" rel="noopener" data-tags="games multiplayer web"><div class="thumb "><img src="assets/img/opt/cover-3bc055-960.webp" alt="LowXena by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/blog/lowxena/cover.jpg" srcset="assets/img/opt/cover-3bc055-480.webp 480w, assets/img/opt/cover-3bc055-960.webp 960w, assets/img/opt/cover-3bc055-1024.webp 1024w" sizes="(max-width: 700px) 92vw, 640px" width="1024" height="571"></div><div class="body"><span class="tag">Playable</span><h3>LowXena</h3><p>A real-time multiplayer card game where the lowest score wins, played in the browser.</p><span class="foot">React 19, WebSockets, Node.js</span></div></a><a class="post-card" href="game8.html" data-tags="games 2d mobile"><div class="thumb "><img src="assets/img/opt/candy-crown-cover-ea4a45-960.webp" alt="Candy Crown by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/candy-crown-cover.webp" srcset="assets/img/opt/candy-crown-cover-ea4a45-480.webp 480w, assets/img/opt/candy-crown-cover-ea4a45-960.webp 960w, assets/img/opt/candy-crown-cover-ea4a45-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1600" height="900"><video data-clip="assets/img/portfolio/candy-crown.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div><div class="body"><span class="tag">In development</span><h3>Candy Crown</h3><p>A match-3 adventure with 10,000 generated levels, boosters and star scores.</p><span class="foot">Unity 6, URP, C#</span></div></a><a class="post-card" href="ludo-game-ui.html" data-tags="client design mobile"><div class="thumb "><img src="assets/img/opt/ludo-game-ui-cover-f802e2-960.webp" alt="Ludo Game UI by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/ludo-game-ui-cover.webp" srcset="assets/img/opt/ludo-game-ui-cover-f802e2-480.webp 480w, assets/img/opt/ludo-game-ui-cover-f802e2-960.webp 960w, assets/img/opt/ludo-game-ui-cover-f802e2-1376.webp 1376w" sizes="(max-width: 700px) 92vw, 640px" width="1376" height="768"></div><div class="body"><span class="tag">Client work</span><h3>Ludo Game UI</h3><p>A complete mobile game interface designed in Figma for a freelance client.</p><span class="foot">Figma, design system</span></div></a><a class="post-card" href="contact.html" data-tags="client web multiplayer"><div class="thumb is-fit"><img src="assets/img/opt/gain-live-logo-2fb63d-960.webp" alt="Gain Live by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/clients/gain-live-logo.png" srcset="assets/img/opt/gain-live-logo-2fb63d-480.webp 480w, assets/img/opt/gain-live-logo-2fb63d-960.webp 960w, assets/img/opt/gain-live-logo-2fb63d-1024.webp 1024w" sizes="(max-width: 700px) 92vw, 640px" width="1024" height="1024"></div><div class="body"><span class="tag">Client work</span><h3>Gain Live</h3><p>A custom gaming platform for a client in Bangladesh: interface design, real-time play and player telemetry.</p><span class="foot">Web platform, UI/UX</span></div></a><a class="post-card" href="game6.html" data-tags="games mobile"><div class="thumb "><img src="assets/img/opt/hookshot-cover-26873e-960.webp" alt="Hook Shot by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/hookshot-cover.webp" srcset="assets/img/opt/hookshot-cover-26873e-480.webp 480w, assets/img/opt/hookshot-cover-26873e-960.webp 960w, assets/img/opt/hookshot-cover-26873e-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1920" height="1071"><video data-clip="assets/img/portfolio/hook-shot.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div><div class="body"><span class="tag">Playable</span><h3>Hook Shot</h3><p>Launch the ball at the right moment to break blocks and reach the goal.</p><span class="foot">Unity 2022.3, C#</span></div></a><a class="post-card" href="https://dharmikgohil.itch.io/facade" target="_blank" rel="noopener" data-tags="games 3d pc"><div class="thumb "><img src="assets/img/opt/facade-poster-a52dc1-720.webp" alt="Facade by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/facade/facade-poster.webp" srcset="assets/img/opt/facade-poster-a52dc1-480.webp 480w, assets/img/opt/facade-poster-a52dc1-720.webp 720w" sizes="(max-width: 700px) 92vw, 640px" width="720" height="406"><video data-clip="assets/img/facade/facade.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div><div class="body"><span class="tag">Playable</span><h3>Facade</h3><p>Collect three masks, switch identities and face the Shadow Monarch.</p><span class="foot">Unity 3D, C#</span></div></a><a class="post-card" href="game3.html" data-tags="games 2d pc mobile"><div class="thumb "><img src="assets/img/opt/mm-7-500e13-960.webp" alt="MiniMario by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/masonry-portfolio/mm (7).png" srcset="assets/img/opt/mm-7-500e13-480.webp 480w, assets/img/opt/mm-7-500e13-960.webp 960w, assets/img/opt/mm-7-500e13-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1919" height="1079"></div><div class="body"><span class="tag">Playable</span><h3>MiniMario</h3><p>A retro 2D platformer that started at an IIT Bombay TechFest workshop.</p><span class="foot">Unity 2D, Tilemap, C#</span></div></a><a class="post-card" href="https://dharmikgohil.itch.io/just-divide" target="_blank" rel="noopener" data-tags="games 2d mobile"><div class="thumb "><img src="assets/img/opt/just-divide-cover-bcce78-960.webp" alt="Just Divide by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/just-divide-cover.webp" srcset="assets/img/opt/just-divide-cover-bcce78-480.webp 480w, assets/img/opt/just-divide-cover-bcce78-960.webp 960w, assets/img/opt/just-divide-cover-bcce78-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1919" height="971"><video data-clip="assets/img/portfolio/just-divide.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div><div class="body"><span class="tag">Playable</span><h3>Just Divide</h3><p>A gentle division puzzle for children aged 7 to 12.</p><span class="foot">Unity 2D, C#</span></div></a><a class="post-card" href="game1.html" data-tags="games 2d mobile pc"><div class="thumb "><img src="assets/img/opt/floppy-ball-poster-551343-720.webp" alt="Floppy Ball by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/floppy-ball-poster.webp" srcset="assets/img/opt/floppy-ball-poster-551343-480.webp 480w, assets/img/opt/floppy-ball-poster-551343-720.webp 720w" sizes="(max-width: 700px) 92vw, 640px" width="720" height="406"></div><div class="body"><span class="tag">Playable</span><h3>Floppy Ball</h3><p>A one-tap arcade game tuned to hold 60 FPS on budget phones.</p><span class="foot">Unity 2D, C#</span></div></a><a class="post-card" href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener" data-tags="games 3d mobile"><div class="thumb is-fit"><img src="assets/img/opt/dharmik-gohil-industry-game-project-23371a-960.webp" alt="Hotel H by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/dharmik-gohil-industry-game-project.jpg" srcset="assets/img/opt/dharmik-gohil-industry-game-project-23371a-480.webp 480w, assets/img/opt/dharmik-gohil-industry-game-project-23371a-960.webp 960w, assets/img/opt/dharmik-gohil-industry-game-project-23371a-1563.webp 1563w" sizes="(max-width: 700px) 92vw, 640px" width="1563" height="1563"></div><div class="body"><span class="tag">Prototype</span><h3>Hotel H</h3><p>A 3D hotel management simulation.</p><span class="foot">Unity 3D, C#</span></div></a><a class="post-card" href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener" data-tags="games 3d mobile"><div class="thumb is-fit"><img src="assets/img/opt/dharmik-gohil-creative-design-portfolio-showcase-0ca8ea-960.webp" alt="Trash In Pro by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/dharmik-gohil-creative-design-portfolio-showcase.jpg" srcset="assets/img/opt/dharmik-gohil-creative-design-portfolio-showcase-0ca8ea-480.webp 480w, assets/img/opt/dharmik-gohil-creative-design-portfolio-showcase-0ca8ea-960.webp 960w, assets/img/opt/dharmik-gohil-creative-design-portfolio-showcase-0ca8ea-1563.webp 1563w" sizes="(max-width: 700px) 92vw, 640px" width="1563" height="1563"></div><div class="body"><span class="tag">Prototype</span><h3>Trash In Pro</h3><p>A clean-the-city recycling game.</p><span class="foot">Unity 3D, C#</span></div></a><a class="post-card" href="game2.html" data-tags="games 3d pc"><div class="thumb "><img src="assets/img/opt/p1-4-deb06d-960.webp" alt="Simple Car Game by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/masonry-portfolio/p1 (4).png" srcset="assets/img/opt/p1-4-deb06d-480.webp 480w, assets/img/opt/p1-4-deb06d-960.webp 960w, assets/img/opt/p1-4-deb06d-1496.webp 1496w" sizes="(max-width: 700px) 92vw, 640px" width="1496" height="764"></div><div class="body"><span class="tag">Prototype</span><h3>Simple Car Game</h3><p>An arcade driving prototype with obstacles and power-ups.</p><span class="foot">Unity 3D, C#</span></div></a><a class="post-card" href="game5.html" data-tags="games 3d pc"><div class="thumb "><img src="assets/img/opt/dharmik-gohil-animal-kill-game-project-cc958b-960.webp" alt="Animal Hunting Game by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/masonry-portfolio/dharmik-gohil-animal-kill-game-project.png" srcset="assets/img/opt/dharmik-gohil-animal-kill-game-project-cc958b-480.webp 480w, assets/img/opt/dharmik-gohil-animal-kill-game-project-cc958b-960.webp 960w, assets/img/opt/dharmik-gohil-animal-kill-game-project-cc958b-1502.webp 1502w" sizes="(max-width: 700px) 92vw, 640px" width="1502" height="770"></div><div class="body"><span class="tag">Prototype</span><h3>Animal Hunting Game</h3><p>A wildlife simulation with animals that roam, listen and flee.</p><span class="foot">Unity 3D, NavMesh AI</span></div></a><a class="post-card" href="blog/getting-started-unity-xr.html" data-tags="games xr 3d"><div class="thumb "><img src="assets/img/opt/dharmik-gohil-vr-gaming-expertise-showcase-df36ef-518.webp" alt="Space Explorer VR by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/dharmik-gohil-vr-gaming-expertise-showcase.jpg" srcset="assets/img/opt/dharmik-gohil-vr-gaming-expertise-showcase-df36ef-480.webp 480w, assets/img/opt/dharmik-gohil-vr-gaming-expertise-showcase-df36ef-518.webp 518w" sizes="(max-width: 700px) 92vw, 640px" width="518" height="345"></div><div class="body"><span class="tag">Prototype</span><h3>Space Explorer VR</h3><p>A space adventure in virtual reality.</p><span class="foot">Unity XR</span></div></a><a class="post-card" href="services.html" data-tags="games xr 3d"><div class="thumb "><img src="assets/img/opt/architectural-vr-concept-304584-960.webp" alt="Escape Room VR by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/visual-studies/architectural-vr-concept.png" srcset="assets/img/opt/architectural-vr-concept-304584-480.webp 480w, assets/img/opt/architectural-vr-concept-304584-960.webp 960w" sizes="(max-width: 700px) 92vw, 640px" width="960" height="640"></div><div class="body"><span class="tag">Prototype</span><h3>Escape Room VR</h3><p>A VR puzzle room about grabbing, turning and unlocking objects.</p><span class="foot">Unity XR Interaction Toolkit</span></div></a><a class="post-card" href="https://dharmikgohil.itch.io/archviz-sugandhi" target="_blank" rel="noopener" data-tags="xr 3d pc"><div class="thumb "><img src="assets/img/opt/vr-architectural-tour-poster-f00ad7-720.webp" alt="VR Architectural Tour by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/vr-architectural-tour-poster.webp" srcset="assets/img/opt/vr-architectural-tour-poster-f00ad7-480.webp 480w, assets/img/opt/vr-architectural-tour-poster-f00ad7-720.webp 720w" sizes="(max-width: 700px) 92vw, 640px" width="720" height="315"><video data-clip="assets/img/portfolio/vr-architectural-tour.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div><div class="body"><span class="tag">Playable</span><h3>VR Architectural Tour</h3><p>Walk through a building before it exists, at human scale.</p><span class="foot">Unity URP, XR</span></div></a><a class="post-card" href="services.html" data-tags="xr mobile"><div class="thumb "><img src="assets/img/opt/ar-spatial-explorer-poster-e46172-720.webp" alt="AR Spatial Explorer by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/ar-spatial-explorer-poster.webp" srcset="assets/img/opt/ar-spatial-explorer-poster-e46172-480.webp 480w, assets/img/opt/ar-spatial-explorer-poster-e46172-720.webp 720w" sizes="(max-width: 700px) 92vw, 640px" width="720" height="578"><video data-clip="assets/img/portfolio/ar-spatial-explorer.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div><div class="body"><span class="tag">Prototype</span><h3>AR Spatial Explorer</h3><p>Place and explore 3D content in the room around you.</p><span class="foot">Unity, AR Foundation</span></div></a><a class="post-card" href="https://actify.dharmikgohil.art/" target="_blank" rel="noopener" data-tags="web"><div class="thumb "><img src="assets/img/opt/dharmik-gohil-vr-ar-technology-showcase-1-489262-960.webp" alt="Actify by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/dharmik-gohil-vr-ar-technology-showcase-1.png" srcset="assets/img/opt/dharmik-gohil-vr-ar-technology-showcase-1-489262-480.webp 480w, assets/img/opt/dharmik-gohil-vr-ar-technology-showcase-1-489262-960.webp 960w, assets/img/opt/dharmik-gohil-vr-ar-technology-showcase-1-489262-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1836" height="873"></div><div class="body"><span class="tag">Live</span><h3>Actify</h3><p>A daily task tracker with progress stats and friends to follow.</p><span class="foot">Web app</span></div></a><a class="post-card" href="mb-the-pack-unites.html" data-tags="games 3d multiplayer pc"><div class="thumb "><img src="assets/img/opt/mb-pack-unites-834f80-960.webp" alt="The Pack Unites by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/mb-pack-unites.jpg" srcset="assets/img/opt/mb-pack-unites-834f80-480.webp 480w, assets/img/opt/mb-pack-unites-834f80-960.webp 960w, assets/img/opt/mb-pack-unites-834f80-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1920" height="1075"></div><div class="body"><span class="tag">Planned 2028</span><h3>The Pack Unites</h3><p>The planned sequel to Mavericks: 5v5 squads, AI hordes and flying vehicles.</p><span class="foot">Unity 6 concept</span></div></a><a class="post-card" href="logo.html" data-tags="design"><div class="thumb is-fit"><img src="assets/img/opt/1-1-b03537-960.webp" alt="Logo &amp; poster design by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/New folder/1 (1).jpg" srcset="assets/img/opt/1-1-b03537-480.webp 480w, assets/img/opt/1-1-b03537-960.webp 960w, assets/img/opt/1-1-b03537-1563.webp 1563w" sizes="(max-width: 700px) 92vw, 640px" width="1563" height="1563"></div><div class="body"><span class="tag">Design</span><h3>Logo &amp; poster design</h3><p>Logos and posters for games, clubs and events.</p><span class="foot">Brand and print design</span></div></a></div>
+      <section class="pg-section" aria-labelledby="index-h"><h2 class="block-label" id="index-h">Every project, one list</h2>
+        <table class="data-table"><thead><tr><th scope="col">Project</th><th scope="col">Built with</th><th scope="col">Status</th><th scope="col">Link</th></tr></thead><tbody><tr><td>Mavericks Battlegrounds</td><td>Unity 6, C#, Photon PUN</td><td>Playable</td><td><a href="game4.html">Case study</a></td></tr><tr><td>Ludo Boom King</td><td>Unity 6, Node.js, SQLite</td><td>On Google Play</td><td><a href="game9.html">Case study</a></td></tr><tr><td>Bloom Loop</td><td>Unity 6, C#, level solver</td><td>Playable</td><td><a href="game7.html">Case study</a></td></tr><tr><td>LowXena</td><td>React 19, WebSockets, Node.js</td><td>Playable</td><td><a href="https://lowxena.dharmikgohil.art/" target="_blank" rel="noopener">Open</a></td></tr><tr><td>Candy Crown</td><td>Unity 6, URP, C#</td><td>In development</td><td><a href="game8.html">Case study</a></td></tr><tr><td>Ludo Game UI</td><td>Figma, design system</td><td>Client work</td><td><a href="ludo-game-ui.html">Case study</a></td></tr><tr><td>Gain Live</td><td>Web platform, UI/UX</td><td>Client work</td><td><a href="contact.html">Open</a></td></tr><tr><td>Hook Shot</td><td>Unity 2022.3, C#</td><td>Playable</td><td><a href="game6.html">Case study</a></td></tr><tr><td>Facade</td><td>Unity 3D, C#</td><td>Playable</td><td><a href="https://dharmikgohil.itch.io/facade" target="_blank" rel="noopener">Open</a></td></tr><tr><td>MiniMario</td><td>Unity 2D, Tilemap, C#</td><td>Playable</td><td><a href="game3.html">Case study</a></td></tr><tr><td>Just Divide</td><td>Unity 2D, C#</td><td>Playable</td><td><a href="https://dharmikgohil.itch.io/just-divide" target="_blank" rel="noopener">Open</a></td></tr><tr><td>Floppy Ball</td><td>Unity 2D, C#</td><td>Playable</td><td><a href="game1.html">Case study</a></td></tr><tr><td>Hotel H</td><td>Unity 3D, C#</td><td>Prototype</td><td><a href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener">Open</a></td></tr><tr><td>Trash In Pro</td><td>Unity 3D, C#</td><td>Prototype</td><td><a href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener">Open</a></td></tr><tr><td>Simple Car Game</td><td>Unity 3D, C#</td><td>Prototype</td><td><a href="game2.html">Case study</a></td></tr><tr><td>Animal Hunting Game</td><td>Unity 3D, NavMesh AI</td><td>Prototype</td><td><a href="game5.html">Case study</a></td></tr><tr><td>Space Explorer VR</td><td>Unity XR</td><td>Prototype</td><td><a href="blog/getting-started-unity-xr.html">Open</a></td></tr><tr><td>Escape Room VR</td><td>Unity XR Interaction Toolkit</td><td>Prototype</td><td><a href="services.html">Open</a></td></tr><tr><td>VR Architectural Tour</td><td>Unity URP, XR</td><td>Playable</td><td><a href="https://dharmikgohil.itch.io/archviz-sugandhi" target="_blank" rel="noopener">Open</a></td></tr><tr><td>AR Spatial Explorer</td><td>Unity, AR Foundation</td><td>Prototype</td><td><a href="services.html">Open</a></td></tr><tr><td>Actify</td><td>Web app</td><td>Live</td><td><a href="https://actify.dharmikgohil.art/" target="_blank" rel="noopener">Open</a></td></tr><tr><td>The Pack Unites</td><td>Unity 6 concept</td><td>Planned 2028</td><td><a href="mb-the-pack-unites.html">Case study</a></td></tr><tr><td>Logo &amp; poster design</td><td>Brand and print design</td><td>Design</td><td><a href="logo.html">Case study</a></td></tr></tbody></table>
+        <div class="btn-row"><a class="cta-btn is-main" href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener">All games on itch.io</a><a class="cta-btn is-line" href="https://play.google.com/store/apps/dev?id=6416604344960601595" target="_blank" rel="noopener">Google Play</a></div>
+      </section>
+      <section class="faq pg-section" aria-labelledby="faq-h"><h2 class="block-label" id="faq-h">Portfolio FAQ</h2><details><summary>How many playable games has Dharmik Gohil published?</summary><div class="answer"><p>Dharmik Gohil has built 40+ projects and published 10+ playable titles on itch.io and Google Play, spanning 2D mobile games, Photon multiplayer shooters, browser card games and Unity XR experiences.</p></div></details><details><summary>Which portfolio project is the flagship multiplayer showcase?</summary><div class="answer"><p>Mavericks Battlegrounds, built with Unity 6 and Photon PUN. It was the only IT Department project selected for CHARUSAT Expo 3.0, an event with 5,000+ visitors.</p></div></details><details><summary>Does this portfolio include freelance client projects?</summary><div class="answer"><p>Yes. Client work includes Gain Live, a custom gaming platform for a client in Bangladesh, and Ludo Game UI, a mobile board game design system in Figma.</p></div></details></section>
+      <section class="pg-section" aria-labelledby="write-h"><h2 class="block-label" id="write-h">Project write-ups</h2><div class="card-grid"><a class="post-card" href="blog/mavericks-battlegrounds-game-development-journey.html">
+      <div class="thumb"><img src="assets/img/opt/mavericks-battlegrounds-logo-7de29e-960.webp" alt="Mavericks Battlegrounds Logo - Best Multiplayer Battle Arena Game 2025 by Game Developer Dharmik Gohil" loading="lazy" decoding="async" width="1563" height="1563" data-o="assets/img/mavericks-battlegrounds-logo.png" srcset="assets/img/opt/mavericks-battlegrounds-logo-7de29e-480.webp 480w, assets/img/opt/mavericks-battlegrounds-logo-7de29e-960.webp 960w, assets/img/opt/mavericks-battlegrounds-logo-7de29e-1563.webp 1563w" sizes="(max-width: 700px) 92vw, 640px"></div>
       <div class="body"><span class="tag">Multiplayer</span><h3>Mavericks Battlegrounds: The Best Multiplayer Battle Arena Game of 2025 by Award-Winning Developer Dharmik Gohil</h3><p>The development story of Mavericks Battlegrounds, a Unity 6 and Photon PUN multiplayer arena shooter: team, process,…</p>
       <span class="foot">Jun 12, 2025 · 8 min read</span></div></a><a class="post-card" href="blog/lowxena-game-development-insights.html">
-      <div class="thumb"><img src="assets/img/blog/lowxena/cover.jpg" alt="LowXena Premium Interactive Card Gaming Universe - Engineered by Lead Architect Dharmik Gohil" loading="lazy" decoding="async" width="640" height="360"></div>
+      <div class="thumb"><img src="assets/img/opt/cover-3bc055-960.webp" alt="LowXena Premium Interactive Card Gaming Universe - Engineered by Lead Architect Dharmik Gohil" loading="lazy" decoding="async" width="1024" height="571" data-o="assets/img/blog/lowxena/cover.jpg" srcset="assets/img/opt/cover-3bc055-480.webp 480w, assets/img/opt/cover-3bc055-960.webp 960w, assets/img/opt/cover-3bc055-1024.webp 1024w" sizes="(max-width: 700px) 92vw, 640px"></div>
       <div class="body"><span class="tag">Multiplayer</span><h3>LOWXENA: Designing and Engineering a 3D Multiplayer Card Universe Where the Lowest Score Wins Everything</h3><p>Inside LowXena, a real-time multiplayer least-count card game: scoring logic, 3D felt table, React 19 front end and…</p>
       <span class="foot">May 21, 2026 · 5 min read</span></div></a><a class="post-card" href="blog/charusat-expo-3-mavericks-battlegrounds-showcase.html">
-      <div class="thumb"><img src="assets/img/blog/charusat-expo/cover.jpg" alt="Dharmik Gohil at CHARUSAT Expo 3.0 - Mavericks Battlegrounds Game Exhibition at DEPSTAR College" loading="lazy" decoding="async" width="640" height="360"></div>
+      <div class="thumb"><img src="assets/img/opt/cover-c8362b-960.webp" alt="Dharmik Gohil at CHARUSAT Expo 3.0 - Mavericks Battlegrounds Game Exhibition at DEPSTAR College" loading="lazy" decoding="async" width="2833" height="1417" data-o="assets/img/blog/charusat-expo/cover.jpg" srcset="assets/img/opt/cover-c8362b-480.webp 480w, assets/img/opt/cover-c8362b-960.webp 960w, assets/img/opt/cover-c8362b-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px"></div>
       <div class="body"><span class="tag">Events</span><h3>A Proud Moment: Showcasing Mavericks Battlegrounds at CHARUSAT Expo 3.0</h3><p>How Mavericks Battlegrounds became the only IT Department project selected for CHARUSAT Expo 3.0, what 5000+ visitors…</p>
       <span class="foot">Dec 16, 2025 · 6 min read</span></div></a><a class="post-card" href="blog/multiplayer-games-photon-unity.html">
       <div class="thumb"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1200&amp;h=630&amp;fit=crop" alt="Building Multiplayer Games with Photon and Unity by Dharmik Gohil" loading="lazy" decoding="async" width="640" height="360"></div>
       <div class="body"><span class="tag">Multiplayer</span><h3>Building Multiplayer Games with Photon &amp; Unity: A Complete Guide</h3><p>Build multiplayer Unity games with Photon PUN2: rooms and lobbies, player synchronization, RPCs, spawning, latency…</p>
-      <span class="foot">Feb 15, 2026 · 7 min read</span></div></a></div>
-    <p style="margin:1.5rem 0 0"><a class="journal-all" href="blog.html">Browse all 16 articles &rarr;</a></p>
-    
-  <aside class="link-hub" aria-label="Site directory">
-    <div class="link-hub-grid">
-      <div><h2>Explore</h2><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Dharmik</a></li><li><a href="services.html">Services & pricing</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="Achivemtn.html">Achievements</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact & hire</a></li><li><a href="sitemap-page.html">HTML sitemap</a></li></ul></div>
-      <div><h2>Blog topics</h2><ul><li><a href="blog/topics/unity-game-development.html">Unity Game Development</a></li><li><a href="blog/topics/xr-vr-ar-development.html">AR, VR &amp; XR Development</a></li><li><a href="blog/topics/multiplayer-game-development.html">Multiplayer Game Development</a></li><li><a href="blog/topics/web-development.html">Web &amp; Full-Stack Development</a></li><li><a href="blog/topics/hackathons-and-events.html">Hackathons &amp; Tech Events</a></li><li><a href="blog/topics/career-and-learning.html">Career &amp; Learning</a></li></ul></div>
-      <div><h2>Latest articles</h2><ul><li><a href="blog/lowxena-game-development-insights.html">LOWXENA: Designing and Engineering a 3D…</a></li><li><a href="blog/getting-started-unity-game-development.html">Getting Started with Unity Game Development: A…</a></li><li><a href="blog/react-vs-nextjs-which-to-choose.html">React vs Next.js: Which Framework Should You…</a></li><li><a href="blog/multiplayer-games-photon-unity.html">Building Multiplayer Games with Photon &amp; Unity: A…</a></li><li><a href="blog/git-github-essential-commands.html">Git &amp; GitHub Essential Commands: The Complete…</a></li><li><a href="blog/daiict-hackathon-ai-meeting-monitor.html">DAIICT Hackathon: Building an AI-Powered Meeting…</a></li></ul></div>
-      <div><h2>Elsewhere</h2><ul><li><a href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener">Games on itch.io</a></li><li><a href="https://lowxena.dharmikgohil.art/" target="_blank" rel="noopener">LowXena card game</a></li><li><a href="https://www.playzyy.me/" target="_blank" rel="noopener">Playzy browser games</a></li><li><a href="https://www.hewncraftstudio.tech/" target="_blank" rel="noopener">Hewn Craft Studio</a></li><li><a href="https://play.google.com/store/apps/dev?id=6416604344960601595" target="_blank" rel="noopener">Games on Google Play</a></li><li><a href="https://github.com/DharmikGohil013" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://x.com/Dharmik086" target="_blank" rel="noopener">X / Twitter</a></li><li><a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener">Fiverr</a></li></ul></div>
+      <span class="foot">Feb 15, 2026 · 7 min read</span></div></a></div></section>
     </div>
-    <p class="link-hub-note">Dharmik Gohil is a Unity game developer and XR / full-stack engineer based in Surat, Gujarat, India, working remotely with studios and founders worldwide. <a href="services.html">See services</a> or <a href="contact.html">get in touch</a> for a free consultation.</p>
-  </aside>
-  </aside>
-<!-- /motion:related -->
-  <footer id="footer" class="footer">
-    <div class="container">
-      <div class="copyright text-center">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Dharmik</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://github.com/DharmikGohil013"><i class="bi bi-github"></i></a>
-        <a href="https://www.linkedin.com/in/dharmikgohil086/"><i class="bi bi-linkedin"></i></a>
-        <a href="https://www.instagram.com/dharmik.086/?next=%2F"><i class="bi bi-instagram"></i></a>
-        <a href="https://x.com/Dharmik086"><i class="bi bi-twitter"></i></a>
-        <a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener noreferrer" aria-label="Fiverr" title="Hire me on Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a>
-      </div>
+  </main>
+  <footer class="site-footer">
+    <div class="sf-cta">
+      <div><p class="sf-cta-title">Have a game to build?</p><p>Unity, multiplayer, XR and web projects. Free consultation, reply within 24 hours.</p></div>
+      <div class="sf-cta-links"><a class="sf-btn" href="contact.html">Start a project &rarr;</a><a class="sf-mail" href="mailto:dharmikgohil.work@gmail.com">dharmikgohil.work@gmail.com</a></div>
+    </div>
+    <nav class="sf-grid" aria-label="Footer">
+      <div><h2>Explore</h2><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services &amp; pricing</a></li><li><a href="portfolio.html">Projects</a></li><li><a href="Achivemtn.html">Achievements</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="assets/img/Dharmik Gohil Game Desginer.pdf">R&eacute;sum&eacute; (PDF)</a></li><li><a href="sitemap-page.html">Sitemap</a></li></ul></div>
+      <div><h2>Projects</h2><ul><li><a href="game4.html">Mavericks Battlegrounds</a></li><li><a href="game9.html">Ludo Boom King</a></li><li><a href="game7.html">Bloom Loop</a></li><li><a href="game8.html">Candy Crown</a></li><li><a href="game6.html">Hook Shot</a></li><li><a href="game3.html">MiniMario</a></li><li><a href="mb-the-pack-unites.html">The Pack Unites</a></li><li><a href="ludo-game-ui.html">Ludo Game UI</a></li><li><a href="logo.html">Logo &amp; poster design</a></li></ul></div>
+      <div><h2>Blog topics</h2><ul><li><a href="blog/topics/unity-game-development.html">Unity</a></li><li><a href="blog/topics/xr-vr-ar-development.html">XR</a></li><li><a href="blog/topics/multiplayer-game-development.html">Multiplayer</a></li><li><a href="blog/topics/web-development.html">Web</a></li><li><a href="blog/topics/hackathons-and-events.html">Events</a></li><li><a href="blog/topics/career-and-learning.html">Career</a></li></ul></div>
+      <div><h2>Latest articles</h2><ul><li><a href="blog/lowxena-game-development-insights.html">LOWXENA: Designing and Engineering a 3D Multiplayer…</a></li><li><a href="blog/getting-started-unity-game-development.html">Getting Started with Unity Game Development: A…</a></li><li><a href="blog/react-vs-nextjs-which-to-choose.html">React vs Next.js: Which Framework Should You Choose…</a></li><li><a href="blog/multiplayer-games-photon-unity.html">Building Multiplayer Games with Photon &amp; Unity: A…</a></li><li><a href="blog/git-github-essential-commands.html">Git &amp; GitHub Essential Commands: The Complete…</a></li></ul></div>
+    </nav>
+    <div class="sf-base">
+      <a class="sf-wordmark" href="index.html">Dh<b>a</b>rmik Gohil</a>
+      <div class="social-row"><a href="https://github.com/DharmikGohil013" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a><a href="https://x.com/Dharmik086" target="_blank" rel="noopener" aria-label="X / Twitter" title="X / Twitter"><i class="bi bi-twitter-x" aria-hidden="true"></i></a><a href="https://www.instagram.com/dharmik.086/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a><a href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener" aria-label="itch.io" title="itch.io"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;"><path d="M10.387 1.414c-1.34.02-2.887.235-4.238.653C2.863 3.085.922 5.378.13 8.358c-.378 1.423-.197 2.766.453 3.961.503.926 1.34 1.636 2.378 1.996.126.044.254.088.384.133L5 18h14l1.656-3.553c.13-.044.258-.088.385-.133 1.037-.36 1.874-1.07 2.377-1.996.65-1.195.83-2.538.453-3.961-.793-2.98-2.734-5.273-6.02-6.29-1.35-.42-2.898-.633-4.238-.653h-.626zm1.096 4.707c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.789 0-3.24-1.45-3.24-3.24 0-1.79 1.451-3.24 3.24-3.24zm-6.48 1.08c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.79 0-3.24-1.45-3.24-3.24 0-1.79 1.45-3.24 3.24-3.24z"/></svg></a><a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener" aria-label="Fiverr" title="Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a></div>
+      <p>&copy; 2026 Dharmik Gohil &middot; Unity game developer &middot; Surat, India &middot; working worldwide</p>
     </div>
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader">
-    <div class="cube-loader">
-      <div class="cube-top"></div>
-      <div class="cube-wrapper">
-        <span style="--i:0" class="cube-span"></span>
-        <span style="--i:1" class="cube-span"></span>
-        <span style="--i:2" class="cube-span"></span>
-        <span style="--i:3" class="cube-span"></span>
-      </div>
-    </div>
-  </div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-  <script src="assets/vendor/php-email-form/validate.js" defer></script>
-  <script src="assets/vendor/aos/aos.js" defer></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js" defer></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js" defer></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js" defer></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js" defer></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js" defer></script>
-  <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      setTimeout(function () {
-        const notification = document.getElementById("notification");
-        notification.classList.add("active");
-        setTimeout(() => {
-          notification.classList.remove("active");
-        }, 5000);
-      }, 1000);
-
-      AOS.init({
-        duration: 1000,
-        once: true
-      });
-
-      // Isotope Filter Button Logic
-      const filterButtons = document.querySelectorAll('.filter-btn');
-      const isotopeContainer = document.querySelector('.isotope-container');
-      const isotope = new Isotope(isotopeContainer, {
-        itemSelector: '.portfolio-item',
-        layoutMode: 'masonry'
-      });
-
-      filterButtons.forEach(button => {
-        button.addEventListener('click', function () {
-          filterButtons.forEach(btn => btn.classList.remove('filter-active'));
-          this.classList.add('filter-active');
-          const filterValue = this.getAttribute('data-filter');
-          isotope.arrange({ filter: filterValue });
-        });
-      });
-    });
-
-    function closeNotification() {
-      document.getElementById('notification').style.display = 'none';
-    }
-  </script><script>
-  document.addEventListener("DOMContentLoaded", function () {
-    const canvas = document.getElementById("scratchCanvas");
-    const ctx = canvas.getContext("2d");
-    const revealMsg = document.querySelector(".scratch-reveal");
-    const closeBtn = document.querySelector(".scratch-close");
-
-    function resizeCanvas() {
-      canvas.width = canvas.offsetWidth;
-      canvas.height = canvas.offsetHeight;
-      ctx.fillStyle = "#888";
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-      ctx.globalCompositeOperation = "destination-out";
-    }
-
-    resizeCanvas();
-    window.addEventListener("resize", resizeCanvas);
-
-    let isDrawing = false;
-    let scratched = 0;
-
-    function getPos(e) {
-      const rect = canvas.getBoundingClientRect();
-      const x = (e.touches ? e.touches[0].clientX : e.clientX) - rect.left;
-      const y = (e.touches ? e.touches[0].clientY : e.clientY) - rect.top;
-      return { x, y };
-    }
-
-    function scratch(e) {
-      if (!isDrawing) return;
-      const { x, y } = getPos(e);
-      ctx.beginPath();
-      ctx.arc(x, y, 20, 0, 2 * Math.PI);
-      ctx.fill();
-      scratched += 1;
-      if (scratched > 60) {
-        revealMsg.style.display = "block";
-        closeBtn.style.display = "inline-block";
-      }
-    }
-
-    canvas.addEventListener("mousedown", () => isDrawing = true);
-    canvas.addEventListener("mouseup", () => isDrawing = false);
-    canvas.addEventListener("mousemove", scratch);
-
-    canvas.addEventListener("touchstart", () => isDrawing = true);
-    canvas.addEventListener("touchend", () => isDrawing = false);
-    canvas.addEventListener("touchmove", scratch);
-  });
-
-  function closeScratch() {
-    document.getElementById("scratchCard").style.display = "none";
-  }
-</script>
-
+  <script src="assets/js/site.js?v=20261226.2" defer></script>
+  <script src="assets/js/blog-post.js" defer></script>
+  <script src="assets/js/motion.js" defer></script>
   <script src="assets/js/global-multilingual.js?v=20261221.2" defer></script>
-<!-- motion:script -->
-<script src="assets/js/motion.js" defer></script>
-<!-- /motion:script -->
-  </body>
-
+</body>
 </html>

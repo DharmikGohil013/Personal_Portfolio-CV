@@ -1,335 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="google-adsense-account" content="ca-pub-4658801537271443">
-  <!-- Google tag (gtag.js) -->
-  <link rel="stylesheet" href="/assets/css/analytics-consent.css?v=20261222.4">
-  <script src="/assets/js/analytics-consent.js?v=20261223.1" defer></script>
-
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4658801537271443" crossorigin="anonymous"></script>
   <meta charset="utf-8">
   <!-- theme:head -->
   <script src="assets/js/theme.js?v=20261221.2"></script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
   <!-- /theme:head -->
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>(function(d){if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('motion-ok');setTimeout(function(){if(!window.__motionReady)d.classList.remove('motion-ok')},4500)}})(document.documentElement)</script>
+  <noscript><style>[data-reveal],[data-kinetic]{opacity:1!important;transform:none!important;clip-path:none!important}.post-cover{clip-path:none!important;animation:none!important}</style></noscript>
   <title>Ludo Game UI | Mobile Game UI/UX Design in Figma | Dharmik Gohil</title>
 
   <meta name="author" content="Dharmik Gohil">
+  <meta name="theme-color" content="#f2f0eb">
 
-  <!-- Favicons - Dharmik Gohil Logo -->
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/dlogo.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/dlogo.png">
-  <link rel="shortcut icon" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/dlogo.png">
-  <meta name="msapplication-TileImage" content="assets/img/dlogo.png">
-  <meta name="msapplication-TileColor" content="#2d89ef">
-  <meta name="theme-color" content="#2d89ef">
-  <meta name="apple-mobile-web-app-title" content="Dharmik Gohil">
-  <meta name="application-name" content="Dharmik Gohil">
+  <link rel="author" href="https://www.linkedin.com/in/dharmikgohil086/">
 
-  <!-- Resource Hints -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
-  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
-  <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
-  <link rel="dns-prefetch" href="https://embed.figma.com">
-
-  <!-- Critical CSS -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- Consolidated Stylesheets -->
-  <link href="index.css" rel="stylesheet">
-  <link href="assets/css/blog-post.css" rel="stylesheet">
-  <link href="assets/css/responsive-global.css" rel="stylesheet">
-  <link href="assets/css/motion.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/icon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="assets/img/icons/icon-192.png"><link rel="apple-touch-icon" href="assets/img/icons/icon-180.png">
+  <link rel="alternate" type="application/rss+xml" title="Dharmik Gohil – Blog" href="https://dharmikgohil.xyz/feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,900;1,900&display=swap">
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="assets/css/responsive-global.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/vendor/glightbox/css/glightbox.min.css">
   <link rel="stylesheet" href="assets/css/global-multilingual.css">
-
-  <style>
-    .portfolio-details {
-      padding: 3rem 0 !important;
-      position: relative;
-      background: transparent !important;
-    }
-    
-    .portfolio-details-slider {
-      position: relative !important;
-      border: 4px solid var(--ink) !important;
-      box-shadow: 8px 8px 0px var(--ink) !important;
-      background: var(--ink) !important;
-      margin-bottom: 2rem;
-    }
-
-    .portfolio-details-slider.swiper {
-      overflow: hidden !important;
-      display: block !important;
-    }
-    
-    .portfolio-details-slider .swiper-wrapper {
-      display: flex !important;
-      flex-direction: row !important;
-      overflow: visible !important;
-    }
-    
-    .portfolio-details-slider .swiper-slide {
-      width: 100% !important;
-      flex-shrink: 0 !important;
-      margin-bottom: 0 !important;
-    }
-
-    .portfolio-details-slider img {
-      width: 100% !important;
-      height: auto !important;
-      object-fit: cover !important;
-    }
-
-    .figma-frame-card {
-      border: 4px solid var(--ink) !important;
-      box-shadow: 8px 8px 0px var(--ink) !important;
-      background: #0f172a !important;
-      margin-bottom: 2.5rem;
-      border-radius: 4px;
-      overflow: hidden;
-    }
-
-    .figma-frame-header {
-      background: #090d16 !important;
-      border-bottom: 2px solid var(--ink) !important;
-      padding: 0.85rem 1.25rem !important;
-      display: flex !important;
-      justify-content: space-between !important;
-      align-items: center !important;
-      color: #ffffff !important;
-      font-family: var(--font-mono) !important;
-      font-size: 12px !important;
-      font-weight: 700 !important;
-      letter-spacing: 0.08em !important;
-      text-transform: uppercase !important;
-    }
-
-    .figma-frame-header span {
-      color: #ffffff !important;
-    }
-
-    .figma-frame-header a {
-      color: #00eaff !important;
-      text-decoration: underline !important;
-      font-weight: 700 !important;
-    }
-
-    .figma-frame-wrapper {
-      position: relative;
-      width: 100%;
-      height: 580px;
-      background: #1e1e1e;
-    }
-
-    @media (max-width: 768px) {
-      .figma-frame-wrapper {
-        height: 420px;
-      }
-    }
-
-    .figma-frame-wrapper iframe {
-      width: 100%;
-      height: 100%;
-      border: none;
-      display: block;
-    }
-
-    .portfolio-info {
-      border: 2px solid var(--ink) !important;
-      box-shadow: 6px 6px 0px var(--ink) !important;
-      padding: 1.5rem !important;
-      background: var(--paper) !important;
-      margin-bottom: 2rem;
-    }
-
-    .portfolio-info h3 {
-      font-family: var(--font-display) !important;
-      font-size: 1.6rem !important;
-      text-transform: uppercase !important;
-      border-bottom: 2px solid var(--ink) !important;
-      padding-bottom: 0.5rem !important;
-      margin-bottom: 1rem !important;
-    }
-
-    .portfolio-info ul {
-      list-style: none !important;
-      padding: 0 !important;
-      margin: 0 !important;
-    }
-
-    .portfolio-info ul li {
-      padding: 0.5rem 0 !important;
-      border-bottom: 1px dashed var(--ink) !important;
-      display: flex !important;
-      justify-content: flex-start !important;
-      font-family: var(--font-mono) !important;
-      font-size: 13px !important;
-    }
-
-    .portfolio-info ul li:last-child {
-      border-bottom: none !important;
-    }
-
-    .portfolio-info ul li strong {
-      color: var(--crimson) !important;
-      text-transform: uppercase !important;
-      font-size: 11px !important;
-      letter-spacing: 0.05em !important;
-      display: inline-block;
-      width: 130px;
-      flex-shrink: 0;
-    }
-
-    .portfolio-info ul li a {
-      color: var(--ink) !important;
-      text-decoration: none !important;
-      border-bottom: 1px dashed var(--crimson) !important;
-      font-weight: bold !important;
-    }
-
-    .portfolio-info ul li a:hover {
-      color: var(--crimson) !important;
-      border-bottom-style: solid !important;
-    }
-
-    .portfolio-description h2 {
-      font-family: var(--font-display) !important;
-      font-size: 2.2rem !important;
-      text-transform: uppercase !important;
-      margin-bottom: 1rem !important;
-      border-bottom: 2px solid var(--ink) !important;
-      padding-bottom: 0.25rem !important;
-    }
-
-    .portfolio-description p {
-      font-family: var(--font-mono) !important;
-      font-size: 13.5px !important;
-      opacity: 0.8 !important;
-      line-height: 1.7 !important;
-      margin-bottom: 1.5rem !important;
-    }
-
-    .technical-details-card {
-      border: 2px solid var(--ink) !important;
-      box-shadow: 6px 6px 0px var(--ink) !important;
-      padding: 1.5rem !important;
-      background: var(--paper) !important;
-      margin-top: 2rem;
-    }
-
-    .technical-details-card h3 {
-      font-family: var(--font-display) !important;
-      font-size: 1.8rem !important;
-      text-transform: uppercase !important;
-      border-bottom: 2px solid var(--ink) !important;
-      padding-bottom: 0.5rem !important;
-      margin-bottom: 1rem !important;
-    }
-
-    .editorial-pull-quote {
-      font-family: var(--font-editorial) !important;
-      font-style: italic !important;
-      font-weight: 900 !important;
-      font-size: 1.35rem !important;
-      line-height: 1.4 !important;
-      color: var(--ink) !important;
-      border-left: 4px solid var(--crimson) !important;
-      padding-left: 1rem !important;
-      margin: 1.5rem 0 !important;
-    }
-
-    .btn-brutalist-play {
-      font-family: var(--font-mono) !important;
-      font-size: 11px !important;
-      font-weight: 700 !important;
-      text-transform: uppercase !important;
-      letter-spacing: 0.15em !important;
-      color: var(--paper) !important;
-      background-color: var(--ink) !important;
-      border: 2px solid var(--ink) !important;
-      box-shadow: 4px 4px 0px var(--crimson) !important;
-      padding: 0.8rem 1.4rem !important;
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 0.5rem !important;
-      text-decoration: none !important;
-      transition: transform 0.2s ease, box-shadow 0.2s ease !important;
-    }
-
-    .btn-brutalist-play:hover {
-      transform: translate(-2px, -2px) !important;
-      box-shadow: 6px 6px 0px var(--crimson) !important;
-      color: var(--paper) !important;
-      background-color: var(--ink) !important;
-    }
-
-    .btn-brutalist-secondary {
-      font-family: var(--font-mono) !important;
-      font-size: 11px !important;
-      font-weight: 700 !important;
-      text-transform: uppercase !important;
-      letter-spacing: 0.15em !important;
-      color: var(--ink) !important;
-      background-color: transparent !important;
-      border: 2px solid var(--ink) !important;
-      box-shadow: 4px 4px 0px var(--ink) !important;
-      padding: 0.8rem 1.4rem !important;
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 0.5rem !important;
-      text-decoration: none !important;
-      transition: transform 0.2s ease, box-shadow 0.2s ease !important;
-    }
-
-    .btn-brutalist-secondary:hover {
-      transform: translate(-2px, -2px) !important;
-      box-shadow: 6px 6px 0px var(--crimson) !important;
-      border-color: var(--crimson) !important;
-      color: var(--crimson) !important;
-    }
-
-    .feature-badge-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1rem;
-      margin: 1.5rem 0;
-    }
-
-    .feature-badge-item {
-      border: 1px solid var(--ink);
-      padding: 1rem;
-      background: rgba(255, 255, 255, 0.4);
-      box-shadow: 3px 3px 0px var(--ink);
-    }
-
-    .feature-badge-item h4 {
-      font-family: var(--font-mono);
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--crimson);
-      text-transform: uppercase;
-      margin-bottom: 0.4rem;
-    }
-
-    .feature-badge-item p {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      line-height: 1.5;
-      margin: 0;
-      opacity: 0.85;
-    }
-  </style>
-
+  <link rel="stylesheet" href="assets/css/blog-post.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261226.2">
+  <meta name="google-adsense-account" content="ca-pub-4658801537271443">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4658801537271443" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/css/analytics-consent.css?v=20261222.4">
+  <script src="/assets/js/analytics-consent.js?v=20261223.1" defer></script>
+  
 <meta name="description" content="Explore Ludo Game UI, a freelance mobile multiplayer board game UI/UX design system and interactive Figma prototype for iOS, Android, and Unity.">
 <link rel="canonical" href="https://dharmikgohil.xyz/ludo-game-ui.html">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -348,310 +54,95 @@
 <meta name="twitter:description" content="Explore Ludo Game UI, a freelance mobile multiplayer board game UI/UX design system and interactive Figma prototype for iOS, Android, and Unity.">
 <meta name="twitter:image" content="https://dharmikgohil.xyz/assets/img/portfolio/ludo-game-ui-cover.webp">
 <meta name="twitter:image:alt" content="Ludo Game UI mobile board game interface design in Figma by Dharmik Gohil">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://dharmikgohil.xyz/#person", "name": "Dharmik Gohil", "alternateName": ["dharmikgohil", "gohil dharmik", "Dharmik Gohil Unity Developer"], "url": "https://dharmikgohil.xyz/about.html", "jobTitle": "Unity Game Developer, Multiplayer & XR Engineer", "description": "Unity game developer, multiplayer networking engineer, and XR/full-stack developer based in Surat, Gujarat, India. Builds Unity 2D/3D games, Photon PUN/Fusion multiplayer systems, OpenXR/AR Foundation apps, and MERN web applications for clients worldwide.", "image": "https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg", "email": "mailto:dharmikgohil.work@gmail.com", "telephone": "+91-9624105887", "address": {"@type": "PostalAddress", "streetAddress": "7, Dharmanandan Bungalows, Katargam", "addressLocality": "Surat", "addressRegion": "Gujarat", "postalCode": "395004", "addressCountry": "IN"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "CHARUSAT University (DEPSTAR College)", "sameAs": "https://www.charusat.ac.in/"}, "worksFor": {"@type": "Organization", "name": "Qevaron Technology", "url": "https://www.qevaron.com/"}, "knowsAbout": ["Unity 6", "Unity 3D Game Development", "Unity 2D Game Development", "C# Game Programming", "Photon PUN", "Photon Fusion", "Multiplayer Networking", "WebSockets", "Unity XR Interaction Toolkit", "OpenXR", "AR Foundation", "Meta Quest SDK", "Mobile Game Optimization", "Universal Render Pipeline (URP)", "Game UI/UX Design (Figma)", "React.js", "Node.js", "MongoDB", "WebGL / HTML5 Games"], "award": ["IIT Bombay Techfest 2025 Winner", "Code Raider Clash 1st Rank", "Hack-A-Vation Winner", "CHARUSAT Expo 3.0 Featured Project (Mavericks Battlegrounds)", "Global Game Jam 2026 Participant"], "sameAs": ["https://github.com/DharmikGohil013", "https://www.linkedin.com/in/dharmikgohil086/", "https://x.com/Dharmik086", "https://dharmikgohil.itch.io/", "https://play.google.com/store/apps/details?id=com.dharmikgohilfun.crossout"]}, {"@type": "WebSite", "@id": "https://dharmikgohil.xyz/#website", "url": "https://dharmikgohil.xyz/", "name": "Dharmik Gohil", "inLanguage": "en", "publisher": {"@id": "https://dharmikgohil.xyz/#person"}}, {"@type": "WebPage", "@id": "https://dharmikgohil.xyz/ludo-game-ui.html#webpage", "url": "https://dharmikgohil.xyz/ludo-game-ui.html", "name": "Ludo Game UI | Mobile Game UI/UX Design in Figma | Dharmik Gohil", "description": "Explore Ludo Game UI, a freelance mobile multiplayer board game UI/UX design system and interactive Figma prototype for iOS, Android, and Unity.", "inLanguage": "en", "isPartOf": {"@id": "https://dharmikgohil.xyz/#website"}, "about": {"@id": "https://dharmikgohil.xyz/#person"}, "mainEntity": {"@id": "https://dharmikgohil.xyz/ludo-game-ui.html#work"}}, {"@type": "CreativeWork", "@id": "https://dharmikgohil.xyz/ludo-game-ui.html#work", "name": "Ludo Game UI — Mobile Multiplayer Board Design System", "url": "https://dharmikgohil.xyz/ludo-game-ui.html", "description": "Explore Ludo Game UI, a freelance mobile multiplayer board game UI/UX design system and interactive Figma prototype for iOS, Android, and Unity.", "image": "https://dharmikgohil.xyz/assets/img/portfolio/ludo-game-ui-cover.webp", "creator": {"@id": "https://dharmikgohil.xyz/#person"}, "keywords": "Ludo Game UI, Figma Game UI Design, Mobile Game UI/UX, Board Game Design System"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dharmikgohil.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://dharmikgohil.xyz/portfolio.html"}, {"@type": "ListItem", "position": 3, "name": "Ludo Game UI", "item": "https://dharmikgohil.xyz/ludo-game-ui.html"}]}, {"@type": "FAQPage", "@id": "https://dharmikgohil.xyz/ludo-game-ui.html#faq", "mainEntity": [{"@type": "Question", "name": "What is included in the Ludo Game UI Figma design system?", "acceptedAnswer": {"@type": "Answer", "text": "The Figma system includes a high-contrast 4-quadrant Ludo board layout, 3D dice roll HUD, multiplayer player profile cards, coin-stake matchmaking lobbies, audio/localization modals, and Dev Mode tokenized assets ready for Unity UI implementation."}}, {"@type": "Question", "name": "Is the Ludo Game UI optimized for Unity mobile handoff?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every screen uses Figma Auto-Layout constraints, 48x48dp ergonomic touch targets, and export-ready vector/slice components tailored for Unity Canvas Scaler on 19.5:9 and 20:9 Android/iOS phones."}}, {"@type": "Question", "name": "Can I hire Dharmik Gohil for custom mobile game UI/UX or full Ludo game development?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Dharmik Gohil offers standalone Figma mobile game UI/UX design as well as full-cycle Unity C# and Photon/WebSocket multiplayer implementation for clients worldwide."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://dharmikgohil.xyz/#person", "name": "Dharmik Gohil", "alternateName": ["dharmikgohil", "gohil dharmik", "Dharmik Gohil Unity Developer"], "url": "https://dharmikgohil.xyz/about.html", "jobTitle": "Unity Game Developer, Multiplayer & XR Engineer", "description": "Unity game developer, multiplayer networking engineer, and XR/full-stack developer based in Surat, Gujarat, India. Builds Unity 2D/3D games, Photon PUN/Fusion multiplayer systems, OpenXR/AR Foundation apps, and MERN web applications for clients worldwide.", "image": "https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg", "email": "mailto:dharmikgohil.work@gmail.com", "telephone": "+91-9624105887", "address": {"@type": "PostalAddress", "streetAddress": "7, Dharmanandan Bungalows, Katargam", "addressLocality": "Surat", "addressRegion": "Gujarat", "postalCode": "395004", "addressCountry": "IN"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "CHARUSAT University (DEPSTAR College)", "sameAs": "https://www.charusat.ac.in/"}, "worksFor": {"@type": "Organization", "name": "Qevaron Technology", "url": "https://www.qevaron.com/"}, "knowsAbout": ["Unity 6", "Unity 3D Game Development", "Unity 2D Game Development", "C# Game Programming", "Photon PUN", "Photon Fusion", "Multiplayer Networking", "WebSockets", "Unity XR Interaction Toolkit", "OpenXR", "AR Foundation", "Meta Quest SDK", "Mobile Game Optimization", "Universal Render Pipeline (URP)", "Game UI/UX Design (Figma)", "React.js", "Node.js", "MongoDB", "WebGL / HTML5 Games"], "award": ["IIT Bombay Techfest 2025 Winner", "Code Raider Clash 1st Rank", "Hack-A-Vation Winner", "CHARUSAT Expo 3.0 Featured Project (Mavericks Battlegrounds)", "Global Game Jam 2026 Participant"], "sameAs": ["https://github.com/DharmikGohil013", "https://www.linkedin.com/in/dharmikgohil086/", "https://x.com/Dharmik086", "https://dharmikgohil.itch.io/", "https://play.google.com/store/apps/details?id=com.dharmikgohilfun.crossout"]}, {"@type": "WebSite", "@id": "https://dharmikgohil.xyz/#website", "url": "https://dharmikgohil.xyz/", "name": "Dharmik Gohil", "inLanguage": "en", "publisher": {"@id": "https://dharmikgohil.xyz/#person"}}, {"@type": "WebPage", "@id": "https://dharmikgohil.xyz/ludo-game-ui.html#webpage", "url": "https://dharmikgohil.xyz/ludo-game-ui.html", "name": "Ludo Game UI | Mobile Game UI/UX Design in Figma | Dharmik Gohil", "description": "Explore Ludo Game UI, a freelance mobile multiplayer board game UI/UX design system and interactive Figma prototype for iOS, Android, and Unity.", "inLanguage": "en", "isPartOf": {"@id": "https://dharmikgohil.xyz/#website"}, "about": {"@id": "https://dharmikgohil.xyz/#person"}, "mainEntity": {"@id": "https://dharmikgohil.xyz/ludo-game-ui.html#work"}}, {"@type": "CreativeWork", "@id": "https://dharmikgohil.xyz/ludo-game-ui.html#work", "name": "Ludo Game UI — Mobile Multiplayer Board Design System", "url": "https://dharmikgohil.xyz/ludo-game-ui.html", "description": "Explore Ludo Game UI, a freelance mobile multiplayer board game UI/UX design system and interactive Figma prototype for iOS, Android, and Unity.", "image": "https://dharmikgohil.xyz/assets/img/portfolio/ludo-game-ui-cover.webp", "creator": {"@id": "https://dharmikgohil.xyz/#person"}, "keywords": "Ludo Game UI, Figma Game UI Design, Mobile Game UI/UX, Board Game Design System"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dharmikgohil.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://dharmikgohil.xyz/portfolio.html"}, {"@type": "ListItem", "position": 3, "name": "Ludo Game UI", "item": "https://dharmikgohil.xyz/ludo-game-ui.html"}]}, {"@type": "FAQPage", "@id": "https://dharmikgohil.xyz/ludo-game-ui.html#faq", "mainEntity": [{"@type": "Question", "name": "What is included in the Ludo Game UI Figma design system?", "acceptedAnswer": {"@type": "Answer", "text": "The Figma system includes a high-contrast 4-quadrant Ludo board layout, dice roll HUD, multiplayer player cards, coin-stake matchmaking lobbies, audio and language settings, and Dev Mode assets ready for Unity UI implementation."}}, {"@type": "Question", "name": "Is the Ludo Game UI optimized for Unity mobile handoff?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every screen uses Figma Auto-Layout constraints, 48x48dp touch targets, and export-ready components tailored for Unity Canvas Scaler on 19.5:9 and 20:9 Android and iOS phones."}}, {"@type": "Question", "name": "Can I hire Dharmik Gohil for custom mobile game UI/UX or full Ludo game development?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Dharmik Gohil offers standalone Figma mobile game UI/UX design as well as full-cycle Unity C# and Photon or WebSocket multiplayer development for clients worldwide."}}]}]}</script>
 </head>
-
-<body class="index-page">
-  <div class="custom-cursor"></div>
-
-  <main class="main">
-    <!-- Broadsheet Masthead (Header) -->
-    <header class="masthead container">
-      <div class="masthead-top">
-        <div>EST. 2006 · SURAT, GUJARAT, INDIA · 🌐 GLOBAL REMOTE <button type="button" class="masthead-lang-trigger" aria-label="Choose from 200+ Languages">🌐 200+ LANGUAGES</button></div>
-        <div class="text-end">VOL. 1.0 · THE DHARMIK GOHIL CHRONICLE</div>
-      </div>
-      <div class="masthead-main">
-        <p class="masthead-brand">Dh<span class="accent-text">a</span>rmik Gohil</p>
-      </div>
-      <div class="masthead-nav-bar">
-        <nav class="nav-links">
-          <a href="index.html">HOME</a> · 
-          <a href="portfolio.html">PORTFOLIO</a> · 
-          <a href="services.html">ABILITIES</a> · 
-          
-          <div class="nav-dropdown">
-            <span class="dropdown-trigger">MY GAMES <span class="arrow-down">▼</span></span>
-            <div class="dropdown-content">
-              <a href="https://dharmikgohil.itch.io/mavericks-battlegrounds" target="_blank">MAVERICKS BATTLEGROUND</a>
-              <a href="https://dharmik086.itch.io/floppy-bird-860" target="_blank">FLOPPY BIRD</a>
-              <a href="https://dharmikgohil.itch.io/facade" target="_blank">FACADE</a>
-              <a href="https://dharmikgohil.itch.io/go-galaxy" target="_blank">GO GALAXY</a>
-              <a href="https://dharmikgohil.itch.io/drone-training" target="_blank">DRONE TRAINING</a>
-              <a href="https://dharmikgohil.itch.io/hook-shot" target="_blank">HOOK SHOT</a>
-              <a href="https://lowxena.dharmikgohil.art/" target="_blank">LOWXENA</a>
-            </div>
-          </div> · 
-          
-          <div class="nav-dropdown">
-            <span class="dropdown-trigger">LIVE PROJECTS <span class="arrow-down">▼</span></span>
-            <div class="dropdown-content">
-              <a href="ludo-game-ui.html" style="color: var(--crimson); font-weight: bold;">★ LUDO GAME UI (FIGMA)</a>
-              <a href="assets/Fit Sync.apk" download>FITSYNC APP (APK)</a>
-              <a href="https://actify.dharmikgohil.art/" target="_blank">ACTIFY</a>
-              <a href="https://learnlink.dharmikgohil.art" target="_blank">LEARN LINK</a>
-              <a href="https://www.playzyy.me/" target="_blank">GDGS GAMES</a>
-              <a href="http://flipcart.dharmikgohil.art/" target="_blank">FLIPKART CLONE</a>
-              <a href="http://krishna.dharmikgohil.art/" target="_blank">KRISHNA CONSTRUCTION</a>
-              <a href="https://fkm.vercel.app/" target="_blank">WIFI SERVICE</a>
-            </div>
-          </div> · 
-          
-          <a href="Achivemtn.html">ACHIEVEMENTS</a> · 
-          <a href="blog.html">BLOG</a> · 
-          <a href="contact.html">CONTACT</a> · 
-          <a href="assets/img/Dharmik Gohil Game Desginer.pdf" target="_blank">RESUME</a>
-        </nav>
-        <div class="social-links-minimal">
-          <a href="https://github.com/DharmikGohil013" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
-          <a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-          <a href="https://x.com/Dharmik086" target="_blank" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
-          <a href="https://dharmikgohil.itch.io/" target="_blank" aria-label="Itch.io"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;"><path d="M10.387 1.414c-1.34.02-2.887.235-4.238.653C2.863 3.085.922 5.378.13 8.358c-.378 1.423-.197 2.766.453 3.961.503.926 1.34 1.636 2.378 1.996.126.044.254.088.384.133L5 18h14l1.656-3.553c.13-.044.258-.088.385-.133 1.037-.36 1.874-1.07 2.377-1.996.65-1.195.83-2.538.453-3.961-.793-2.98-2.734-5.273-6.02-6.29-1.35-.42-2.898-.633-4.238-.653h-.626zm1.096 4.707c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.789 0-3.24-1.45-3.24-3.24 0-1.79 1.451-3.24 3.24-3.24zm-6.48 1.08c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.79 0-3.24-1.45-3.24-3.24 0-1.79 1.45-3.24 3.24-3.24z"/></svg></a>
-          <a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener noreferrer" aria-label="Fiverr" title="Hire me on Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a>
-        </div>
-      </div>
-    </header>
-
-    <!-- Portfolio Details Section -->
-    <section id="portfolio-details" class="portfolio-details section">
-      <div class="container section-title" data-aos="fade-up">
-        <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li><a href="portfolio.html">Portfolio</a></li><li><span aria-current="page">Ludo Game UI</span></li></ol></nav>
-        <span class="skill-tag red-border mb-2 d-inline-block">★ FREELANCE CLIENT SHOWCASE</span>
-        <h1>Ludo Game UI</h1>
-        <p>A CHRONICLE OF MOBILE GAME UI/UX ARCHITECTURE &amp; INTERACTIVE FIGMA PROTOTYPING</p>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row gy-4 align-items-start">
-          
-          <!-- Main Showcase Column -->
-          <div class="col-lg-8">
-            
-            <!-- Interactive Figma Live Embed Container -->
-            <div class="figma-frame-card" data-aos="fade-up">
-              <div class="figma-frame-header">
-                <div>
-                  <i class="bi bi-figma text-warning me-2"></i>
-                  <span>Live Interactive Figma Prototype</span>
-                </div>
-                <div>
-                  <a href="https://www.figma.com/design/1riYFqAteXL5Zz4OncxwdS/Ludo-Game-Ui?node-id=0-1&m=dev&t=D2U2XI2rwMpYMC00-1" target="_blank" rel="noopener noreferrer" style="color: #00eaff; text-decoration: none; font-size: 11px;">
-                    <i class="bi bi-box-arrow-up-right me-1"></i> Open Dev Mode
-                  </a>
-                </div>
-              </div>
-              <div class="figma-frame-wrapper">
-                <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/1riYFqAteXL5Zz4OncxwdS/Ludo-Game-Ui?node-id=0-1&embed-host=share" allowfullscreen loading="lazy"></iframe>
-              </div>
-            </div>
-
-            <!-- Visual Showcase Banner & Slider -->
-            <div class="portfolio-details-slider swiper init-swiper" data-aos="fade-up">
-              <div class="swiper-wrapper align-items-center">
-                <div class="swiper-slide">
-                  <img src="assets/img/portfolio/ludo-game-ui-cover.webp" alt="Ludo Game UI Mobile Interface Mockup - Freelance Project by Dharmik Gohil" width="1200" height="675" loading="lazy">
-                </div>
-              </div>
-            </div>
-
-            <!-- In-Depth Design System Analysis -->
-            <div class="technical-details-card" data-aos="fade-up">
-              <h3>UI/UX Architecture &amp; System Highlights</h3>
-              <p>
-                Crafted for a high-intensity mobile gaming experience, the Ludo Game UI blends intuitive casual board ergonomics with the polished visual fidelity required by competitive online multiplayer platforms.
-              </p>
-
-              <div class="feature-badge-grid">
-                <div class="feature-badge-item">
-                  <h4><i class="bi bi-grid-3x3-gap-fill me-1"></i> 4-Quadrant Board Geometry</h4>
-                  <p>Strict accessibility contrast for Red, Green, Yellow, and Blue bases with unmistakable safe-zone star tiles and directional guidance tracks.</p>
-                </div>
-                <div class="feature-badge-item">
-                  <h4><i class="bi bi-dice-6-fill me-1"></i> Interactive 3D Dice HUD</h4>
-                  <p>Center-stage roll trigger with dynamic spin framing, real-time value pips, turn timer countdown, and audible haptic feedback cues.</p>
-                </div>
-                <div class="feature-badge-item">
-                  <h4><i class="bi bi-people-fill me-1"></i> Multiplayer Player Cards</h4>
-                  <p>Profile badges indicating active turn aura, ping indicator, coin purse balance, VIP tier crowns, and quick emoji reaction chat popups.</p>
-                </div>
-                <div class="feature-badge-item">
-                  <h4><i class="bi bi-layers-fill me-1"></i> Dev-Ready Auto-Layout</h4>
-                  <p>Built with atomic Figma components, responsive constraints, tokenized typography, and pixel-precise vector assets for seamless Unity UI handoff.</p>
-                </div>
-              </div>
-
-              <div class="editorial-pull-quote">
-                &ldquo;Exceptional game UI doesn't just inform the player; it accelerates immersion and turns every dice roll into a thrilling, high-stakes moment.&rdquo;
-              </div>
-
-              <h4 style="font-family: var(--font-mono); font-size: 13px; font-weight: 700; text-transform: uppercase; margin-top: 1.5rem; color: var(--crimson);">
-                Key Engineering &amp; Design Deliverables
-              </h4>
-              <ul style="font-family: var(--font-mono); font-size: 13px; line-height: 1.8; opacity: 0.85; padding-left: 1.2rem;">
-                <li><strong>Dynamic Betting &amp; Matchmaking Lobby:</strong> Multi-stake coin selection modals, private room key creation, and rapid 2P / 4P matchmaking screens.</li>
-                <li><strong>In-Game Micro-Interactions:</strong> Glowing pawn selection states, path trajectory previews, and celebration particle anchors on token completion.</li>
-                <li><strong>Audio &amp; Game Settings Modal:</strong> Sound FX, BGM sliders, language localization switcher, vibration toggle, and surrender / quit confirmations.</li>
-                <li><strong>Cross-Platform Scalability:</strong> Calibrated for modern mobile viewports (19.5:9, 20:9 notches) as well as tablet and desktop canvas views.</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Metadata & Details Column -->
-          <div class="col-lg-4">
-            <!-- Project Information Table -->
-            <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
-              <h3>Project Information</h3>
-              <ul>
-                <li><strong>Project</strong>: Ludo Game UI</li>
-                <li><strong>Category</strong>: Game UI/UX Design</li>
-                <li><strong>Work Type</strong>: Freelance Client Work</li>
-                <li><strong>Tools Used</strong>: Figma &middot; Dev Mode</li>
-                <li><strong>Target Platform</strong>: Mobile (iOS/Android) &amp; Web</li>
-                <li><strong>Orientation</strong>: Portrait Gaming Layout</li>
-                <li><strong>Figma Source</strong>: <a href="https://www.figma.com/design/1riYFqAteXL5Zz4OncxwdS/Ludo-Game-Ui?node-id=0-1&m=dev&t=D2U2XI2rwMpYMC00-1" target="_blank" rel="noopener noreferrer">Open Design File</a></li>
-                <li><strong>Availability</strong>: Open for New Contracts</li>
-              </ul>
-            </div>
-
-            <!-- Description -->
-            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
-              <h2>Modern Game UI/UX</h2>
-              <p>
-                Designed as a bespoke freelancing engagement, this comprehensive Ludo UI kit provides full visual documentation and interactive design assets for a production-ready mobile multiplayer title.
-              </p>
-              <p>
-                From typography hierarchy to touch target sizing (complying with standard 48x48dp ergonomics), every element has been tailored to minimize input latency and maximize user retention.
-              </p>
-            </div>
-
-            <!-- Action CTAs -->
-            <div class="d-flex flex-column gap-3 mt-4" data-aos="fade-up" data-aos-delay="400">
-              <a href="https://www.figma.com/design/1riYFqAteXL5Zz4OncxwdS/Ludo-Game-Ui?node-id=0-1&m=dev&t=D2U2XI2rwMpYMC00-1" target="_blank" rel="noopener noreferrer" class="btn-brutalist-play text-center justify-content-center">
-                <i class="bi bi-figma"></i> Open In Figma (Dev Mode)
-              </a>
-              <a href="contact.html" class="btn-brutalist-secondary text-center justify-content-center">
-                <i class="bi bi-envelope-fill"></i> Hire for Game UI / Dev
-              </a>
-              <a href="portfolio.html" class="btn-brutalist-secondary text-center justify-content-center" style="font-size: 10px; padding: 0.6rem 1rem;">
-                <i class="bi bi-arrow-left"></i> Back to Game Portfolio
-              </a>
-            </div>
-
-            <!-- Client Trust Card -->
-            <div class="technical-details-card mt-4" data-aos="fade-up" data-aos-delay="500" style="padding: 1.2rem; background: rgba(0, 0, 0, 0.03);">
-              <h4 style="font-family: var(--font-display); font-size: 1.2rem; text-transform: uppercase; margin-bottom: 0.5rem;">Need Game UI or Unity Development?</h4>
-              <p style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; opacity: 0.8; margin-bottom: 0.8rem;">
-                Available for freelance engagements worldwide, specializing in custom game interfaces, Unity gameplay engineering, multiplayer networking, and spatial XR prototypes.
-              </p>
-              <a href="contact.html" style="font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: var(--crimson); text-decoration: underline;">
-                START A CONVERSATION &rarr;
-              </a>
-            </div>
-          </div>
-
-        </div>
-
-        <section class="faq" aria-labelledby="faq-ludo" style="margin-top:3rem;">
-          <h2 class="block-label" id="faq-ludo">Ludo Game UI/UX FAQ</h2>
-          <details>
-            <summary>What is included in the Ludo Game UI Figma design system?</summary>
-            <div class="answer"><p>The Figma system includes a high-contrast 4-quadrant Ludo board layout, 3D dice roll HUD, multiplayer player profile cards, coin-stake matchmaking lobbies, audio/localization modals, and Dev Mode tokenized assets ready for Unity UI implementation.</p></div>
-          </details>
-          <details>
-            <summary>Is the Ludo Game UI optimized for Unity mobile handoff?</summary>
-            <div class="answer"><p>Yes. Every screen uses Figma Auto-Layout constraints, 48x48dp ergonomic touch targets, and export-ready vector/slice components tailored for Unity Canvas Scaler on 19.5:9 and 20:9 Android/iOS phones.</p></div>
-          </details>
-          <details>
-            <summary>Can I hire Dharmik Gohil for custom mobile game UI/UX or full Ludo game development?</summary>
-            <div class="answer"><p>Yes. Dharmik Gohil offers standalone Figma mobile game UI/UX design as well as full-cycle Unity C# and Photon/WebSocket multiplayer implementation for clients worldwide.</p></div>
-          </details>
-        </section>
-      </div>
-    </section>
-  </main>
-
-  <!-- motion:related -->
-  <aside class="related-reading" aria-label="Related articles" style="max-width:1200px;margin:3rem auto 0;padding:0 clamp(1.2rem,5vw,3.5rem)">
-    <h2 class="block-label">Featured Works &amp; Write-ups</h2>
-    <div class="card-grid">
-      <a class="post-card" href="game4.html">
-        <div class="thumb"><img src="assets/img/portfolio/mavericks-battleground-thumbnail.jpg" alt="Mavericks Battlegrounds 3D FPS by Dharmik Gohil" loading="lazy" decoding="async" width="640" height="360"></div>
-        <div class="body">
-          <span class="tag">Multiplayer FPS</span>
-          <h3>Mavericks Battlegrounds: Tactical Arena Shooter</h3>
-          <p>Production multiplayer FPS built with Photon PUN, authoritative hit verification, and dynamic match staging.</p>
-          <span class="foot">Unity 6 &middot; Photon PUN</span>
-        </div>
-      </a>
-      <a class="post-card" href="https://lowxena.dharmikgohil.art/" target="_blank" rel="noopener noreferrer">
-        <div class="thumb"><img src="assets/img/blog/lowxena/cover.jpg" alt="LowXena Card Game by Dharmik Gohil" loading="lazy" decoding="async" width="640" height="360"></div>
-        <div class="body">
-          <span class="tag">Multiplayer WebGL</span>
-          <h3>LowXena: 3D Multiplayer Card Gaming Universe</h3>
-          <p>Real-time lowest-count strategy card game with real-time web mechanics, WebSocket state sync, and 3D felt arena.</p>
-          <span class="foot">Full Stack &middot; Game Dev</span>
-        </div>
-      </a>
-      <a class="post-card" href="portfolio.html">
-        <div class="thumb"><img src="assets/img/clients/gain-live-logo.png" alt="Gain Live Bangladesh Client Project" loading="lazy" decoding="async" width="640" height="360" style="background: #0f172a; padding: 1.5rem; object-fit: contain;"></div>
-        <div class="body">
-          <span class="tag">Client Spotlight</span>
-          <h3>Gain Live: Custom iGaming Platform</h3>
-          <p>International client project engineered for Bangladesh: real-time mechanics, player telemetry, and custom UI/UX.</p>
-          <span class="foot">International Client &middot; Bangladesh 🇧🇩</span>
-        </div>
-      </a>
+<body class="blog-post-page index-page pg">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="sh-brand" href="index.html" aria-label="Dharmik Gohil, home">Dh<b>a</b>rmik Gohil</a>
+    <nav class="sh-nav" aria-label="Primary">
+      <div class="sh-item" data-menu><a class="sh-link" href="portfolio.html" aria-current="page">Projects</a><button type="button" class="sh-caret" aria-expanded="false" aria-controls="sh-projects" aria-label="Show projects menu"><i class="bi bi-chevron-down" aria-hidden="true"></i></button><div class="sh-panel" id="sh-projects"><div class="sh-cols"><div class="sh-wide"><p class="sh-head">Case studies</p><ul class="sh-two"><li><a href="game4.html">Mavericks Battlegrounds<small>Unity 6 multiplayer FPS</small></a></li><li><a href="game9.html">Ludo Boom King<small>On Google Play</small></a></li><li><a href="game7.html">Bloom Loop<small>Offline puzzle, free APK</small></a></li><li><a href="game8.html">Candy Crown<small>Match-3, in development</small></a></li><li><a href="game6.html">Hook Shot<small>Precision puzzle</small></a></li><li><a href="game3.html">MiniMario<small>2D platformer</small></a></li><li><a href="game1.html">Floppy Ball<small>One-tap arcade</small></a></li><li><a href="game2.html">Simple Car Game<small>3D driving prototype</small></a></li><li><a href="game5.html">Animal Hunting Game<small>3D wildlife simulation</small></a></li></ul></div><div><p class="sh-head">Design &amp; concepts</p><ul><li><a href="mb-the-pack-unites.html">The Pack Unites<small>Mavericks 2.0 preview</small></a></li><li><a href="ludo-game-ui.html">Ludo Game UI<small>Figma client work</small></a></li><li><a href="logo.html">Logo &amp; poster design<small>Brand and print</small></a></li></ul><a class="sh-all" href="portfolio.html">All projects &rarr;</a></div><div><p class="sh-head">Play &amp; use live</p><ul><li><a href="https://play.google.com/store/apps/details?id=com.hewncraftstudio.ludoboomking" target="_blank" rel="noopener">Ludo Boom King<small>Google Play</small></a></li><li><a href="https://dharmikgohil.itch.io/bloom-loop" target="_blank" rel="noopener">Bloom Loop<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/go-galaxy" target="_blank" rel="noopener">Go Galaxy<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/facade" target="_blank" rel="noopener">Facade<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/skypilot" target="_blank" rel="noopener">Sky Pilot Trainer<small>itch.io</small></a></li><li><a href="https://lowxena.dharmikgohil.art/" target="_blank" rel="noopener">LowXena<small>Browser</small></a></li></ul></div></div></div></div>
+      <a class="sh-link" href="services.html">Services</a>
+      <a class="sh-link" href="about.html">About</a>
+      <a class="sh-link" href="Achivemtn.html">Achievements</a>
+      <div class="sh-item" data-menu><a class="sh-link" href="blog.html">Blog</a><button type="button" class="sh-caret" aria-expanded="false" aria-controls="sh-blog" aria-label="Show blog menu"><i class="bi bi-chevron-down" aria-hidden="true"></i></button><div class="sh-panel" id="sh-blog"><div class="sh-cols sh-cols-1"><div><p class="sh-head">Topics</p><ul><li><a href="blog/topics/unity-game-development.html">Unity<small>4 articles</small></a></li><li><a href="blog/topics/xr-vr-ar-development.html">XR<small>3 articles</small></a></li><li><a href="blog/topics/multiplayer-game-development.html">Multiplayer<small>4 articles</small></a></li><li><a href="blog/topics/web-development.html">Web<small>3 articles</small></a></li><li><a href="blog/topics/hackathons-and-events.html">Events<small>4 articles</small></a></li><li><a href="blog/topics/career-and-learning.html">Career<small>3 articles</small></a></li></ul><a class="sh-all" href="blog.html">All 16 articles &rarr;</a></div></div></div></div>
+    </nav>
+    <div class="sh-tools" data-theme-slot>
+      <button type="button" class="sh-search" data-open-search aria-label="Search the site"><i class="bi bi-search" aria-hidden="true"></i><span>Search</span><kbd>Ctrl K</kbd></button>
+      <button type="button" class="masthead-lang-trigger" aria-label="Choose language"></button>
+      <a class="sh-cta" href="contact.html">Hire me</a>
+      <button type="button" class="sh-menu" data-open-menu aria-haspopup="dialog"><span>Menu</span><i class="bi bi-list" aria-hidden="true"></i></button>
     </div>
-  </aside>
-
-  <footer id="footer" class="footer">
-    <div class="container">
-      <div class="copyright text-center">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Dharmik Gohil</strong> <span>All Rights Reserved</span></p>
+  </header>
+  <dialog class="site-menu" id="siteMenu" aria-label="Site menu">
+    <div class="sm-top"><span class="sh-brand">Dh<b>a</b>rmik Gohil</span><button type="button" class="sm-close" data-close>Close <i class="bi bi-x-lg" aria-hidden="true"></i></button></div>
+    <button type="button" class="sm-search" data-open-search><i class="bi bi-search" aria-hidden="true"></i> Search projects, services, articles</button>
+    <nav aria-label="Menu">
+      <a href="index.html">Home</a>
+      <details open><summary>Projects</summary><ul><li><a href="portfolio.html"><strong>All projects</strong></a></li><li><a href="game4.html">Mavericks Battlegrounds<small>Unity 6 multiplayer FPS</small></a></li><li><a href="game9.html">Ludo Boom King<small>On Google Play</small></a></li><li><a href="game7.html">Bloom Loop<small>Offline puzzle, free APK</small></a></li><li><a href="game8.html">Candy Crown<small>Match-3, in development</small></a></li><li><a href="game6.html">Hook Shot<small>Precision puzzle</small></a></li><li><a href="game3.html">MiniMario<small>2D platformer</small></a></li><li><a href="game1.html">Floppy Ball<small>One-tap arcade</small></a></li><li><a href="game2.html">Simple Car Game<small>3D driving prototype</small></a></li><li><a href="game5.html">Animal Hunting Game<small>3D wildlife simulation</small></a></li><li><a href="mb-the-pack-unites.html">The Pack Unites<small>Mavericks 2.0 preview</small></a></li><li><a href="ludo-game-ui.html">Ludo Game UI<small>Figma client work</small></a></li><li><a href="logo.html">Logo &amp; poster design<small>Brand and print</small></a></li></ul></details>
+      <details><summary>Play live</summary><ul><li><a href="https://play.google.com/store/apps/details?id=com.hewncraftstudio.ludoboomking" target="_blank" rel="noopener">Ludo Boom King<small>Google Play</small></a></li><li><a href="https://dharmikgohil.itch.io/bloom-loop" target="_blank" rel="noopener">Bloom Loop<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/go-galaxy" target="_blank" rel="noopener">Go Galaxy<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/facade" target="_blank" rel="noopener">Facade<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/skypilot" target="_blank" rel="noopener">Sky Pilot Trainer<small>itch.io</small></a></li><li><a href="https://lowxena.dharmikgohil.art/" target="_blank" rel="noopener">LowXena<small>Browser</small></a></li><li><a href="https://www.playzyy.me/" target="_blank" rel="noopener">Playzy<small>Browser</small></a></li><li><a href="https://actify.dharmikgohil.art/" target="_blank" rel="noopener">Actify<small>Web app</small></a></li></ul></details>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="Achivemtn.html">Achievements</a>
+      <details><summary>Blog</summary><ul><li><a href="blog.html"><strong>All articles</strong></a></li><li><a href="blog/topics/unity-game-development.html">Unity<small>4 articles</small></a></li><li><a href="blog/topics/xr-vr-ar-development.html">XR<small>3 articles</small></a></li><li><a href="blog/topics/multiplayer-game-development.html">Multiplayer<small>4 articles</small></a></li><li><a href="blog/topics/web-development.html">Web<small>3 articles</small></a></li><li><a href="blog/topics/hackathons-and-events.html">Events<small>4 articles</small></a></li><li><a href="blog/topics/career-and-learning.html">Career<small>3 articles</small></a></li></ul></details>
+      <a href="contact.html">Contact</a>
+      <a href="assets/img/Dharmik Gohil Game Desginer.pdf" target="_blank" rel="noopener">R&eacute;sum&eacute; (PDF)</a>
+    </nav>
+    <div class="sm-foot"><div class="social-row"><a href="https://github.com/DharmikGohil013" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a><a href="https://x.com/Dharmik086" target="_blank" rel="noopener" aria-label="X / Twitter" title="X / Twitter"><i class="bi bi-twitter-x" aria-hidden="true"></i></a><a href="https://www.instagram.com/dharmik.086/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a><a href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener" aria-label="itch.io" title="itch.io"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;"><path d="M10.387 1.414c-1.34.02-2.887.235-4.238.653C2.863 3.085.922 5.378.13 8.358c-.378 1.423-.197 2.766.453 3.961.503.926 1.34 1.636 2.378 1.996.126.044.254.088.384.133L5 18h14l1.656-3.553c.13-.044.258-.088.385-.133 1.037-.36 1.874-1.07 2.377-1.996.65-1.195.83-2.538.453-3.961-.793-2.98-2.734-5.273-6.02-6.29-1.35-.42-2.898-.633-4.238-.653h-.626zm1.096 4.707c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.789 0-3.24-1.45-3.24-3.24 0-1.79 1.451-3.24 3.24-3.24zm-6.48 1.08c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.79 0-3.24-1.45-3.24-3.24 0-1.79 1.45-3.24 3.24-3.24z"/></svg></a><a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener" aria-label="Fiverr" title="Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a></div><button type="button" class="masthead-lang-trigger" aria-label="Choose language"></button></div>
+  </dialog>
+  <dialog class="site-search" id="siteSearch" aria-label="Search the site">
+    <div class="ss-bar"><i class="bi bi-search" aria-hidden="true"></i><input type="search" id="siteSearchInput" placeholder="Search projects, services, articles" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="siteSearchResults"><button type="button" data-close aria-label="Close search">Esc</button></div>
+    <div class="ss-results" id="siteSearchResults" aria-live="polite"></div>
+  </dialog>
+  <main class="main" id="main" tabindex="-1">
+    <div class="post-shell">
+      <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li><a href="portfolio.html">Projects</a></li><li><span aria-current="page">Ludo Game UI</span></li></ol></nav>
+      <header class="case-hero ">
+        <div><p class="status">Client work</p>
+          <h1 class="post-title">Ludo Game UI</h1>
+          <p class="post-deck">A full mobile game interface for a freelance client: board, dice, lobby, player cards and settings, designed in Figma and ready for Unity.</p>
+          <div class="btn-row"><a class="cta-btn is-main" href="https://www.figma.com/design/1riYFqAteXL5Zz4OncxwdS/Ludo-Game-Ui?node-id=0-1&amp;m=dev&amp;t=D2U2XI2rwMpYMC00-1" target="_blank" rel="noopener">Open in Figma</a><a class="cta-btn is-line" href="contact.html">Hire me for game UI</a></div>
+        </div>
+        <figure class="post-cover"><img src="assets/img/opt/ludo-game-ui-cover-f802e2-960.webp" alt="Ludo Game UI board on a phone" fetchpriority="high" decoding="async" data-o="assets/img/portfolio/ludo-game-ui-cover.webp" srcset="assets/img/opt/ludo-game-ui-cover-f802e2-480.webp 480w, assets/img/opt/ludo-game-ui-cover-f802e2-960.webp 960w, assets/img/opt/ludo-game-ui-cover-f802e2-1376.webp 1376w" sizes="(max-width: 700px) 92vw, min(1200px, 100vw)" width="1376" height="768"></figure>
+      </header>
+      <div class="post-grid">
+        <article>
+          <div class="article-body" style="max-width:none">
+            <h2>A board you can read at a glance</h2><p>Ludo is a casual game, but online players expect speed and polish. The interface keeps the board large, puts the dice under the thumb and shows whose turn it is without a word of text.</p><ul class="feature-list"><li><strong>Four-quadrant board</strong>High-contrast red, green, yellow and blue bases, clear safe-zone stars and direction tracks.</li><li><strong>Dice at the centre</strong>A large roll trigger with spin framing, value pips and a turn countdown.</li><li><strong>Player cards</strong>Active-turn glow, ping, coin balance, VIP crowns and quick emoji replies.</li><li><strong>Ready for developers</strong>Auto-layout components, tokenised type and export-ready assets for a Unity handoff.</li></ul>
+            <h2>Browse the prototype</h2><p>Zoom and pan through every screen. On a phone, <a href="https://www.figma.com/design/1riYFqAteXL5Zz4OncxwdS/Ludo-Game-Ui?node-id=0-1&amp;m=dev&amp;t=D2U2XI2rwMpYMC00-1" target="_blank" rel="noopener">open it in Figma</a> instead.</p>
+            <div class="embed"><iframe src="https://embed.figma.com/design/1riYFqAteXL5Zz4OncxwdS/Ludo-Game-Ui?node-id=0-1&amp;embed-host=share" title="Ludo Game UI Figma file" loading="lazy" allowfullscreen></iframe></div>
+            <h2>What the client received</h2><ul class="feature-list"><li><strong>Lobby and matchmaking</strong>Coin-stake selection, private room keys and quick 2-player or 4-player matches.</li><li><strong>In-game feedback</strong>Glowing token selection, path previews and a celebration when a token gets home.</li><li><strong>Settings</strong>Sound and music sliders, language, vibration and surrender or quit confirmations.</li><li><strong>Every screen size</strong>Tested against 19.5:9 and 20:9 phones with notches, plus tablet and desktop.</li></ul>
+          </div>
+          <section class="faq pg-section" aria-labelledby="faq-h"><h2 class="block-label" id="faq-h">Ludo Game UI FAQ</h2><details><summary>What is included in the Ludo Game UI Figma design system?</summary><div class="answer"><p>The Figma system includes a high-contrast 4-quadrant Ludo board layout, dice roll HUD, multiplayer player cards, coin-stake matchmaking lobbies, audio and language settings, and Dev Mode assets ready for Unity UI implementation.</p></div></details><details><summary>Is the Ludo Game UI optimized for Unity mobile handoff?</summary><div class="answer"><p>Yes. Every screen uses Figma Auto-Layout constraints, 48x48dp touch targets, and export-ready components tailored for Unity Canvas Scaler on 19.5:9 and 20:9 Android and iOS phones.</p></div></details><details><summary>Can I hire Dharmik Gohil for custom mobile game UI/UX or full Ludo game development?</summary><div class="answer"><p>Yes. Dharmik Gohil offers standalone Figma mobile game UI/UX design as well as full-cycle Unity C# and Photon or WebSocket multiplayer development for clients worldwide.</p></div></details></section>
+          <nav class="post-nav" aria-label="Projects"><a class="prev" href="game5.html"><small>&larr; Previous project</small><strong>Animal Hunting Game</strong></a><a class="next" href="logo.html"><small>Next project &rarr;</small><strong>Logo &amp; poster design</strong></a></nav>
+        </article>
+        <aside class="post-aside" aria-label="Project details"><div class="aside-card"><h2>Project details</h2><dl class="spec"><div><dt>Type</dt><dd>Freelance client work</dd></div><div><dt>Tools</dt><dd>Figma, Dev Mode</dd></div><div><dt>Platforms</dt><dd>iOS, Android and web</dd></div><div><dt>Orientation</dt><dd>Portrait</dd></div><div><dt>Design file</dt><dd><a href="https://www.figma.com/design/1riYFqAteXL5Zz4OncxwdS/Ludo-Game-Ui?node-id=0-1&amp;m=dev&amp;t=D2U2XI2rwMpYMC00-1" target="_blank" rel="noopener">Open in Figma</a></dd></div><div><dt>Used in</dt><dd><a href="game9.html">Ludo Boom King</a></dd></div></dl></div><div class="aside-cta"><h3>Need game UI?</h3><p>Standalone Figma design, or design plus the full Unity build.</p><a href="contact.html">Start a project &rarr;</a></div></aside>
       </div>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://github.com/DharmikGohil013" aria-label="GitHub"><i class="bi bi-github"></i></a>
-        <a href="https://www.linkedin.com/in/dharmikgohil086/" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-        <a href="https://www.instagram.com/dharmik.086/?next=%2F" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-        <a href="https://x.com/Dharmik086" aria-label="Twitter / X"><i class="bi bi-twitter"></i></a>
-        <a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener noreferrer" aria-label="Fiverr" title="Hire me on Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a>
-      </div>
+      <section class="pg-section" aria-labelledby="more-h"><h2 class="block-label" id="more-h">More projects</h2><div class="work-grid"><a class="post-card" href="game9.html" data-tags="games 2d multiplayer mobile"><div class="thumb "><img src="assets/img/opt/ludo-boom-king-cover-96cc22-889.webp" alt="Ludo Boom King by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/ludo-boom-king-cover.webp" srcset="assets/img/opt/ludo-boom-king-cover-96cc22-480.webp 480w, assets/img/opt/ludo-boom-king-cover-96cc22-889.webp 889w" sizes="(max-width: 700px) 92vw, 640px" width="889" height="500"></div><div class="body"><span class="tag">On Google Play</span><h3>Ludo Boom King</h3><p>Mobile Ludo with online matches, friend rooms and a custom game server.</p><span class="foot">Unity 6, Node.js, SQLite</span></div></a><a class="post-card" href="game7.html" data-tags="games 2d mobile"><div class="thumb "><img src="assets/img/opt/bloom-loop-cover-08817b-960.webp" alt="Bloom Loop by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/bloom-loop-cover.webp" srcset="assets/img/opt/bloom-loop-cover-08817b-480.webp 480w, assets/img/opt/bloom-loop-cover-08817b-960.webp 960w, assets/img/opt/bloom-loop-cover-08817b-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1600" height="900"></div><div class="body"><span class="tag">Playable</span><h3>Bloom Loop</h3><p>A calm, offline colour-matching puzzle with bees, flowers and 30 garden levels.</p><span class="foot">Unity 6, C#, level solver</span></div></a><a class="post-card" href="game8.html" data-tags="games 2d mobile"><div class="thumb "><img src="assets/img/opt/candy-crown-cover-ea4a45-960.webp" alt="Candy Crown by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/candy-crown-cover.webp" srcset="assets/img/opt/candy-crown-cover-ea4a45-480.webp 480w, assets/img/opt/candy-crown-cover-ea4a45-960.webp 960w, assets/img/opt/candy-crown-cover-ea4a45-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1600" height="900"><video data-clip="assets/img/portfolio/candy-crown.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div><div class="body"><span class="tag">In development</span><h3>Candy Crown</h3><p>A match-3 adventure with 10,000 generated levels, boosters and star scores.</p><span class="foot">Unity 6, URP, C#</span></div></a></div></section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="sf-cta">
+      <div><p class="sf-cta-title">Have a game to build?</p><p>Unity, multiplayer, XR and web projects. Free consultation, reply within 24 hours.</p></div>
+      <div class="sf-cta-links"><a class="sf-btn" href="contact.html">Start a project &rarr;</a><a class="sf-mail" href="mailto:dharmikgohil.work@gmail.com">dharmikgohil.work@gmail.com</a></div>
+    </div>
+    <nav class="sf-grid" aria-label="Footer">
+      <div><h2>Explore</h2><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services &amp; pricing</a></li><li><a href="portfolio.html">Projects</a></li><li><a href="Achivemtn.html">Achievements</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="assets/img/Dharmik Gohil Game Desginer.pdf">R&eacute;sum&eacute; (PDF)</a></li><li><a href="sitemap-page.html">Sitemap</a></li></ul></div>
+      <div><h2>Projects</h2><ul><li><a href="game4.html">Mavericks Battlegrounds</a></li><li><a href="game9.html">Ludo Boom King</a></li><li><a href="game7.html">Bloom Loop</a></li><li><a href="game8.html">Candy Crown</a></li><li><a href="game6.html">Hook Shot</a></li><li><a href="game3.html">MiniMario</a></li><li><a href="mb-the-pack-unites.html">The Pack Unites</a></li><li><a href="ludo-game-ui.html">Ludo Game UI</a></li><li><a href="logo.html">Logo &amp; poster design</a></li></ul></div>
+      <div><h2>Blog topics</h2><ul><li><a href="blog/topics/unity-game-development.html">Unity</a></li><li><a href="blog/topics/xr-vr-ar-development.html">XR</a></li><li><a href="blog/topics/multiplayer-game-development.html">Multiplayer</a></li><li><a href="blog/topics/web-development.html">Web</a></li><li><a href="blog/topics/hackathons-and-events.html">Events</a></li><li><a href="blog/topics/career-and-learning.html">Career</a></li></ul></div>
+      <div><h2>Latest articles</h2><ul><li><a href="blog/lowxena-game-development-insights.html">LOWXENA: Designing and Engineering a 3D Multiplayer…</a></li><li><a href="blog/getting-started-unity-game-development.html">Getting Started with Unity Game Development: A…</a></li><li><a href="blog/react-vs-nextjs-which-to-choose.html">React vs Next.js: Which Framework Should You Choose…</a></li><li><a href="blog/multiplayer-games-photon-unity.html">Building Multiplayer Games with Photon &amp; Unity: A…</a></li><li><a href="blog/git-github-essential-commands.html">Git &amp; GitHub Essential Commands: The Complete…</a></li></ul></div>
+    </nav>
+    <div class="sf-base">
+      <a class="sf-wordmark" href="index.html">Dh<b>a</b>rmik Gohil</a>
+      <div class="social-row"><a href="https://github.com/DharmikGohil013" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a><a href="https://x.com/Dharmik086" target="_blank" rel="noopener" aria-label="X / Twitter" title="X / Twitter"><i class="bi bi-twitter-x" aria-hidden="true"></i></a><a href="https://www.instagram.com/dharmik.086/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a><a href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener" aria-label="itch.io" title="itch.io"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;"><path d="M10.387 1.414c-1.34.02-2.887.235-4.238.653C2.863 3.085.922 5.378.13 8.358c-.378 1.423-.197 2.766.453 3.961.503.926 1.34 1.636 2.378 1.996.126.044.254.088.384.133L5 18h14l1.656-3.553c.13-.044.258-.088.385-.133 1.037-.36 1.874-1.07 2.377-1.996.65-1.195.83-2.538.453-3.961-.793-2.98-2.734-5.273-6.02-6.29-1.35-.42-2.898-.633-4.238-.653h-.626zm1.096 4.707c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.789 0-3.24-1.45-3.24-3.24 0-1.79 1.451-3.24 3.24-3.24zm-6.48 1.08c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.79 0-3.24-1.45-3.24-3.24 0-1.79 1.45-3.24 3.24-3.24z"/></svg></a><a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener" aria-label="Fiverr" title="Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a></div>
+      <p>&copy; 2026 Dharmik Gohil &middot; Unity game developer &middot; Surat, India &middot; working worldwide</p>
     </div>
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader">
-    <div class="cube-loader">
-      <div class="cube-top"></div>
-      <div class="cube-wrapper">
-        <span style="--i:0" class="cube-span"></span>
-        <span style="--i:1" class="cube-span"></span>
-        <span style="--i:2" class="cube-span"></span>
-        <span style="--i:3" class="cube-span"></span>
-      </div>
-    </div>
-  </div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-  <script src="assets/vendor/php-email-form/validate.js" defer></script>
-  <script src="assets/vendor/aos/aos.js" defer></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js" defer></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js" defer></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js" defer></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js" defer></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-  <!-- Main JS File -->
-  <script src="assets/js/main.js" defer></script>
-  <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      AOS.init({ duration: 1000, once: true });
-    });
-  </script>
+  <script src="assets/js/site.js?v=20261226.2" defer></script>
+  <script src="assets/js/blog-post.js" defer></script>
+  <script src="assets/js/motion.js" defer></script>
   <script src="assets/js/global-multilingual.js?v=20261221.2" defer></script>
 </body>
 </html>

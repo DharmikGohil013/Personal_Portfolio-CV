@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Rebuild everything: blog pages + hubs + index, then patch the homepage and main pages."""
+"""Rebuild the whole site: articles, main pages, projects, optimised images, sitemaps and metadata."""
 import os, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
-for script in ('build.py', 'patch_index.py', 'patch_pages.py', 'patch_misc.py', 'patch_theme.py', 'audit.py'):
-    print(f'\n==> {script}')
-    r = subprocess.run([sys.executable, os.path.join(HERE, script)])
+STEPS = ('build.py', 'site_pages.py', 'main_pages.py', 'patch_theme.py', 'optimise.py', 'sitemaps.py', '../seo.py', 'audit.py')
+for script in STEPS:
+    print(f'\n==> {script}', flush=True)
+    r = subprocess.run([sys.executable, '-X', 'utf8', os.path.join(HERE, script)])
     if r.returncode and script != 'audit.py':
         sys.exit(r.returncode)

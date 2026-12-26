@@ -1,0 +1,871 @@
+{
+ "game1": {
+  "title": "Floppy Ball | Unity 2D Mobile Arcade Game | Dharmik Gohil",
+  "description": "Play Floppy Ball, a 60 FPS Unity 2D mobile arcade physics game built with C# Rigidbody2D and object pooling by Dharmik Gohil.",
+  "name": "Floppy Ball",
+  "deck": "A 60 FPS Unity 2D mobile arcade physics game engineered with C# Rigidbody2D impulse control and memory-safe obstacle pooling.",
+  "gallery": [
+   [
+    "assets/img/masonry-portfolio/dharmik-gohil-floppy-ball-mobile-game.png",
+    "Floppy Ball Unity 2D mobile arcade physics gameplay screenshot by Dharmik Gohil"
+   ],
+   [
+    "assets/img/masonry-portfolio/a (2).png",
+    "Floppy Ball obstacle collision and scoring loop in Unity 2D"
+   ],
+   [
+    "assets/img/masonry-portfolio/a (3).png",
+    "Floppy Ball mobile arcade HUD and tap timing mechanics"
+   ]
+  ],
+  "eng_h": "Unity 2D Engineering & Mobile Optimization",
+  "eng": "Built in <strong>Unity 2D</strong> with clean <strong>C#</strong> architecture, Floppy Ball delivers deterministic one-tap vertical impulse physics tuned for both Android touchscreens and desktop browsers. Rather than repeatedly instantiating and destroying obstacle pairs, the spawner recycles pre-allocated gates via an <strong>object pool</strong>, eliminating garbage-collection frame drops on budget mobile devices.",
+  "features": [
+   [
+    "Physics &amp; Input Tuning",
+    "FixedUpdate <code>Rigidbody2D</code> velocity reset before upward impulse ensures crisp, repeatable jump arcs."
+   ],
+   [
+    "Object Pooling Architecture",
+    "Zero runtime allocation during endless runs for smooth 60 FPS Android and WebGL performance."
+   ],
+   [
+    "Progressive Difficulty Curve",
+    "Dynamic scroll speed and obstacle gap variance scale smoothly with player score."
+   ],
+   [
+    "Persistent High-Score Loop",
+    "Lightweight local state saving with instant retry flow under 0.5 seconds."
+   ]
+  ],
+  "facts": [
+   [
+    "Category",
+    "Unity 2D Mobile Game"
+   ],
+   [
+    "Engine",
+    "Unity 2D &amp; C#"
+   ],
+   [
+    "Platforms",
+    "Android, PC, WebGL"
+   ],
+   [
+    "Project Date",
+    "March, 2024"
+   ],
+   [
+    "Source Code",
+    "<a href=\"https://github.com/DharmikGohil013/Floppy-Bird-Game\">GitHub Repository</a>"
+   ],
+   [
+    "Live Demo",
+    "<a href=\"https://dharmik086.itch.io/floppy-bird-860\">Play on itch.io</a>"
+   ]
+  ],
+  "story_h": "Timing-Based Arcade Gameplay",
+  "story": [
+   "Floppy Ball challenges players to guide a continuously bouncing sphere through narrow vertical gates. Every tap applies an instant upward impulse against tuned gravity, rewarding rhythm, timing, and spatial awareness across escalating speed tiers.",
+   "As an early shipped Unity 2D title by Surat-based developer <a href=\"about.html\">Dharmik Gohil</a>, it demonstrates fundamentals covered in our <a href=\"blog/mobile-game-optimization.html\">Unity mobile optimization guide</a>. Looking to build a hyper-casual or 2D mobile game? <a href=\"contact.html\">Request a free project consultation</a>."
+  ],
+  "ctas": [
+   [
+    "Play Floppy Ball on itch.io",
+    "https://dharmik086.itch.io/floppy-bird-860"
+   ]
+  ],
+  "faqs": [
+   [
+    "What engine and language power Floppy Ball?",
+    "Floppy Ball was built in Unity 2D using C# scripting, Rigidbody2D physics, CircleCollider2D trigger detection, and a lightweight object pooling system."
+   ],
+   [
+    "Where can I play Floppy Ball or view its source code?",
+    "You can play the live build on itch.io via Dharmik Gohil's creator page or inspect the full C# scripts and Unity scenes on GitHub under Floppy-Bird-Game."
+   ],
+   [
+    "How is Floppy Ball optimized for Android mobile devices?",
+    "The game avoids runtime Instantiate/Destroy spikes by pooling obstacle prefabs, uses sprite packing to keep draw calls low, and targets a consistent 60 FPS frame budget."
+   ]
+  ],
+  "status": "Released",
+  "video": "assets/img/portfolio/floppy-ball.mp4",
+  "cover": "assets/img/portfolio/floppy-ball-poster.webp"
+ },
+ "game2": {
+  "title": "Simple Car Game | Unity 3D Driving Prototype | Dharmik Gohil",
+  "description": "Explore Simple Car Game, a Unity 3D arcade driving prototype with obstacle avoidance, power-ups, and responsive C# physics controls.",
+  "name": "Simple Car Game",
+  "deck": "A Unity 3D arcade driving prototype exploring responsive C# vehicle steering, dynamic obstacle spawning, and score-multiplier power-ups.",
+  "gallery": [
+   [
+    "assets/img/masonry-portfolio/dharmik-gohil-unity-game-development-project.png",
+    "Simple Car Game Unity 3D driving prototype screenshot by Dharmik Gohil"
+   ],
+   [
+    "assets/img/masonry-portfolio/p1 (3).png",
+    "Simple Car Game lane obstacles and speed pickup gameplay in Unity 3D"
+   ],
+   [
+    "assets/img/masonry-portfolio/p1 (4).png",
+    "Simple Car Game third-person follow camera and C# steering controls"
+   ]
+  ],
+  "eng_h": "Vehicle Physics & C# Architecture",
+  "eng": "Built as a focused <strong>Unity 3D</strong> gameplay engineering prototype, Simple Car Game pairs snappy arcade steering with real-time collision response, follow-camera smoothing, and lane-based traffic/crate obstacles.",
+  "features": [
+   [
+    "Responsive Steering Controller",
+    "Forward acceleration combined with speed-normalized yaw rotation in C# for intuitive cornering."
+   ],
+   [
+    "Smooth Follow Camera",
+    "<code>LateUpdate</code> offset tracking eliminates visual jitter against <code>FixedUpdate</code> vehicle physics."
+   ],
+   [
+    "Modular Obstacle &amp; Power-Up System",
+    "Prefab-driven road hazards, destructible crates, and timed collectible boosts."
+   ],
+   [
+    "Clean Scene Hierarchy",
+    "Organized asset structure designed for rapid iteration into mobile or PC arcade racers."
+   ]
+  ],
+  "facts": [
+   [
+    "Category",
+    "Unity 3D Development"
+   ],
+   [
+    "Engine",
+    "Unity 3D &amp; C#"
+   ],
+   [
+    "Genre",
+    "Arcade Driving Prototype"
+   ],
+   [
+    "Project Date",
+    "June, 2024"
+   ],
+   [
+    "Source Code",
+    "<a href=\"https://github.com/DharmikGohil013/Unity-Prototype-1-2\">GitHub Repository</a>"
+   ]
+  ],
+  "story_h": "Obstacle Avoidance and Power-Ups",
+  "story": [
+   "Steer around dynamic roadblocks, weave through oncoming hazards, and collect score power-ups along an endless highway stretch. This June 2024 prototype demonstrates core Unity 3D kinematics, collider tuning, and camera feel.",
+   "Read more about how I structure Unity prototypes in <a href=\"blog/unity-game-development-tips.html\">5 Essential Unity Game Development Tips</a> or explore <a href=\"services.html\">custom Unity 3D game development services</a>."
+  ],
+  "ctas": [
+   [
+    "Inspect Source on GitHub",
+    "https://github.com/DharmikGohil013/Unity-Prototype-1-2"
+   ]
+  ],
+  "faqs": [
+   [
+    "What Unity systems are demonstrated in Simple Car Game?",
+    "The prototype demonstrates C# Input handling, Rigidbody vehicle movement, BoxCollider/MeshCollider obstacle physics, LateUpdate camera tracking, and prefab-based power-up pickups."
+   ],
+   [
+    "Can this driving prototype be adapted for Android or WebGL?",
+    "Yes. Because steering and acceleration are abstracted in a single C# controller script, swapping keyboard axes for on-screen touch buttons or tilt input allows fast Android, iOS, and WebGL deployment."
+   ],
+   [
+    "Where can developers view the Simple Car Game code?",
+    "The Unity C# project files and scripts are publicly hosted in the Unity-Prototype-1-2 repository on Dharmik Gohil's GitHub profile."
+   ]
+  ],
+  "status": "Prototype",
+  "video": null,
+  "cover": "assets/img/masonry-portfolio/p1 (4).png"
+ },
+ "game3": {
+  "title": "MiniMario | Unity Platformer Game | Dharmik Gohil",
+  "description": "Play MiniMario, a classic Unity 2D retro platformer built at an IIT Bombay workshop featuring tilemaps, enemy AI, and collectible levels.",
+  "name": "MiniMario",
+  "deck": "A classic Unity 2D retro platformer crafted during an IIT Bombay TechFest workshop with tilemaps, enemy patrols, and crisp jump physics.",
+  "gallery": [
+   [
+    "assets/img/masonry-portfolio/dharmik-gohil-mario-clone-game-project.png",
+    "MiniMario Unity 2D retro platformer title and level showcase by Dharmik Gohil"
+   ],
+   [
+    "assets/img/masonry-portfolio/mm (2).png",
+    "MiniMario Unity 2D tilemap platforming and coin collection gameplay"
+   ],
+   [
+    "assets/img/masonry-portfolio/mm (3).png",
+    "MiniMario character jump physics and obstacle navigation"
+   ],
+   [
+    "assets/img/masonry-portfolio/mm (4).png",
+    "MiniMario enemy patrol AI and platform hazards in Unity 2D"
+   ],
+   [
+    "assets/img/masonry-portfolio/mm (5).png",
+    "MiniMario level progression and score counter HUD"
+   ],
+   [
+    "assets/img/masonry-portfolio/mm (6).png",
+    "MiniMario side-scrolling camera and parallax backdrop"
+   ],
+   [
+    "assets/img/masonry-portfolio/mm (7).png",
+    "MiniMario final stage platforming challenge in Unity"
+   ]
+  ],
+  "eng_h": "2D Platformer Architecture & IIT Bombay Origin",
+  "eng": "MiniMario began during an intensive game development workshop at <a href=\"blog/iit-bombay-techfest-2024-experience.html\">IIT Bombay TechFest 2024</a> and evolved into a complete multi-level <strong>Unity 2D platformer</strong> playable on PC and mobile via itch.io.",
+  "features": [
+   [
+    "Unity 2D Tilemap &amp; Rule Tiles",
+    "Modular level authoring with composite colliders to prevent edge-snagging on platform seams."
+   ],
+   [
+    "Snappy Platformer Feel",
+    "Grounded raycast checks, coyote-time jump forgiveness, and variable jump height based on button release."
+   ],
+   [
+    "Animator State Machine",
+    "Seamless idle, run, jump, and damage sprite transitions driven by horizontal velocity parameters."
+   ],
+   [
+    "Enemy AI &amp; Collectibles",
+    "Waypoint-patrolling enemies, stomp hitboxes, coin counters, and level-clear goal flags."
+   ]
+  ],
+  "facts": [
+   [
+    "Category",
+    "Unity 2D Platformer"
+   ],
+   [
+    "Engine",
+    "Unity 2D &amp; C#"
+   ],
+   [
+    "Platforms",
+    "PC, Android, Web"
+   ],
+   [
+    "Created At",
+    "IIT Bombay TechFest (Dec 2024)"
+   ],
+   [
+    "Live Demo",
+    "<a href=\"https://dharmikgohil.itch.io/minimario\">Play on itch.io</a>"
+   ]
+  ],
+  "story_h": "Classic Platformer Adventure",
+  "story": [
+   "Navigate side-scrolling stages packed with precision platforming gaps, patrolling enemies, hidden coin blocks, and boss hazards. MiniMario combines nostalgic retro arcade pacing with modern Unity 2D engineering practices.",
+   "Learn how I got started with 2D games in <a href=\"blog/getting-started-unity-game-development.html\">Getting Started with Unity Game Development</a> or <a href=\"contact.html\">hire me to build a custom 2D game</a>."
+  ],
+  "ctas": [
+   [
+    "Play MiniMario on itch.io",
+    "https://dharmikgohil.itch.io/minimario"
+   ],
+   [
+    "Download PC Build (ZIP)",
+    "assets/games/1.0.zip"
+   ]
+  ],
+  "faqs": [
+   [
+    "How was MiniMario developed?",
+    "MiniMario was built in Unity 2D using C#, the Unity Tilemap system, 2D Animator state machines, and CompositeCollider2D terrain physics, starting at an IIT Bombay TechFest 2024 workshop."
+   ],
+   [
+    "Can I play MiniMario online or download it for free?",
+    "Yes. You can play MiniMario directly via Dharmik Gohil's itch.io page or download the standalone 1.0 ZIP build right from this page."
+   ],
+   [
+    "What platformer mechanics are included in MiniMario?",
+    "It includes responsive run-and-jump physics, ground detection, collectible coins, patrolling enemies with stomp detection, and multi-stage level progression."
+   ]
+  ],
+  "status": "Released",
+  "video": null,
+  "cover": "assets/img/masonry-portfolio/mm (7).png"
+ },
+ "game4": {
+  "title": "Mavericks Battlegrounds | Unity 6 Multiplayer FPS | Dharmik Gohil",
+  "description": "Explore Mavericks Battlegrounds, a 10-player Unity 6 multiplayer FPS built with Photon PUN and showcased to 5,000+ visitors at CHARUSAT Expo 3.0.",
+  "name": "Mavericks Battlegrounds",
+  "deck": "A 10-player first-person shooter built in Unity 6 with Photon PUN: private rooms, bot battles and online matches.",
+  "gallery": [
+   [
+    "assets/img/mavericks-gameplay-2.png",
+    "Mavericks Battlegrounds main menu with lava arena"
+   ],
+   [
+    "assets/img/mavericks-gameplay-5.png",
+    "First-person view of an arena with sniper rifle and enemy counter"
+   ],
+   [
+    "assets/img/mavericks-gameplay-1.png",
+    "Open map with stairways and cover"
+   ],
+   [
+    "assets/img/mavericks-gameplay-3.png",
+    "Player profile screen with kills and crowns"
+   ],
+   [
+    "assets/img/mavericks-gameplay-7.png",
+    "Room name entry screen"
+   ],
+   [
+    "assets/img/mavericks-gameplay-9.png",
+    "Online match with round timer"
+   ],
+   [
+    "assets/img/mavericks-gameplay-10.png",
+    "Round over leaderboard"
+   ],
+   [
+    "assets/img/mavericks-gameplay-11.png",
+    "Weapon overheated warning during a match"
+   ],
+   [
+    "assets/img/game1 (6).png",
+    "Early build main menu with find room and make room"
+   ],
+   [
+    "assets/img/game1 (2).png",
+    "Early build first-person combat test"
+   ],
+   [
+    "assets/img/mavericks-platform-showcase-1.png",
+    "Mavericks Battlegrounds promotional key art"
+   ]
+  ],
+  "eng_h": "Engineering Architecture & Stack",
+  "eng": "Mavericks Battlegrounds is built on <strong>Unity 6</strong> with <strong>Photon PUN</strong> handling rooms, matchmaking and state sync for lobbies of up to 10 players. It was the only IT Department project selected for CHARUSAT Expo 3.0, where more than 5,000 visitors came through.",
+  "features": [
+   [
+    "State Interpolation &amp; Extrapolation",
+    "Custom state sync routines to combat packet loss and eliminate player jitter."
+   ],
+   [
+    "Authoritative Damage Calculations",
+    "Multi-layered validation of player fire hits to maintain game integrity."
+   ],
+   [
+    "Optimised Rigid-Body Physics",
+    "Custom low-overhead character colliders tuned for dense 3D multiplayer levels."
+   ],
+   [
+    "Dynamic Matchmaking &amp; Lobbies",
+    "Fully operational room registration, game staging, and real-time state handoffs."
+   ]
+  ],
+  "facts": [
+   [
+    "Category",
+    "Unity Multiplayer"
+   ],
+   [
+    "Role",
+    "Lead Engineer"
+   ],
+   [
+    "Project Date",
+    "May, 2025"
+   ],
+   [
+    "Engine",
+    "Unity 6 Engine"
+   ],
+   [
+    "Networking",
+    "Photon PUN"
+   ],
+   [
+    "Showcased At",
+    "CHARUSAT Expo 3.0"
+   ],
+   [
+    "Itch.io Hub",
+    "<a href=\"https://dharmikgohil.itch.io/mavericks-battlegrounds-the-war-zone\">Mavericks Battlegrounds: The War Zone</a>"
+   ],
+   [
+    "Platforms",
+    "Windows"
+   ]
+  ],
+  "story_h": "Online matches, bots and custom rooms",
+  "story": [
+   "Create a room, invite friends and fight it out on several maps, or practise your aim against AI opponents first. Matches are elimination-based with a live leaderboard and a weapon-heat system that punishes holding the trigger.",
+   "Read how it was made: <a href=\"blog/mavericks-battlegrounds-game-development-journey.html\">the development story</a>, <a href=\"blog/multiplayer-games-photon-unity.html\">the Photon PUN2 guide</a> and <a href=\"blog/charusat-expo-3-mavericks-battlegrounds-showcase.html\">the CHARUSAT Expo 3.0 showcase</a>."
+  ],
+  "ctas": [
+   [
+    "Download on itch.io",
+    "https://dharmikgohil.itch.io/mavericks-battlegrounds-the-war-zone"
+   ],
+   [
+    "See the sequel",
+    "mb-the-pack-unites.html"
+   ]
+  ],
+  "faqs": [
+   [
+    "What engine and networking stack power Mavericks Battlegrounds?",
+    "Mavericks Battlegrounds is engineered in Unity 6 (C#) with Photon PUN2 for real-time matchmaking, room lobbies, RPC combat events, and 10-player position/animation synchronization."
+   ],
+   [
+    "How many visitors and matches tested Mavericks Battlegrounds at CHARUSAT Expo 3.0?",
+    "Selected as the only IT Department project for CHARUSAT Expo 3.0, the game was played by 5,000+ exhibition visitors across thousands of live multiplayer matches."
+   ],
+   [
+    "How does Mavericks Battlegrounds handle network lag and hit validation?",
+    "It combines custom client-side state interpolation/extrapolation to smooth remote player movement with authoritative hit checks and low-overhead rigidbody colliders to keep frame rates and bandwidth stable."
+   ],
+   [
+    "Is there a sequel to Mavericks Battlegrounds in development?",
+    "Yes. Mavericks Battleground 2.0: The Pack Unites expands the universe with 5v5 tactical combat, AI-coordinated squads, aerial combat vehicles, and procedural city maps, planned for June 12, 2028."
+   ]
+  ],
+  "status": "Released",
+  "video": "assets/img/portfolio/mavericks-battleground.mp4",
+  "cover": "assets/img/portfolio/mavericks-battleground-thumbnail.jpg"
+ },
+ "game5": {
+  "title": "Animal Hunting Game | Unity 3D Wildlife Simulation | Dharmik Gohil",
+  "description": "Explore Animal Hunting Game, a Unity 3D wildlife hunting simulation with NavMesh animal AI behaviors, dynamic weather, and ballistic physics.",
+  "name": "Animal Hunting Game",
+  "deck": "A Unity 3D wildlife hunting simulation featuring NavMesh AI state machines, dynamic terrain weather, and raycast ballistics.",
+  "gallery": [
+   [
+    "assets/img/masonry-portfolio/dharmik-gohil-animal-kill-game-project.png",
+    "Animal Hunting Game Unity 3D wildlife tracking and AI simulation screenshot by Dharmik Gohil"
+   ]
+  ],
+  "eng_h": "Unity 3D AI & Simulation Systems",
+  "eng": "Engineered in <strong>Unity 3D</strong> with modular <strong>C#</strong> scripts, Animal Hunting Game models reactive wildlife behaviors across open 3D terrains. Animals switch organically between idle grazing, waypoint roaming, alert scanning, and directional flee states based on proximity and sound triggers.",
+  "features": [
+   [
+    "AI State Machine",
+    "Proximity detection, line-of-sight checks, and randomized flee pathing across 3D terrain bounds."
+   ],
+   [
+    "Projectile &amp; Hit Detection",
+    "Tuned projectile velocity, spawn pooling, and hitbox scoring for responsive marksmanship feedback."
+   ],
+   [
+    "Dynamic Environment Lighting",
+    "Atmospheric lighting and weather cues that shift visibility and tracking difficulty."
+   ],
+   [
+    "Performance-Conscious 3D Assets",
+    "Optimized collider bounds and LOD-friendly scene setup for smooth desktop framerates."
+   ]
+  ],
+  "facts": [
+   [
+    "Category",
+    "Unity 3D Simulation"
+   ],
+   [
+    "Engine",
+    "Unity 3D &amp; C#"
+   ],
+   [
+    "Systems",
+    "AI Behaviors, 3D Physics"
+   ],
+   [
+    "Project Date",
+    "June, 2024"
+   ],
+   [
+    "Source Code",
+    "<a href=\"https://github.com/DharmikGohil013/Unity-Prototype-1-2\">GitHub Repository</a>"
+   ]
+  ],
+  "story_h": "Wildlife Hunting Simulation",
+  "story": [
+   "Track wildlife across open 3D environments, time your shots cleanly, and adapt to reactive animal movement patterns. Built in Unity 3D to validate autonomous entity spawning, collision scoring, and environmental atmosphere.",
+   "Explore more 3D engineering work in <a href=\"game4.html\">Mavericks Battlegrounds</a> or <a href=\"contact.html\">contact Dharmik Gohil</a> for custom Unity 3D simulation projects."
+  ],
+  "ctas": [
+   [
+    "View Source on GitHub",
+    "https://github.com/DharmikGohil013/Unity-Prototype-1-2"
+   ]
+  ],
+  "faqs": [
+   [
+    "How does animal AI work in Animal Hunting Game?",
+    "Each wildlife entity runs a C# behavior controller managing wandering waypoints, proximity awareness, and directional flee responses when shots or player movement trigger an alert radius."
+   ],
+   [
+    "What technology stack was used to build this 3D simulation?",
+    "The simulation was built in Unity 3D using C# scripts, 3D rigidbody/collider physics, prefab wave spawners, and environment lighting."
+   ],
+   [
+    "Is source code available for Animal Hunting Game?",
+    "Yes, the Unity project scripts and assets are hosted publicly on Dharmik Gohil's GitHub repository under Unity-Prototype-1-2."
+   ]
+  ],
+  "status": "Prototype",
+  "video": null,
+  "cover": "assets/img/masonry-portfolio/dharmik-gohil-animal-kill-game-project.png"
+ },
+ "game6": {
+  "title": "Hook Shot | Unity Mobile Puzzle Game | Dharmik Gohil",
+  "description": "Hook Shot is a top-down Unity puzzle game for Android: time the rotating launch direction, break blocks and guide the ball to the goal. Free on itch.io.",
+  "name": "Hook Shot",
+  "deck": "A top-down puzzle game about timing: tap to launch the ball while its direction rotates, break through and reach the goal.",
+  "gallery": [
+   [
+    "assets/img/portfolio/hookshot-cover.webp",
+    "Hook Shot Unity 2D mobile grappling hook game cover by Dharmik Gohil"
+   ]
+  ],
+  "eng_h": "Built in six hours, structured to last",
+  "eng": "Hook Shot was made as a game programming test in <strong>Unity 2022.3 LTS</strong>, start to finish in six hours. It uses modular, event-driven <strong>C#</strong> scripts and core Unity systems only, with no external packages.",
+  "features": [
+   [
+    "Direction-based launch",
+    "Tap once to fire the ball in the direction it is currently rotating through."
+   ],
+   [
+    "Trajectory preview",
+    "A real-time line shows where the shot will travel before you commit."
+   ],
+   [
+    "Three levels, easy to hard",
+    "Each maze asks for tighter timing and more blocks cleared on the way."
+   ],
+   [
+    "Camera and speed controls",
+    "Smooth follow camera with a zoom toggle and rotation speed from 70% to 100%."
+   ]
+  ],
+  "facts": [
+   [
+    "Category",
+    "Mobile puzzle game"
+   ],
+   [
+    "Engine",
+    "Unity 2022.3 LTS &amp; C#"
+   ],
+   [
+    "Platforms",
+    "Android, macOS"
+   ],
+   [
+    "Built in",
+    "6 hours"
+   ],
+   [
+    "Download",
+    "<a href=\"https://dharmikgohil.itch.io/hook-shot\">Free on itch.io</a>"
+   ]
+  ],
+  "story_h": "One tap, the right moment",
+  "story": [
+   "The ball travels in a straight line until it hits something. Break blocks to clear the path, reach the grey goal block to finish the level, and avoid sending the ball out of the play area.",
+   "Want a small, polished mobile game like this? See <a href=\"services.html\">Unity mobile development services</a> or read the <a href=\"blog/mobile-game-optimization.html\">mobile optimisation guide</a>."
+  ],
+  "ctas": [
+   [
+    "Download on itch.io",
+    "https://dharmikgohil.itch.io/hook-shot"
+   ]
+  ],
+  "faqs": [
+   [
+    "How do you play Hook Shot?",
+    "Tap to launch the ball in its current rotating direction, destroy blocks that stand in the way and reach the grey goal block to complete each level."
+   ],
+   [
+    "How long did Hook Shot take to build?",
+    "About six hours, as a game programming test. The focus was clean C# architecture and a polished feel rather than a large number of levels."
+   ],
+   [
+    "What platforms is Hook Shot available on?",
+    "The itch.io page offers a free download for Android and macOS. It was built with Unity 2022.3 LTS."
+   ],
+   [
+    "Can Dharmik Gohil build custom mobile games like Hook Shot for clients?",
+    "Yes. Simple 2D Unity mobile games start from ₹25,000 (or equivalent USD/EUR) with a typical 4–8 week delivery timeline."
+   ]
+  ],
+  "status": "Released",
+  "video": "assets/img/portfolio/hook-shot.mp4",
+  "cover": "assets/img/portfolio/hookshot-cover.webp"
+ },
+ "game7": {
+  "title": "Bloom Loop | Unity Colour-Matching Puzzle Game | Dharmik Gohil",
+  "description": "Bloom Loop is a free offline colour-matching puzzle for Android made in Unity 6: send bees around a vine loop, clear flowers by colour and keep the hive from jamming.",
+  "name": "Bloom Loop",
+  "deck": "A calm, offline colour-matching puzzle for mobile: tap a bee, watch it loop the garden and pop every flower of its colour.",
+  "gallery": [
+   [
+    "assets/img/portfolio/bloom-loop-cover.webp",
+    "Bloom Loop home, gameplay and garden map screens"
+   ],
+   [
+    "assets/img/portfolio/bloom-loop-screens.webp",
+    "Bloom Loop level preview, level failed and settings screens"
+   ]
+  ],
+  "eng_h": "Deterministic Puzzle Simulation & Level Tooling",
+  "eng": "Each bee flies one clockwise lap and fires pollen inward, clearing only the first flower it can see in that line and only if the colours match. Built in <strong>Unity 6</strong> with <strong>C#</strong>, the rules run as a deterministic simulation, so the same launch order always gives the same result.",
+  "features": [
+   [
+    "30 levels, five chapters",
+    "Boards grow from 6×6 with two colours to 14×14 with six, and every level is checked to be solvable without boosters."
+   ],
+   [
+    "Colour-safe design",
+    "Six colours, each paired with its own shape, so colour is never the only cue."
+   ],
+   [
+    "Boosters",
+    "Shuffle, Pollen Burst and Extra Dock help rescue a tight board."
+   ],
+   [
+    "Tooling and tests",
+    "A custom level generator and solver, plus Unity EditMode tests for levels and save data."
+   ]
+  ],
+  "facts": [
+   [
+    "Category",
+    "Mobile 2D Puzzle Game"
+   ],
+   [
+    "Engine",
+    "Unity 6 &amp; C#"
+   ],
+   [
+    "Platform",
+    "Android (portrait, offline)"
+   ],
+   [
+    "Status",
+    "Released"
+   ],
+   [
+    "Developer",
+    "<a href=\"about.html\">Dharmik Gohil</a>"
+   ],
+   [
+    "Download",
+    "<a href=\"https://dharmikgohil.itch.io/bloom-loop\">Free APK on itch.io (about 30 MB)</a>"
+   ]
+  ],
+  "story_h": "Plan the Order, Clear the Garden",
+  "story": [
+   "Bees with ammo left after a lap park in five honeycomb docks. If a returning bee finds no free dock, the hive jams. Failure has one clear cause, and retry is instant.",
+   "No lives and no energy timer: the pressure comes from planning, not from waiting.",
+   "Want a mobile game like this built? See <a href=\"services.html\">Unity mobile development services</a>."
+  ],
+  "ctas": [
+   [
+    "Download free on itch.io",
+    "https://dharmikgohil.itch.io/bloom-loop"
+   ]
+  ],
+  "faqs": [
+   [
+    "What kind of game is Bloom Loop?",
+    "Bloom Loop is a portrait, offline colour-matching puzzle for mobile, Android first, with a flower garden and bee theme."
+   ],
+   [
+    "Can I play Bloom Loop today?",
+    "Yes. The Android APK is a free download on itch.io. It plays fully offline, with no forced ads and no energy timers."
+   ],
+   [
+    "Is Bloom Loop accessible for colour-blind players?",
+    "Yes. Every colour is paired with its own shape on flowers, bees and badges, and there are toggles for colour symbols, reduced motion and haptics."
+   ]
+  ],
+  "status": "Released",
+  "video": null,
+  "cover": "assets/img/portfolio/bloom-loop-cover.webp"
+ },
+ "game8": {
+  "title": "Candy Crown | Unity Match-3 Puzzle Game | Dharmik Gohil",
+  "description": "Candy Crown is a Unity 6 match-3 puzzle adventure with 10,000 procedurally generated levels, special candies, boosters and an offline-first cloud save backend.",
+  "name": "Candy Crown",
+  "deck": "A sweet match-3 adventure across a candy kingdom, with 10,000 procedurally generated levels.",
+  "gallery": [
+   [
+    "assets/img/portfolio/candy-crown-cover.webp",
+    "Candy Crown title art"
+   ],
+   [
+    "assets/img/portfolio/candy-crown-gameplay.webp",
+    "Candy Crown match-3 gameplay"
+   ],
+   [
+    "assets/img/portfolio/candy-crown-map.webp",
+    "Candy Crown level map"
+   ]
+  ],
+  "eng_h": "Pure C# Match-3 Engine & Procedural Levels",
+  "eng": "The match-3 engine, level generator and simulator are plain <strong>C#</strong> with no UnityEngine dependency, which keeps the rules testable on their own. <strong>Unity 6</strong> handles the views, popups and game flow.",
+  "features": [
+   [
+    "10,000 levels",
+    "Generated from one tuning file, with move budgets and star scores baked ahead of time."
+   ],
+   [
+    "Special candies",
+    "Striped, wrapped and colour bombs, plus boosters and chain combos."
+   ],
+   [
+    "Full game loop",
+    "Level map, daily rewards, lives, coins, gems, shop and leaderboard."
+   ],
+   [
+    "Offline first",
+    "Progress saves locally and syncs with a backend when a server is available."
+   ]
+  ],
+  "facts": [
+   [
+    "Category",
+    "Mobile Match-3 Puzzle Game"
+   ],
+   [
+    "Engine",
+    "Unity 6 (URP) &amp; C#"
+   ],
+   [
+    "Platform",
+    "Mobile (portrait)"
+   ],
+   [
+    "Status",
+    "In development"
+   ],
+   [
+    "Developer",
+    "<a href=\"about.html\">Dharmik Gohil</a>"
+   ]
+  ],
+  "story_h": "Swap, Match, Sparkle",
+  "story": [
+   "Explore a kingdom of candy towns and chocolate mountains, clear level goals within a move limit and collect up to three stars.",
+   "Purchases and rewarded ads currently run in test mode while the game is in development.",
+   "Want a mobile game like this built? See <a href=\"services.html\">Unity mobile development services</a>."
+  ],
+  "ctas": [
+   [
+    "Ask for a Demo",
+    "contact.html"
+   ]
+  ],
+  "faqs": [
+   [
+    "How many levels does Candy Crown have?",
+    "Candy Crown has 10,000 levels generated procedurally from a tuning file."
+   ],
+   [
+    "Can I play Candy Crown today?",
+    "Candy Crown is in development and has no public store release yet. Get in touch through the contact page for a demo."
+   ]
+  ],
+  "status": "In development",
+  "video": "assets/img/portfolio/candy-crown.mp4",
+  "cover": "assets/img/portfolio/candy-crown-cover.webp"
+ },
+ "game9": {
+  "title": "Ludo Boom King | Unity Online Multiplayer Ludo Game | Dharmik Gohil",
+  "description": "Ludo Boom King is a Unity 6 mobile Ludo game with online matches, private friend rooms, vs computer and pass-and-play, backed by a custom Node.js game server.",
+  "name": "Ludo Boom King",
+  "deck": "Mobile Ludo with online matches, friend rooms, computer opponents and pass-and-play on one phone.",
+  "gallery": [
+   [
+    "assets/img/portfolio/ludo-boom-king-cover.webp",
+    "Ludo Boom King logo art"
+   ],
+   [
+    "assets/img/portfolio/ludo-boom-king-home.webp",
+    "Ludo Boom King home screen with game modes"
+   ]
+  ],
+  "eng_h": "Authoritative Multiplayer Server",
+  "eng": "The <strong>Unity 6</strong> client talks to a custom <strong>Node.js</strong> and <strong>Express</strong> server backed by <strong>SQLite</strong>. The server owns accounts, the economy and matches, so a modified client cannot grant itself coins.",
+  "features": [
+   [
+    "Four ways to play",
+    "Online, private friend rooms by code, vs computer and pass-and-play."
+   ],
+   [
+    "Accounts and economy",
+    "JWT sign-in, coins and diamonds, inventory, daily rewards, friends, chat and leaderboards."
+   ],
+   [
+    "Live-game services",
+    "In-app purchases, ad mediation and analytics with a consent popup first."
+   ],
+   [
+    "Own UI kit",
+    "Built on a custom Ludo interface kit, also showcased as <a href=\"ludo-game-ui.html\">Ludo Game UI</a>."
+   ]
+  ],
+  "facts": [
+   [
+    "Category",
+    "Mobile Multiplayer Board Game"
+   ],
+   [
+    "Engine",
+    "Unity 6 &amp; C#"
+   ],
+   [
+    "Platform",
+    "Android"
+   ],
+   [
+    "Status",
+    "Released"
+   ],
+   [
+    "Developer",
+    "<a href=\"about.html\">Dharmik Gohil</a>"
+   ],
+   [
+    "Download",
+    "<a href=\"https://play.google.com/store/apps/details?id=com.hewncraftstudio.ludoboomking\">Google Play</a>"
+   ]
+  ],
+  "story_h": "Roll, Race & Boom",
+  "story": [
+   "Move all four tokens home before your opponents, in two or four player matches.",
+   "The game is published on Google Play by Hewn Craft Studio.",
+   "Want a mobile game like this built? See <a href=\"services.html\">Unity mobile development services</a>."
+  ],
+  "ctas": [
+   [
+    "Get it on Google Play",
+    "https://play.google.com/store/apps/details?id=com.hewncraftstudio.ludoboomking"
+   ]
+  ],
+  "faqs": [
+   [
+    "Does Ludo Boom King support online multiplayer?",
+    "Yes. It has online matches and private friend rooms, run by a custom game server, plus vs computer and pass-and-play modes."
+   ],
+   [
+    "Can I play Ludo Boom King today?",
+    "Yes. Ludo Boom King is available on Google Play for Android."
+   ]
+  ],
+  "status": "Released",
+  "video": null,
+  "cover": "assets/img/portfolio/ludo-boom-king-cover.webp"
+ }
+}

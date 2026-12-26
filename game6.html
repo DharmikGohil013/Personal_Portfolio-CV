@@ -1,471 +1,147 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta name="google-adsense-account" content="ca-pub-4658801537271443">
-  <!-- Google tag (gtag.js) -->
-  <link rel="stylesheet" href="/assets/css/analytics-consent.css?v=20261222.4">
-  <script src="/assets/js/analytics-consent.js?v=20261223.1" defer></script>
-
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4658801537271443" crossorigin="anonymous"></script>
   <meta charset="utf-8">
   <!-- theme:head -->
   <script src="assets/js/theme.js?v=20261221.2"></script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
   <!-- /theme:head -->
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Hook Shot | Unity 2D Mobile Grappling Game | Dharmik Gohil</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>(function(d){if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('motion-ok');setTimeout(function(){if(!window.__motionReady)d.classList.remove('motion-ok')},4500)}})(document.documentElement)</script>
+  <noscript><style>[data-reveal],[data-kinetic]{opacity:1!important;transform:none!important;clip-path:none!important}.post-cover{clip-path:none!important;animation:none!important}</style></noscript>
+  <title>Hook Shot | Unity Mobile Puzzle Game | Dharmik Gohil</title>
 
-  <!-- Favicons - Dharmik Gohil Logo -->
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/dlogo.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/dlogo.png">
-  <link rel="shortcut icon" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="152x152" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="144x144" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="120x120" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="114x114" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="76x76" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="72x72" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="60x60" href="assets/img/dlogo.png">
-  <link rel="apple-touch-icon" sizes="57x57" href="assets/img/dlogo.png">
-  <meta name="msapplication-TileImage" content="assets/img/dlogo.png">
-  <meta name="msapplication-TileColor" content="#2d89ef">
-  <meta name="theme-color" content="#2d89ef">
-  <meta name="apple-mobile-web-app-title" content="Dharmik Gohil">
-  <meta name="application-name" content="Dharmik Gohil">
+  <meta name="author" content="Dharmik Gohil">
+  <meta name="theme-color" content="#f2f0eb">
 
-  <!-- Resource Hints -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
-  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
-  <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+  <link rel="author" href="https://www.linkedin.com/in/dharmikgohil086/">
 
-  <!-- Critical CSS (render-blocking - needed for first paint) -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- Consolidated Stylesheets (Synchronized for Robust Offline & Local Protocol compatibility) -->
-  <link href="index.css" rel="stylesheet">
-  <link href="assets/css/responsive-global.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-  <!-- Custom Styles (Brutalist Swiper & Details overrides) -->
-  <style>
-    /* Clean overrides to integrate Swiper and details elements with Broadsheet Editorial design */
-    .portfolio-details {
-      padding: 3rem 0 !important;
-      position: relative;
-      background: transparent !important;
-    }
-    
-    .portfolio-details-slider {
-      border: 4px solid var(--ink) !important;
-      box-shadow: 8px 8px 0px var(--ink) !important;
-      background: var(--ink) !important;
-      margin-bottom: 2rem;
-    }
-
-    /* Restore standard Swiper horizontal sliding layout on details pages (overriding index.css list styling) */
-    .portfolio-details-slider.swiper {
-      overflow: hidden !important;
-      display: block !important;
-    }
-    
-    .portfolio-details-slider .swiper-wrapper {
-      display: flex !important;
-      flex-direction: row !important;
-      overflow: visible !important;
-    }
-    
-    .portfolio-details-slider .swiper-slide {
-      width: 100% !important;
-      flex-shrink: 0 !important;
-      margin-bottom: 0 !important;
-    }
-
-    /* Pagination flex logic defined below */
-
-    .portfolio-details-slider .swiper-button-prev,
-    .portfolio-details-slider .swiper-button-next {
-      display: flex !important;
-    }
-
-    .portfolio-details-slider img {
-      width: 100% !important;
-      height: auto !important;
-      object-fit: cover !important;
-      filter: grayscale(0.2) contrast(1.1) !important;
-      transition: filter 0.3s ease !important;
-      border-radius: 0 !important;
-    }
-
-    .portfolio-details-slider img:hover {
-      filter: grayscale(0) contrast(1) !important;
-    }
-
-    .portfolio-details-slider .swiper-pagination {
-      display: flex !important;
-      justify-content: center !important;
-      align-items: center !important;
-      gap: 10px !important;
-      position: relative !important;
-      margin: 1.5rem auto 0 auto !important;
-      bottom: 0 !important;
-      height: 24px !important;
-      width: 100% !important;
-      overflow: visible !important;
-      z-index: 10 !important;
-    }
-
-    .portfolio-details-slider .swiper-pagination-bullet {
-      background: var(--ink) !important;
-      opacity: 0.35 !important;
-      width: 12px !important;
-      height: 12px !important;
-      border-radius: 0 !important; /* Brutalist sharp blocks */
-      transition: all 0.2s ease !important;
-      margin: 0 !important; /* Reset default Swiper bullet margins for flex gap */
-      cursor: pointer !important;
-      display: inline-block !important;
-    }
-
-    .portfolio-details-slider .swiper-pagination-bullet-active {
-      background: var(--crimson) !important;
-      opacity: 1 !important;
-      box-shadow: 2px 2px 0px var(--ink) !important;
-      transform: translate(-1px, -1px) !important;
-    }
-
-    .portfolio-info {
-      border: 2px solid var(--ink) !important;
-      box-shadow: 6px 6px 0px var(--ink) !important;
-      padding: 1.5rem !important;
-      background: var(--paper) !important;
-      margin-bottom: 2rem;
-    }
-
-    .portfolio-info h3 {
-      font-family: var(--font-display) !important;
-      font-size: 1.8rem !important;
-      text-transform: uppercase !important;
-      letter-spacing: 0.05em !important;
-      border-bottom: 2px solid var(--ink) !important;
-      padding-bottom: 0.5rem !important;
-      margin-bottom: 1rem !important;
-    }
-
-    .portfolio-info ul {
-      list-style: none !important;
-      padding: 0 !important;
-      margin: 0 !important;
-    }
-
-    .portfolio-info ul li {
-      padding: 0.5rem 0 !important;
-      border-bottom: 1px solid var(--rule) !important;
-      font-family: var(--font-mono) !important;
-      font-size: 13px !important;
-    }
-
-    .portfolio-info ul li:last-child {
-      border-bottom: none !important;
-    }
-
-    .portfolio-info ul li strong {
-      color: var(--crimson) !important;
-      text-transform: uppercase !important;
-      font-size: 11px !important;
-      letter-spacing: 0.05em !important;
-      display: inline-block;
-      width: 120px;
-    }
-
-    .portfolio-info ul li a {
-      color: var(--ink) !important;
-      text-decoration: none !important;
-      border-bottom: 1px dashed var(--crimson) !important;
-      font-weight: bold !important;
-    }
-
-    .portfolio-info ul li a:hover {
-      color: var(--crimson) !important;
-      border-bottom-style: solid !important;
-    }
-
-    .portfolio-description h2 {
-      font-family: var(--font-display) !important;
-      font-size: 2.2rem !important;
-      text-transform: uppercase !important;
-      margin-bottom: 1rem !important;
-      border-bottom: 2px solid var(--ink) !important;
-      padding-bottom: 0.25rem !important;
-    }
-
-    .portfolio-description p {
-        margin-bottom: 20px;
-      }
-    }
-  </style>
-
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet"></noscript>
-  <link rel="preload" href="index.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link href="index.css" rel="stylesheet"></noscript>
-  <link href="assets/css/blog-post.css" rel="stylesheet">
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
-  <!-- ======================================================= -->
-  
-  <!-- ======================================================= -->
-
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/icon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="assets/img/icons/icon-192.png"><link rel="apple-touch-icon" href="assets/img/icons/icon-180.png">
+  <link rel="alternate" type="application/rss+xml" title="Dharmik Gohil – Blog" href="https://dharmikgohil.xyz/feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,900;1,900&display=swap">
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="assets/css/responsive-global.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/vendor/glightbox/css/glightbox.min.css">
   <link rel="stylesheet" href="assets/css/global-multilingual.css">
-
-<meta name="description" content="Play Hook Shot, a fast-paced Unity 2D mobile grappling hook physics game with intuitive touch swing controls built by Dharmik Gohil.">
+  <link rel="stylesheet" href="assets/css/blog-post.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261226.2">
+  <meta name="google-adsense-account" content="ca-pub-4658801537271443">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4658801537271443" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/css/analytics-consent.css?v=20261222.4">
+  <script src="/assets/js/analytics-consent.js?v=20261223.1" defer></script>
+  
+<meta name="description" content="Hook Shot is a top-down Unity puzzle game for Android: time the rotating launch direction, break blocks and guide the ball to the goal. Free on itch.io.">
 <link rel="canonical" href="https://dharmikgohil.xyz/game6.html">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Dharmik Gohil">
 <meta property="og:url" content="https://dharmikgohil.xyz/game6.html">
-<meta property="og:title" content="Hook Shot | Unity 2D Mobile Grappling Game | Dharmik Gohil">
-<meta property="og:description" content="Play Hook Shot, a fast-paced Unity 2D mobile grappling hook physics game with intuitive touch swing controls built by Dharmik Gohil.">
+<meta property="og:title" content="Hook Shot | Unity Mobile Puzzle Game | Dharmik Gohil">
+<meta property="og:description" content="Hook Shot is a top-down Unity puzzle game for Android: time the rotating launch direction, break blocks and guide the ball to the goal. Free on itch.io.">
 <meta property="og:image" content="https://dharmikgohil.xyz/assets/img/portfolio/hookshot-cover.webp">
-<meta property="og:image:alt" content="Hook Shot Unity 2D mobile grappling hook game by Dharmik Gohil">
+<meta property="og:image:alt" content="Hook Shot mobile puzzle game by Dharmik Gohil">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@Dharmik086">
 <meta name="twitter:creator" content="@Dharmik086">
-<meta name="twitter:title" content="Hook Shot | Unity 2D Mobile Grappling Game | Dharmik Gohil">
-<meta name="twitter:description" content="Play Hook Shot, a fast-paced Unity 2D mobile grappling hook physics game with intuitive touch swing controls built by Dharmik Gohil.">
+<meta name="twitter:title" content="Hook Shot | Unity Mobile Puzzle Game | Dharmik Gohil">
+<meta name="twitter:description" content="Hook Shot is a top-down Unity puzzle game for Android: time the rotating launch direction, break blocks and guide the ball to the goal. Free on itch.io.">
 <meta name="twitter:image" content="https://dharmikgohil.xyz/assets/img/portfolio/hookshot-cover.webp">
-<meta name="twitter:image:alt" content="Hook Shot Unity 2D mobile grappling hook game by Dharmik Gohil">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://dharmikgohil.xyz/#person", "name": "Dharmik Gohil", "alternateName": ["dharmikgohil", "gohil dharmik", "Dharmik Gohil Unity Developer"], "url": "https://dharmikgohil.xyz/about.html", "jobTitle": "Unity Game Developer, Multiplayer & XR Engineer", "description": "Unity game developer, multiplayer networking engineer, and XR/full-stack developer based in Surat, Gujarat, India. Builds Unity 2D/3D games, Photon PUN/Fusion multiplayer systems, OpenXR/AR Foundation apps, and MERN web applications for clients worldwide.", "image": "https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg", "email": "mailto:dharmikgohil.work@gmail.com", "telephone": "+91-9624105887", "address": {"@type": "PostalAddress", "streetAddress": "7, Dharmanandan Bungalows, Katargam", "addressLocality": "Surat", "addressRegion": "Gujarat", "postalCode": "395004", "addressCountry": "IN"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "CHARUSAT University (DEPSTAR College)", "sameAs": "https://www.charusat.ac.in/"}, "worksFor": {"@type": "Organization", "name": "Qevaron Technology", "url": "https://www.qevaron.com/"}, "knowsAbout": ["Unity 6", "Unity 3D Game Development", "Unity 2D Game Development", "C# Game Programming", "Photon PUN", "Photon Fusion", "Multiplayer Networking", "WebSockets", "Unity XR Interaction Toolkit", "OpenXR", "AR Foundation", "Meta Quest SDK", "Mobile Game Optimization", "Universal Render Pipeline (URP)", "Game UI/UX Design (Figma)", "React.js", "Node.js", "MongoDB", "WebGL / HTML5 Games"], "award": ["IIT Bombay Techfest 2025 Winner", "Code Raider Clash 1st Rank", "Hack-A-Vation Winner", "CHARUSAT Expo 3.0 Featured Project (Mavericks Battlegrounds)", "Global Game Jam 2026 Participant"], "sameAs": ["https://github.com/DharmikGohil013", "https://www.linkedin.com/in/dharmikgohil086/", "https://x.com/Dharmik086", "https://dharmikgohil.itch.io/", "https://play.google.com/store/apps/details?id=com.dharmikgohilfun.crossout"]}, {"@type": "WebSite", "@id": "https://dharmikgohil.xyz/#website", "url": "https://dharmikgohil.xyz/", "name": "Dharmik Gohil", "inLanguage": "en", "publisher": {"@id": "https://dharmikgohil.xyz/#person"}}, {"@type": "WebPage", "@id": "https://dharmikgohil.xyz/game6.html#webpage", "url": "https://dharmikgohil.xyz/game6.html", "name": "Hook Shot | Unity 2D Mobile Grappling Game | Dharmik Gohil", "description": "Play Hook Shot, a fast-paced Unity 2D mobile grappling hook physics game with intuitive touch swing controls built by Dharmik Gohil.", "inLanguage": "en", "isPartOf": {"@id": "https://dharmikgohil.xyz/#website"}, "about": {"@id": "https://dharmikgohil.xyz/#person"}, "mainEntity": {"@id": "https://dharmikgohil.xyz/game6.html#game"}}, {"@type": ["SoftwareApplication", "VideoGame"], "@id": "https://dharmikgohil.xyz/game6.html#game", "name": "Hook Shot", "url": "https://dharmikgohil.xyz/game6.html", "description": "Play Hook Shot, a fast-paced Unity 2D mobile grappling hook physics game with intuitive touch swing controls built by Dharmik Gohil.", "image": "https://dharmikgohil.xyz/assets/img/portfolio/hookshot-cover.webp", "applicationCategory": "GameApplication", "operatingSystem": "Android, iOS, Web Browser", "gamePlatform": ["Android", "Mobile", "WebGL"], "genre": ["2D Physics", "Grappling Arcade", "Mobile Action"], "author": {"@id": "https://dharmikgohil.xyz/#person"}, "publisher": {"@id": "https://dharmikgohil.xyz/#person"}, "datePublished": "2025-02-01", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://dharmikgohil.itch.io/hook-shot"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dharmikgohil.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://dharmikgohil.xyz/portfolio.html"}, {"@type": "ListItem", "position": 3, "name": "Hook Shot", "item": "https://dharmikgohil.xyz/game6.html"}]}, {"@type": "FAQPage", "@id": "https://dharmikgohil.xyz/game6.html#faq", "mainEntity": [{"@type": "Question", "name": "How are the grappling hook physics built in Hook Shot?", "acceptedAnswer": {"@type": "Answer", "text": "Hook Shot uses Unity 2D Rigidbody2D velocity conservation paired with dynamic DistanceJoint2D / SpringJoint2D anchors and a C# LineRenderer tether so swings feel smooth and responsive on touchscreens."}}, {"@type": "Question", "name": "What platforms is Hook Shot designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Hook Shot is built specifically for mobile touch devices (Android and iOS portrait/landscape sessions) and is playable via Dharmik Gohil's itch.io page."}}, {"@type": "Question", "name": "Can Dharmik Gohil build custom mobile physics games like Hook Shot for clients?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Simple 2D Unity mobile games start from ₹25,000 (or equivalent USD/EUR) with a typical 4–8 week delivery timeline including store optimization and 60 FPS profiling."}}]}]}</script>
+<meta name="twitter:image:alt" content="Hook Shot mobile puzzle game by Dharmik Gohil">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://dharmikgohil.xyz/#person", "name": "Dharmik Gohil", "alternateName": ["dharmikgohil", "gohil dharmik", "Dharmik Gohil Unity Developer"], "url": "https://dharmikgohil.xyz/about.html", "jobTitle": "Unity Game Developer, Multiplayer & XR Engineer", "description": "Unity game developer, multiplayer networking engineer, and XR/full-stack developer based in Surat, Gujarat, India. Builds Unity 2D/3D games, Photon PUN/Fusion multiplayer systems, OpenXR/AR Foundation apps, and MERN web applications for clients worldwide.", "image": "https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg", "email": "mailto:dharmikgohil.work@gmail.com", "telephone": "+91-9624105887", "address": {"@type": "PostalAddress", "streetAddress": "7, Dharmanandan Bungalows, Katargam", "addressLocality": "Surat", "addressRegion": "Gujarat", "postalCode": "395004", "addressCountry": "IN"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "CHARUSAT University (DEPSTAR College)", "sameAs": "https://www.charusat.ac.in/"}, "worksFor": {"@type": "Organization", "name": "Qevaron Technology", "url": "https://www.qevaron.com/"}, "knowsAbout": ["Unity 6", "Unity 3D Game Development", "Unity 2D Game Development", "C# Game Programming", "Photon PUN", "Photon Fusion", "Multiplayer Networking", "WebSockets", "Unity XR Interaction Toolkit", "OpenXR", "AR Foundation", "Meta Quest SDK", "Mobile Game Optimization", "Universal Render Pipeline (URP)", "Game UI/UX Design (Figma)", "React.js", "Node.js", "MongoDB", "WebGL / HTML5 Games"], "award": ["IIT Bombay Techfest 2025 Winner", "Code Raider Clash 1st Rank", "Hack-A-Vation Winner", "CHARUSAT Expo 3.0 Featured Project (Mavericks Battlegrounds)", "Global Game Jam 2026 Participant"], "sameAs": ["https://github.com/DharmikGohil013", "https://www.linkedin.com/in/dharmikgohil086/", "https://x.com/Dharmik086", "https://dharmikgohil.itch.io/", "https://play.google.com/store/apps/details?id=com.dharmikgohilfun.crossout"]}, {"@type": "WebSite", "@id": "https://dharmikgohil.xyz/#website", "url": "https://dharmikgohil.xyz/", "name": "Dharmik Gohil", "inLanguage": "en", "publisher": {"@id": "https://dharmikgohil.xyz/#person"}}, {"@type": "WebPage", "@id": "https://dharmikgohil.xyz/game6.html#webpage", "url": "https://dharmikgohil.xyz/game6.html", "name": "Hook Shot | Unity Mobile Puzzle Game | Dharmik Gohil", "description": "Hook Shot is a top-down Unity puzzle game for Android: time the rotating launch direction, break blocks and guide the ball to the goal. Free on itch.io.", "inLanguage": "en", "isPartOf": {"@id": "https://dharmikgohil.xyz/#website"}, "about": {"@id": "https://dharmikgohil.xyz/#person"}, "mainEntity": {"@id": "https://dharmikgohil.xyz/game6.html#game"}}, {"@type": ["SoftwareApplication", "VideoGame"], "@id": "https://dharmikgohil.xyz/game6.html#game", "name": "Hook Shot", "url": "https://dharmikgohil.xyz/game6.html", "description": "Hook Shot is a top-down Unity puzzle game for Android: time the rotating launch direction, break blocks and guide the ball to the goal. Free on itch.io.", "image": "https://dharmikgohil.xyz/assets/img/portfolio/hookshot-cover.webp", "applicationCategory": "GameApplication", "operatingSystem": "Android, macOS", "gamePlatform": ["Android", "macOS"], "genre": ["Puzzle", "Timing", "Mobile Arcade"], "author": {"@id": "https://dharmikgohil.xyz/#person"}, "publisher": {"@id": "https://dharmikgohil.xyz/#person"}, "datePublished": "2025-02-01", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://dharmikgohil.itch.io/hook-shot"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dharmikgohil.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://dharmikgohil.xyz/portfolio.html"}, {"@type": "ListItem", "position": 3, "name": "Hook Shot", "item": "https://dharmikgohil.xyz/game6.html"}]}, {"@type": "FAQPage", "@id": "https://dharmikgohil.xyz/game6.html#faq", "mainEntity": [{"@type": "Question", "name": "How do you play Hook Shot?", "acceptedAnswer": {"@type": "Answer", "text": "Tap to launch the ball in its current rotating direction, destroy blocks that stand in the way and reach the grey goal block to complete each level."}}, {"@type": "Question", "name": "How long did Hook Shot take to build?", "acceptedAnswer": {"@type": "Answer", "text": "About six hours, as a game programming test. The focus was clean C# architecture and a polished feel rather than a large number of levels."}}, {"@type": "Question", "name": "What platforms is Hook Shot available on?", "acceptedAnswer": {"@type": "Answer", "text": "The itch.io page offers a free download for Android and macOS. It was built with Unity 2022.3 LTS."}}, {"@type": "Question", "name": "Can Dharmik Gohil build custom mobile games like Hook Shot for clients?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Simple 2D Unity mobile games start from ₹25,000 (or equivalent USD/EUR) with a typical 4–8 week delivery timeline."}}]}]}</script>
 </head>
-
-<body class="index-page">
-  <div class="custom-cursor"></div>
-
-  <main class="main">
-
-    <!-- Broadsheet Masthead (Header) -->
-    <!-- Broadsheet Masthead (Header) -->
-    <!-- Broadsheet Masthead (Header) -->
-    <header class="masthead container">
-      <div class="masthead-top">
-        <div>EST. 2006 · SURAT, GUJARAT, INDIA · 🌐 GLOBAL REMOTE <button type="button" class="masthead-lang-trigger" aria-label="Choose from 200+ Languages">🌐 200+ LANGUAGES</button></div>
-        <div class="text-end">VOL. 1.0 · THE DHARMIK GOHIL CHRONICLE</div>
-      </div>
-      <div class="masthead-main">
-        <p class="masthead-brand">Dh<span class="accent-text">a</span>rmik Gohil</p>
-      </div>
-      <div class="masthead-nav-bar">
-        <nav class="nav-links">
-          <a href="index.html">HOME</a> · 
-          <a href="services.html">ABILITIES</a> · 
-          
-          <div class="nav-dropdown">
-            <span class="dropdown-trigger">MY GAMES <span class="arrow-down">▼</span></span>
-            <div class="dropdown-content">
-              <a href="https://dharmikgohil.itch.io/mavericks-battlegrounds" target="_blank">MAVERICKS BATTLEGROUND</a>
-              <a href="https://dharmik086.itch.io/floppy-bird-860" target="_blank">FLOPPY BIRD</a>
-              <a href="https://dharmikgohil.itch.io/facade" target="_blank">FACADE</a>
-              <a href="https://dharmikgohil.itch.io/go-galaxy" target="_blank">GO GALAXY</a>
-              <a href="https://dharmikgohil.itch.io/drone-training" target="_blank">DRONE TRAINING</a>
-              <a href="https://dharmikgohil.itch.io/hook-shot" target="_blank">HOOK SHOT</a>
-              <a href="https://lowxena.dharmikgohil.art/" target="_blank">LOWXENA</a>
-            </div>
-          </div> · 
-          
-          <div class="nav-dropdown">
-            <span class="dropdown-trigger">LIVE PROJECTS <span class="arrow-down">▼</span></span>
-            <div class="dropdown-content">
-              <a href="assets/Fit Sync.apk" download>FITSYNC APP (APK)</a>
-              <a href="https://actify.dharmikgohil.art/" target="_blank">ACTIFY</a>
-              <a href="https://learnlink.dharmikgohil.art" target="_blank">LEARN LINK</a>
-              <a href="https://www.playzyy.me/" target="_blank">GDGS GAMES</a>
-              <a href="http://flipcart.dharmikgohil.art/" target="_blank">FLIPKART CLONE</a>
-              <a href="http://krishna.dharmikgohil.art/" target="_blank">KRISHNA CONSTRUCTION</a>
-              <a href="https://fkm.vercel.app/" target="_blank">WIFI SERVICE</a>
-            </div>
-          </div> · 
-          
-          <a href="Achivemtn.html">ACHIEVEMENTS</a> · 
-          <a href="blog.html">BLOG</a> · 
-          <a href="contact.html">CONTACT</a> · 
-          <a href="assets/img/Dharmik Gohil Game Desginer.pdf" target="_blank">RESUME</a>
-        </nav>
-        <div class="social-links-minimal">
-
-          <a href="https://github.com/DharmikGohil013" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
-          <a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-          <a href="https://x.com/Dharmik086" target="_blank" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
-          <a href="https://dharmikgohil.itch.io/" target="_blank" aria-label="Itch.io"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;"><path d="M10.387 1.414c-1.34.02-2.887.235-4.238.653C2.863 3.085.922 5.378.13 8.358c-.378 1.423-.197 2.766.453 3.961.503.926 1.34 1.636 2.378 1.996.126.044.254.088.384.133L5 18h14l1.656-3.553c.13-.044.258-.088.385-.133 1.037-.36 1.874-1.07 2.377-1.996.65-1.195.83-2.538.453-3.961-.793-2.98-2.734-5.273-6.02-6.29-1.35-.42-2.898-.633-4.238-.653h-.626zm1.096 4.707c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.789 0-3.24-1.45-3.24-3.24 0-1.79 1.451-3.24 3.24-3.24zm-6.48 1.08c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.79 0-3.24-1.45-3.24-3.24 0-1.79 1.45-3.24 3.24-3.24z"/></svg></a>
-          <a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener noreferrer" aria-label="Fiverr" title="Hire me on Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a>
+<body class="blog-post-page index-page pg">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="sh-brand" href="index.html" aria-label="Dharmik Gohil, home">Dh<b>a</b>rmik Gohil</a>
+    <nav class="sh-nav" aria-label="Primary">
+      <div class="sh-item" data-menu><a class="sh-link" href="portfolio.html" aria-current="page">Projects</a><button type="button" class="sh-caret" aria-expanded="false" aria-controls="sh-projects" aria-label="Show projects menu"><i class="bi bi-chevron-down" aria-hidden="true"></i></button><div class="sh-panel" id="sh-projects"><div class="sh-cols"><div class="sh-wide"><p class="sh-head">Case studies</p><ul class="sh-two"><li><a href="game4.html">Mavericks Battlegrounds<small>Unity 6 multiplayer FPS</small></a></li><li><a href="game9.html">Ludo Boom King<small>On Google Play</small></a></li><li><a href="game7.html">Bloom Loop<small>Offline puzzle, free APK</small></a></li><li><a href="game8.html">Candy Crown<small>Match-3, in development</small></a></li><li><a href="game6.html">Hook Shot<small>Precision puzzle</small></a></li><li><a href="game3.html">MiniMario<small>2D platformer</small></a></li><li><a href="game1.html">Floppy Ball<small>One-tap arcade</small></a></li><li><a href="game2.html">Simple Car Game<small>3D driving prototype</small></a></li><li><a href="game5.html">Animal Hunting Game<small>3D wildlife simulation</small></a></li></ul></div><div><p class="sh-head">Design &amp; concepts</p><ul><li><a href="mb-the-pack-unites.html">The Pack Unites<small>Mavericks 2.0 preview</small></a></li><li><a href="ludo-game-ui.html">Ludo Game UI<small>Figma client work</small></a></li><li><a href="logo.html">Logo &amp; poster design<small>Brand and print</small></a></li></ul><a class="sh-all" href="portfolio.html">All projects &rarr;</a></div><div><p class="sh-head">Play &amp; use live</p><ul><li><a href="https://play.google.com/store/apps/details?id=com.hewncraftstudio.ludoboomking" target="_blank" rel="noopener">Ludo Boom King<small>Google Play</small></a></li><li><a href="https://dharmikgohil.itch.io/bloom-loop" target="_blank" rel="noopener">Bloom Loop<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/go-galaxy" target="_blank" rel="noopener">Go Galaxy<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/facade" target="_blank" rel="noopener">Facade<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/skypilot" target="_blank" rel="noopener">Sky Pilot Trainer<small>itch.io</small></a></li><li><a href="https://lowxena.dharmikgohil.art/" target="_blank" rel="noopener">LowXena<small>Browser</small></a></li></ul></div></div></div></div>
+      <a class="sh-link" href="services.html">Services</a>
+      <a class="sh-link" href="about.html">About</a>
+      <a class="sh-link" href="Achivemtn.html">Achievements</a>
+      <div class="sh-item" data-menu><a class="sh-link" href="blog.html">Blog</a><button type="button" class="sh-caret" aria-expanded="false" aria-controls="sh-blog" aria-label="Show blog menu"><i class="bi bi-chevron-down" aria-hidden="true"></i></button><div class="sh-panel" id="sh-blog"><div class="sh-cols sh-cols-1"><div><p class="sh-head">Topics</p><ul><li><a href="blog/topics/unity-game-development.html">Unity<small>4 articles</small></a></li><li><a href="blog/topics/xr-vr-ar-development.html">XR<small>3 articles</small></a></li><li><a href="blog/topics/multiplayer-game-development.html">Multiplayer<small>4 articles</small></a></li><li><a href="blog/topics/web-development.html">Web<small>3 articles</small></a></li><li><a href="blog/topics/hackathons-and-events.html">Events<small>4 articles</small></a></li><li><a href="blog/topics/career-and-learning.html">Career<small>3 articles</small></a></li></ul><a class="sh-all" href="blog.html">All 16 articles &rarr;</a></div></div></div></div>
+    </nav>
+    <div class="sh-tools" data-theme-slot>
+      <button type="button" class="sh-search" data-open-search aria-label="Search the site"><i class="bi bi-search" aria-hidden="true"></i><span>Search</span><kbd>Ctrl K</kbd></button>
+      <button type="button" class="masthead-lang-trigger" aria-label="Choose language"></button>
+      <a class="sh-cta" href="contact.html">Hire me</a>
+      <button type="button" class="sh-menu" data-open-menu aria-haspopup="dialog"><span>Menu</span><i class="bi bi-list" aria-hidden="true"></i></button>
+    </div>
+  </header>
+  <dialog class="site-menu" id="siteMenu" aria-label="Site menu">
+    <div class="sm-top"><span class="sh-brand">Dh<b>a</b>rmik Gohil</span><button type="button" class="sm-close" data-close>Close <i class="bi bi-x-lg" aria-hidden="true"></i></button></div>
+    <button type="button" class="sm-search" data-open-search><i class="bi bi-search" aria-hidden="true"></i> Search projects, services, articles</button>
+    <nav aria-label="Menu">
+      <a href="index.html">Home</a>
+      <details open><summary>Projects</summary><ul><li><a href="portfolio.html"><strong>All projects</strong></a></li><li><a href="game4.html">Mavericks Battlegrounds<small>Unity 6 multiplayer FPS</small></a></li><li><a href="game9.html">Ludo Boom King<small>On Google Play</small></a></li><li><a href="game7.html">Bloom Loop<small>Offline puzzle, free APK</small></a></li><li><a href="game8.html">Candy Crown<small>Match-3, in development</small></a></li><li><a href="game6.html">Hook Shot<small>Precision puzzle</small></a></li><li><a href="game3.html">MiniMario<small>2D platformer</small></a></li><li><a href="game1.html">Floppy Ball<small>One-tap arcade</small></a></li><li><a href="game2.html">Simple Car Game<small>3D driving prototype</small></a></li><li><a href="game5.html">Animal Hunting Game<small>3D wildlife simulation</small></a></li><li><a href="mb-the-pack-unites.html">The Pack Unites<small>Mavericks 2.0 preview</small></a></li><li><a href="ludo-game-ui.html">Ludo Game UI<small>Figma client work</small></a></li><li><a href="logo.html">Logo &amp; poster design<small>Brand and print</small></a></li></ul></details>
+      <details><summary>Play live</summary><ul><li><a href="https://play.google.com/store/apps/details?id=com.hewncraftstudio.ludoboomking" target="_blank" rel="noopener">Ludo Boom King<small>Google Play</small></a></li><li><a href="https://dharmikgohil.itch.io/bloom-loop" target="_blank" rel="noopener">Bloom Loop<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/go-galaxy" target="_blank" rel="noopener">Go Galaxy<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/facade" target="_blank" rel="noopener">Facade<small>itch.io</small></a></li><li><a href="https://dharmikgohil.itch.io/skypilot" target="_blank" rel="noopener">Sky Pilot Trainer<small>itch.io</small></a></li><li><a href="https://lowxena.dharmikgohil.art/" target="_blank" rel="noopener">LowXena<small>Browser</small></a></li><li><a href="https://www.playzyy.me/" target="_blank" rel="noopener">Playzy<small>Browser</small></a></li><li><a href="https://actify.dharmikgohil.art/" target="_blank" rel="noopener">Actify<small>Web app</small></a></li></ul></details>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="Achivemtn.html">Achievements</a>
+      <details><summary>Blog</summary><ul><li><a href="blog.html"><strong>All articles</strong></a></li><li><a href="blog/topics/unity-game-development.html">Unity<small>4 articles</small></a></li><li><a href="blog/topics/xr-vr-ar-development.html">XR<small>3 articles</small></a></li><li><a href="blog/topics/multiplayer-game-development.html">Multiplayer<small>4 articles</small></a></li><li><a href="blog/topics/web-development.html">Web<small>3 articles</small></a></li><li><a href="blog/topics/hackathons-and-events.html">Events<small>4 articles</small></a></li><li><a href="blog/topics/career-and-learning.html">Career<small>3 articles</small></a></li></ul></details>
+      <a href="contact.html">Contact</a>
+      <a href="assets/img/Dharmik Gohil Game Desginer.pdf" target="_blank" rel="noopener">R&eacute;sum&eacute; (PDF)</a>
+    </nav>
+    <div class="sm-foot"><div class="social-row"><a href="https://github.com/DharmikGohil013" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a><a href="https://x.com/Dharmik086" target="_blank" rel="noopener" aria-label="X / Twitter" title="X / Twitter"><i class="bi bi-twitter-x" aria-hidden="true"></i></a><a href="https://www.instagram.com/dharmik.086/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a><a href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener" aria-label="itch.io" title="itch.io"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;"><path d="M10.387 1.414c-1.34.02-2.887.235-4.238.653C2.863 3.085.922 5.378.13 8.358c-.378 1.423-.197 2.766.453 3.961.503.926 1.34 1.636 2.378 1.996.126.044.254.088.384.133L5 18h14l1.656-3.553c.13-.044.258-.088.385-.133 1.037-.36 1.874-1.07 2.377-1.996.65-1.195.83-2.538.453-3.961-.793-2.98-2.734-5.273-6.02-6.29-1.35-.42-2.898-.633-4.238-.653h-.626zm1.096 4.707c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.789 0-3.24-1.45-3.24-3.24 0-1.79 1.451-3.24 3.24-3.24zm-6.48 1.08c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.79 0-3.24-1.45-3.24-3.24 0-1.79 1.45-3.24 3.24-3.24z"/></svg></a><a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener" aria-label="Fiverr" title="Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a></div><button type="button" class="masthead-lang-trigger" aria-label="Choose language"></button></div>
+  </dialog>
+  <dialog class="site-search" id="siteSearch" aria-label="Search the site">
+    <div class="ss-bar"><i class="bi bi-search" aria-hidden="true"></i><input type="search" id="siteSearchInput" placeholder="Search projects, services, articles" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="siteSearchResults"><button type="button" data-close aria-label="Close search">Esc</button></div>
+    <div class="ss-results" id="siteSearchResults" aria-live="polite"></div>
+  </dialog>
+  <main class="main" id="main" tabindex="-1">
+    <div class="post-shell">
+      <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li><a href="portfolio.html">Projects</a></li><li><span aria-current="page">Hook Shot</span></li></ol></nav>
+      <header class="case-hero ">
+        <div><p class="status is-live">Released, free to play</p>
+          <h1 class="post-title">Hook Shot</h1>
+          <p class="post-deck">A top-down puzzle game about timing: tap to launch the ball while its direction rotates, break through and reach the goal.</p>
+          <div class="btn-row"><a class="cta-btn is-main" href="https://dharmikgohil.itch.io/hook-shot" target="_blank" rel="noopener">Download on itch.io</a><a class="cta-btn is-line" href="contact.html">Hire me for a game</a></div>
         </div>
-      </div>
-    </header>
-
-    <!-- Portfolio Details Section -->
-    <section id="portfolio-details" class="portfolio-details section">
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li><a href="portfolio.html">Portfolio</a></li><li><span aria-current="page">Hook Shot</span></li></ol></nav>
-        <h1>Hook Shot</h1>
-        <p>A fast-paced Unity 2D mobile grappling hook physics game designed around tactile touch-and-swing momentum.</p>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row gy-4">
-          <div class="col-lg-8">
-            <div class="portfolio-details-slider swiper init-swiper">
-              <script type="application/json" class="swiper-config">
-                {
-                  "loop": true,
-                  "speed": 600,
-                  "autoplay": {
-                    "delay": 5000
-                  },
-                  "slidesPerView": "auto",
-                  "pagination": {
-                    "el": ".swiper-pagination",
-                    "type": "bullets",
-                    "clickable": true
-                  }
-                }
-              </script>
-              <div class="swiper-wrapper align-items-center">
-                <div class="swiper-slide">
-                  <img decoding="async" src="assets/img/portfolio/hookshot-cover.webp" alt="Hook Shot Unity 2D mobile grappling hook game cover by Dharmik Gohil">
-                </div>
-              </div>
-              <div class="swiper-pagination"></div>
-            </div>
-
-            <div class="technical-details-card">
-              <h3>Grappling Physics &amp; Mobile Touch Engineering</h3>
-              <p>
-                Hook Shot translates classic pendulum swing physics into effortless one-thumb mobile controls. Built in <strong>Unity 2D</strong> with <strong>C#</strong>, it uses dynamic anchor joints and LineRenderer tether visuals to give players crisp feedback when latching onto overhead anchor points at speed.
-              </p>
-              <ul style="font-family: var(--font-mono); font-size: 13px; padding-left: 1.5rem; line-height: 1.8;">
-                <li><strong>2D Joint &amp; Momentum Physics</strong>: Dynamic tether latching preserves tangential launch velocity on release for fluid chaining between anchors.</li>
-                <li><strong>One-Thumb Mobile UX</strong>: Zero-clutter portrait-friendly touch input tuned for rapid restarts and crisp tactile timing.</li>
-                <li><strong>LineRenderer Tether Feedback</strong>: Real-time rope stretching and tension color shifts signal optimal release windows.</li>
-                <li><strong>Mobile 60 FPS Optimization</strong>: Minimal draw calls and compressed WebP/sprite assets keep battery drain and frame latency low.</li>
-              </ul>
-            </div>
+        <figure class="post-cover"><video src="assets/img/portfolio/hook-shot.mp4" poster="assets/img/opt/hookshot-cover-26873e-960.webp" autoplay muted loop playsinline controls preload="metadata" aria-label="Hook Shot gameplay" width="1280" height="720"></video></figure>
+      </header>
+      <div class="post-grid">
+        <article>
+          <div class="article-body" style="max-width:none">
+            <h2>One tap, the right moment</h2><p>The ball travels in a straight line until it hits something. Break blocks to clear the path, reach the grey goal block to finish the level, and avoid sending the ball out of the play area.</p><p>Want a small, polished mobile game like this? See <a href="services.html">Unity mobile development services</a> or read the <a href="blog/mobile-game-optimization.html">mobile optimisation guide</a>.</p>
+            <h2>Built in six hours, structured to last</h2><p>Hook Shot was made as a game programming test in <strong>Unity 2022.3 LTS</strong>, start to finish in six hours. It uses modular, event-driven <strong>C#</strong> scripts and core Unity systems only, with no external packages.</p><ul class="feature-list"><li><strong>Direction-based launch</strong>Tap once to fire the ball in the direction it is currently rotating through.</li><li><strong>Trajectory preview</strong>A real-time line shows where the shot will travel before you commit.</li><li><strong>Three levels, easy to hard</strong>Each maze asks for tighter timing and more blocks cleared on the way.</li><li><strong>Camera and speed controls</strong>Smooth follow camera with a zoom toggle and rotation speed from 70% to 100%.</li></ul>
+            <h2>Screenshots</h2><div class="shots odd"><a class="glightbox" href="assets/img/opt/hookshot-cover-26873e-1600.webp" data-gallery="shots" aria-label="Enlarge: Hook Shot Unity 2D mobile grappling hook game cover by Dharmik Gohil"><img src="assets/img/opt/hookshot-cover-26873e-960.webp" alt="Hook Shot Unity 2D mobile grappling hook game cover by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/hookshot-cover.webp" srcset="assets/img/opt/hookshot-cover-26873e-480.webp 480w, assets/img/opt/hookshot-cover-26873e-960.webp 960w, assets/img/opt/hookshot-cover-26873e-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1920" height="1071"></a></div>
           </div>
-
-          <div class="col-lg-4">
-            <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
-              <h3>Project Information</h3>
-              <ul>
-                <li><strong>Category</strong>: Mobile 2D Physics Game</li>
-                <li><strong>Engine</strong>: Unity 2D &amp; C#</li>
-                <li><strong>Platform</strong>: Mobile Only <span class="mobile-badge">📱 Mobile</span></li>
-                <li><strong>Live Build</strong>: <a href="https://dharmikgohil.itch.io/hook-shot" target="_blank" rel="noopener">Play on itch.io</a></li>
-                <li><strong>Developer</strong>: <a href="about.html">Dharmik Gohil</a></li>
-              </ul>
-            </div>
-            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
-              <h2>Swing, Release &amp; Master Momentum</h2>
-              <p>
-                Hook Shot challenges players to tap and hold to fire a grappling tether, swing through hazards on pendulum momentum, and release at the peak arc to launch across escalating obstacle courses.
-              </p>
-              <p>
-                Want to commission a hyper-casual or physics-driven mobile game for Android or iOS? Check <a href="services.html">Unity mobile development services</a> or read our <a href="blog/mobile-game-optimization.html">mobile optimization guide</a>.
-              </p>
-              <a href="https://dharmikgohil.itch.io/hook-shot" class="btn-brutalist-play" target="_blank" rel="noopener noreferrer">
-                <i class="bi bi-controller"></i> Play Hook Shot on itch.io
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <section class="faq" aria-labelledby="faq-game6">
-          <h2 class="block-label" id="faq-game6">Hook Shot FAQ</h2>
-          <details>
-            <summary>How are the grappling hook physics built in Hook Shot?</summary>
-            <div class="answer"><p>Hook Shot uses Unity 2D Rigidbody2D velocity conservation paired with dynamic DistanceJoint2D / SpringJoint2D anchors and a C# LineRenderer tether so swings feel smooth and responsive on touchscreens.</p></div>
-          </details>
-          <details>
-            <summary>What platforms is Hook Shot designed for?</summary>
-            <div class="answer"><p>Hook Shot is built specifically for mobile touch devices (Android and iOS portrait/landscape sessions) and is playable via Dharmik Gohil's itch.io page.</p></div>
-          </details>
-          <details>
-            <summary>Can Dharmik Gohil build custom mobile physics games like Hook Shot for clients?</summary>
-            <div class="answer"><p>Yes. Simple 2D Unity mobile games start from ₹25,000 (or equivalent USD/EUR) with a typical 4–8 week delivery timeline including store optimization and 60 FPS profiling.</p></div>
-          </details>
-        </section>
+          <section class="faq pg-section" aria-labelledby="faq-h"><h2 class="block-label" id="faq-h">Hook Shot FAQ</h2><details><summary>How do you play Hook Shot?</summary><div class="answer"><p>Tap to launch the ball in its current rotating direction, destroy blocks that stand in the way and reach the grey goal block to complete each level.</p></div></details><details><summary>How long did Hook Shot take to build?</summary><div class="answer"><p>About six hours, as a game programming test. The focus was clean C# architecture and a polished feel rather than a large number of levels.</p></div></details><details><summary>What platforms is Hook Shot available on?</summary><div class="answer"><p>The itch.io page offers a free download for Android and macOS. It was built with Unity 2022.3 LTS.</p></div></details><details><summary>Can Dharmik Gohil build custom mobile games like Hook Shot for clients?</summary><div class="answer"><p>Yes. Simple 2D Unity mobile games start from ₹25,000 (or equivalent USD/EUR) with a typical 4–8 week delivery timeline.</p></div></details></section>
+          <nav class="post-nav" aria-label="Projects"><a class="prev" href="game8.html"><small>&larr; Previous project</small><strong>Candy Crown</strong></a><a class="next" href="game3.html"><small>Next project &rarr;</small><strong>MiniMario</strong></a></nav>
+        </article>
+        <aside class="post-aside" aria-label="Project details"><div class="aside-card"><h2>Project details</h2><dl class="spec"><div><dt>Category</dt><dd>Mobile puzzle game</dd></div><div><dt>Engine</dt><dd>Unity 2022.3 LTS &amp; C#</dd></div><div><dt>Platforms</dt><dd>Android, macOS</dd></div><div><dt>Built in</dt><dd>6 hours</dd></div><div><dt>Download</dt><dd><a href="https://dharmikgohil.itch.io/hook-shot" target="_blank" rel="noopener">Free on itch.io</a></dd></div></dl></div><div class="aside-cta"><h3>Need something like this?</h3><p>I take on Unity, XR, multiplayer and full-stack projects. Free consultation, reply within 24 hours.</p><a href="contact.html">Start a project &rarr;</a></div></aside>
       </div>
-    </section>
+      <section class="pg-section" aria-labelledby="more-h"><h2 class="block-label" id="more-h">More projects</h2><div class="work-grid"><a class="post-card" href="game9.html" data-tags="games 2d multiplayer mobile"><div class="thumb "><img src="assets/img/opt/ludo-boom-king-cover-96cc22-889.webp" alt="Ludo Boom King by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/ludo-boom-king-cover.webp" srcset="assets/img/opt/ludo-boom-king-cover-96cc22-480.webp 480w, assets/img/opt/ludo-boom-king-cover-96cc22-889.webp 889w" sizes="(max-width: 700px) 92vw, 640px" width="889" height="500"></div><div class="body"><span class="tag">On Google Play</span><h3>Ludo Boom King</h3><p>Mobile Ludo with online matches, friend rooms and a custom game server.</p><span class="foot">Unity 6, Node.js, SQLite</span></div></a><a class="post-card" href="game7.html" data-tags="games 2d mobile"><div class="thumb "><img src="assets/img/opt/bloom-loop-cover-08817b-960.webp" alt="Bloom Loop by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/bloom-loop-cover.webp" srcset="assets/img/opt/bloom-loop-cover-08817b-480.webp 480w, assets/img/opt/bloom-loop-cover-08817b-960.webp 960w, assets/img/opt/bloom-loop-cover-08817b-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1600" height="900"></div><div class="body"><span class="tag">Playable</span><h3>Bloom Loop</h3><p>A calm, offline colour-matching puzzle with bees, flowers and 30 garden levels.</p><span class="foot">Unity 6, C#, level solver</span></div></a><a class="post-card" href="game8.html" data-tags="games 2d mobile"><div class="thumb "><img src="assets/img/opt/candy-crown-cover-ea4a45-960.webp" alt="Candy Crown by Dharmik Gohil" loading="lazy" decoding="async" data-o="assets/img/portfolio/candy-crown-cover.webp" srcset="assets/img/opt/candy-crown-cover-ea4a45-480.webp 480w, assets/img/opt/candy-crown-cover-ea4a45-960.webp 960w, assets/img/opt/candy-crown-cover-ea4a45-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1600" height="900"><video data-clip="assets/img/portfolio/candy-crown.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div><div class="body"><span class="tag">In development</span><h3>Candy Crown</h3><p>A match-3 adventure with 10,000 generated levels, boosters and star scores.</p><span class="foot">Unity 6, URP, C#</span></div></a></div></section>
+    </div>
   </main>
-
-  <footer id="footer" class="footer">
-    <div class="container">
-      <div class="copyright text-center">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Dharmik</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://github.com/DharmikGohil013"><i class="bi bi-github"></i></a>
-        <a href="https://www.linkedin.com/in/dharmikgohil086/"><i class="bi bi-linkedin"></i></a>
-        <a href="https://www.instagram.com/dharmik.086/?next=%2F"><i class="bi bi-instagram"></i></a>
-        <a href="https://x.com/Dharmik086"><i class="bi bi-twitter"></i></a>
-        <a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener noreferrer" aria-label="Fiverr" title="Hire me on Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a>
-      </div>
+  <footer class="site-footer">
+    <div class="sf-cta">
+      <div><p class="sf-cta-title">Have a game to build?</p><p>Unity, multiplayer, XR and web projects. Free consultation, reply within 24 hours.</p></div>
+      <div class="sf-cta-links"><a class="sf-btn" href="contact.html">Start a project &rarr;</a><a class="sf-mail" href="mailto:dharmikgohil.work@gmail.com">dharmikgohil.work@gmail.com</a></div>
+    </div>
+    <nav class="sf-grid" aria-label="Footer">
+      <div><h2>Explore</h2><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services &amp; pricing</a></li><li><a href="portfolio.html">Projects</a></li><li><a href="Achivemtn.html">Achievements</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="assets/img/Dharmik Gohil Game Desginer.pdf">R&eacute;sum&eacute; (PDF)</a></li><li><a href="sitemap-page.html">Sitemap</a></li></ul></div>
+      <div><h2>Projects</h2><ul><li><a href="game4.html">Mavericks Battlegrounds</a></li><li><a href="game9.html">Ludo Boom King</a></li><li><a href="game7.html">Bloom Loop</a></li><li><a href="game8.html">Candy Crown</a></li><li><a href="game6.html">Hook Shot</a></li><li><a href="game3.html">MiniMario</a></li><li><a href="mb-the-pack-unites.html">The Pack Unites</a></li><li><a href="ludo-game-ui.html">Ludo Game UI</a></li><li><a href="logo.html">Logo &amp; poster design</a></li></ul></div>
+      <div><h2>Blog topics</h2><ul><li><a href="blog/topics/unity-game-development.html">Unity</a></li><li><a href="blog/topics/xr-vr-ar-development.html">XR</a></li><li><a href="blog/topics/multiplayer-game-development.html">Multiplayer</a></li><li><a href="blog/topics/web-development.html">Web</a></li><li><a href="blog/topics/hackathons-and-events.html">Events</a></li><li><a href="blog/topics/career-and-learning.html">Career</a></li></ul></div>
+      <div><h2>Latest articles</h2><ul><li><a href="blog/lowxena-game-development-insights.html">LOWXENA: Designing and Engineering a 3D Multiplayer…</a></li><li><a href="blog/getting-started-unity-game-development.html">Getting Started with Unity Game Development: A…</a></li><li><a href="blog/react-vs-nextjs-which-to-choose.html">React vs Next.js: Which Framework Should You Choose…</a></li><li><a href="blog/multiplayer-games-photon-unity.html">Building Multiplayer Games with Photon &amp; Unity: A…</a></li><li><a href="blog/git-github-essential-commands.html">Git &amp; GitHub Essential Commands: The Complete…</a></li></ul></div>
+    </nav>
+    <div class="sf-base">
+      <a class="sf-wordmark" href="index.html">Dh<b>a</b>rmik Gohil</a>
+      <div class="social-row"><a href="https://github.com/DharmikGohil013" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/dharmikgohil086/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a><a href="https://x.com/Dharmik086" target="_blank" rel="noopener" aria-label="X / Twitter" title="X / Twitter"><i class="bi bi-twitter-x" aria-hidden="true"></i></a><a href="https://www.instagram.com/dharmik.086/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a><a href="https://dharmikgohil.itch.io/" target="_blank" rel="noopener" aria-label="itch.io" title="itch.io"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;"><path d="M10.387 1.414c-1.34.02-2.887.235-4.238.653C2.863 3.085.922 5.378.13 8.358c-.378 1.423-.197 2.766.453 3.961.503.926 1.34 1.636 2.378 1.996.126.044.254.088.384.133L5 18h14l1.656-3.553c.13-.044.258-.088.385-.133 1.037-.36 1.874-1.07 2.377-1.996.65-1.195.83-2.538.453-3.961-.793-2.98-2.734-5.273-6.02-6.29-1.35-.42-2.898-.633-4.238-.653h-.626zm1.096 4.707c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.789 0-3.24-1.45-3.24-3.24 0-1.79 1.451-3.24 3.24-3.24zm-6.48 1.08c1.789 0 3.24 1.45 3.24 3.24 0 1.79-1.45 3.24-3.24 3.24-1.79 0-3.24-1.45-3.24-3.24 0-1.79 1.45-3.24 3.24-3.24z"/></svg></a><a href="https://www.fiverr.com/s/2pAgZwq" target="_blank" rel="noopener" aria-label="Fiverr" title="Fiverr"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 24 24" style="vertical-align: -0.125em; display: inline-block;" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM15.2 5.85a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM8.5 18v-5.8H6.6V10h1.9V9c0-2.2 1.4-3.4 3.7-3.4h1v2.2h-.9c-1.1 0-1.5.4-1.5 1.4V10h5.6v8H14v-5.8h-3.2V18H8.5z"/></svg></a></div>
+      <p>&copy; 2026 Dharmik Gohil &middot; Unity game developer &middot; Surat, India &middot; working worldwide</p>
     </div>
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader">
-    <div class="cube-loader">
-      <div class="cube-top"></div>
-      <div class="cube-wrapper">
-        <span style="--i:0" class="cube-span"></span>
-        <span style="--i:1" class="cube-span"></span>
-        <span style="--i:2" class="cube-span"></span>
-        <span style="--i:3" class="cube-span"></span>
-      </div>
-    </div>
-  </div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-  <script src="assets/vendor/php-email-form/validate.js" defer></script>
-  <script src="assets/vendor/aos/aos.js" defer></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js" defer></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js" defer></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js" defer></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js" defer></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js" defer></script>
-  
+  <script src="assets/js/site.js?v=20261226.2" defer></script>
+  <script src="assets/js/blog-post.js" defer></script>
+  <script src="assets/js/motion.js" defer></script>
   <script src="assets/js/global-multilingual.js?v=20261221.2" defer></script>
 </body>
-
 </html>

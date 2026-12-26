@@ -1,294 +1,386 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  
-  <!-- HOMEPAGE - Dharmik Gohil Primary Photos -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://dharmikgohil.xyz/</loc>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg</image:loc>
-      <image:caption>Dharmik Gohil - Professional Headshot 2026 - India's Elite Game Developer, Unity XR Virtuoso and Metaverse Architect from CHARUSAT University, Surat Gujarat - Award-Winning Developer Photo</image:caption>
-      <image:title>Dharmik Gohil Professional Photo 2026 - Game Developer Portrait</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-gohil-casual-photo-2026.jpg</image:loc>
-      <image:caption>Dharmik Gohil Casual Photo 2026 - Young Game Developer and Unity XR Specialist from CHARUSAT University DEPSTAR College, Surat Gujarat India</image:caption>
-      <image:title>Dharmik Gohil Casual Photo - Game Developer India</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-gohil-latest-photo-february-2026.jpeg</image:loc>
-      <image:caption>Dharmik Gohil Latest Photo February 2026 - Professional Game Developer, Unity Expert and VR AR Specialist from Gujarat India</image:caption>
-      <image:title>Dharmik Gohil Latest Photo 2026 - Developer Profile</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/dharmik-gohil-portfolio-photo.webp</image:loc>
-      <image:caption>Dharmik Gohil Portfolio Photo - Professional Game Developer and Unity XR Developer from CHARUSAT University, Expert in Mobile Games VR AR and Metaverse Development</image:caption>
-      <image:title>Dharmik Gohil Portfolio Photo - Developer Profile</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-gohil-professional-headshot-photo.png</image:loc>
-      <image:caption>Dharmik Gohil Professional Headshot - Expert Game Developer and Unity XR Specialist from CHARUSAT University</image:caption>
-      <image:title>Dharmik Gohil Professional Headshot Photo</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-profile-photo-2026-2f6166-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-battleground-thumbnail-e4d1ee-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-boom-king-cover-96cc22-889.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/bloom-loop-cover-08817b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-3bc055-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hookshot-cover-26873e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/facade-poster-a52dc1-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/candy-crown-cover-ea4a45-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/gain-live-logo-2fb63d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-game-ui-cover-f802e2-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/bloom-loop-screens-0c7e17-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-9-d6b0bb-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/vr-architectural-tour-poster-f00ad7-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/arena-concept-e24c6a-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/spatial-ar-concept-affd00-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/architectural-vr-concept-304584-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/puzzle-world-concept-302fb8-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/multiplayer-network-concept-6536ee-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/game-dev-studio-concept-e001ad-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/vaibhav-chavan-2058a0-160.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/miyazaki-hayao-2008-87ed42-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/channels4-profile-87c417-900.webp</image:loc></image:image>
   </url>
-
-  <!-- ABOUT PAGE - Dharmik Gohil Profile Photos -->
-  <url>
-    <loc>https://dharmikgohil.xyz/about.html</loc>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg</image:loc>
-      <image:caption>Dharmik Gohil About Page - Professional Game Developer Photo 2026, CHARUSAT University Student and Unity XR Expert</image:caption>
-      <image:title>About Dharmik Gohil - Professional Developer Photo</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-gohil-casual-photo-2026.jpg</image:loc>
-      <image:caption>Dharmik Gohil - Young Indian Game Developer from Surat Gujarat, CHARUSAT University DEPSTAR College Student</image:caption>
-      <image:title>Dharmik Gohil Casual Photo - About Page</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/dharmik-gohil-portfolio-photo.webp</image:loc>
-      <image:caption>Dharmik Gohil Portfolio Picture - Game Developer Profile Photo from CHARUSAT University Gujarat India</image:caption>
-      <image:title>Dharmik Gohil Portfolio Picture</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-  </url>
-
-  <!-- HACKRON HACKATHON BLOG - Dharmik Gohil Team Photos -->
-  <url>
-    <loc>https://dharmikgohil.xyz/blog/hackron-hackathon-2025-blinkit-experience.html</loc>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/blog/hackron/cover.jpg</image:loc>
-      <image:caption>Dharmik Gohil at Hackron Hackathon 2025 - Team Bug Busters at DY Patil University Blinkit Challenge</image:caption>
-      <image:title>Dharmik Gohil Hackron Hackathon 2025 Cover Photo</image:title>
-      <image:geo_location>Pune, Maharashtra, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/blog/hackron/team-2.jpg</image:loc>
-      <image:caption>Dharmik Gohil with Team Bug Busters at Hackron Hackathon 2025 DY Patil University - Blinkit SafaiNova Project Team Photo</image:caption>
-      <image:title>Dharmik Gohil Team Photo - Hackron Hackathon 2025</image:title>
-      <image:geo_location>Pune, Maharashtra, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/blog/hackron/team-3.jpg</image:loc>
-      <image:caption>Dharmik Gohil Team Bug Busters Group Photo at Hackron Hackathon 2025 - SafaiNova Waste Management Innovation Team</image:caption>
-      <image:title>Dharmik Gohil Hackathon Team Photo - Bug Busters</image:title>
-      <image:geo_location>Pune, Maharashtra, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/blog/hackron/hackathon-7.jpg</image:loc>
-      <image:caption>Dharmik Gohil Coding at Hackron Hackathon 2025 - 24 Hour Coding Marathon at DY Patil University Pune for Blinkit Challenge</image:caption>
-      <image:title>Dharmik Gohil at Hackron Hackathon - Coding Session</image:title>
-      <image:geo_location>Pune, Maharashtra, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/blog/hackron/team-1.jpg</image:loc>
-      <image:caption>Dharmik Gohil Leading Team Bug Busters - Hackron Hackathon 2025 Team Leader and Lead Developer</image:caption>
-      <image:title>Dharmik Gohil as Team Leader - Hackron 2025</image:title>
-      <image:geo_location>Pune, Maharashtra, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-  </url>
-
-  <!-- LOWXENA GAME DEVELOPMENT BLOG - Custom Art assets -->
-  <url>
-    <loc>https://dharmikgohil.xyz/blog/lowxena-game-development-insights.html</loc>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/blog/lowxena/cover.jpg</image:loc>
-      <image:caption>LOWXENA Card Gaming Universe Cover - Premium online multi-player card gaming universe engineered by Lead Architect &amp; Game Developer Dharmik Gohil</image:caption>
-      <image:title>LowXena Card Gaming Universe by Dharmik Gohil</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-  </url>
-
-  <!-- CHARUSAT EXPO BLOG - Dharmik Gohil Exhibition Photos -->
-  <url>
-    <loc>https://dharmikgohil.xyz/blog/charusat-expo-3-mavericks-battlegrounds-showcase.html</loc>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/blog/charusat-expo/cover.jpg</image:loc>
-      <image:caption>Dharmik Gohil at CHARUSAT Expo 3.0 - Mavericks Battlegrounds Game Showcase, Only IT Department Project Selected</image:caption>
-      <image:title>Dharmik Gohil CHARUSAT Expo 3.0 Cover Photo</image:title>
-      <image:geo_location>Anand, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/blog/charusat-expo/expo-3.jpg</image:loc>
-      <image:caption>Dharmik Gohil Presenting Mavericks Battlegrounds at CHARUSAT Expo 3.0 - Students Playing the Unity Multiplayer Game at DEPSTAR College Exhibition</image:caption>
-      <image:title>Dharmik Gohil at CHARUSAT Expo - Game Presentation</image:title>
-      <image:geo_location>Anand, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/blog/charusat-expo/expo-5.jpg</image:loc>
-      <image:caption>Dharmik Gohil Faculty Interaction at CHARUSAT Expo 3.0 - Demonstrating Mavericks Battlegrounds Game to University Faculty and Staff</image:caption>
-      <image:title>Dharmik Gohil with Faculty at CHARUSAT Expo 3.0</image:title>
-      <image:geo_location>Anand, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/blog/charusat-expo/expo-6.jpg</image:loc>
-      <image:caption>Dharmik Gohil Team Celebration at CHARUSAT Expo 3.0 - Successful Exhibition of Mavericks Battlegrounds with 5000+ Visitors</image:caption>
-      <image:title>Dharmik Gohil Team Celebration - CHARUSAT Expo</image:title>
-      <image:geo_location>Anand, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/blog/charusat-expo/expo-1.jpg</image:loc>
-      <image:caption>Dharmik Gohil Booth Setup at CHARUSAT Expo 3.0 - Mavericks Battlegrounds Exhibition Stand at DEPSTAR College</image:caption>
-      <image:title>Dharmik Gohil Exhibition Booth - CHARUSAT Expo 3.0</image:title>
-      <image:geo_location>Anand, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/blog/charusat-expo/expo-2.jpg</image:loc>
-      <image:caption>Dharmik Gohil with Team at CHARUSAT Expo 3.0 - Project Showcase with Ansh Kansara and Soham Patel</image:caption>
-      <image:title>Dharmik Gohil Team at CHARUSAT Expo 3.0</image:title>
-      <image:geo_location>Anand, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/blog/charusat-expo/expo-4.jpg</image:loc>
-      <image:caption>Dharmik Gohil Expo Crowd at CHARUSAT Expo 3.0 - Large Crowd Playing Mavericks Battlegrounds at University Exhibition</image:caption>
-      <image:title>Dharmik Gohil Expo Crowd - CHARUSAT Expo 3.0</image:title>
-      <image:geo_location>Anand, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-  </url>
-
-  <!-- Portfolio Page with Game Project Images -->
   <url>
     <loc>https://dharmikgohil.xyz/portfolio.html</loc>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg</image:loc>
-      <image:caption>Dharmik Gohil - Game Developer Portfolio - Professional Photo of Unity XR Developer and Metaverse Expert</image:caption>
-      <image:title>Dharmik Gohil Portfolio - Developer Photo</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/masonry-portfolio/dharmik-gohil-floppy-ball-mobile-game.png</image:loc>
-      <image:caption>Floppy Ball - Unity 2D mobile arcade physics game by Dharmik Gohil</image:caption>
-      <image:title>Floppy Ball Unity 2D Mobile Game by Dharmik Gohil</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/masonry-portfolio/dharmik-gohil-animal-kill-game-project.png</image:loc>
-      <image:caption>Animal Hunting Game - Unity 3D wildlife simulation project by Dharmik Gohil</image:caption>
-      <image:title>Animal Hunting Game Unity 3D Project by Dharmik Gohil</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/masonry-portfolio/dharmik-gohil-mario-clone-game-project.png</image:loc>
-      <image:caption>MiniMario - Unity 2D retro platformer game built at IIT Bombay workshop by Dharmik Gohil</image:caption>
-      <image:title>MiniMario Unity 2D Platformer by Dharmik Gohil</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/portfolio/mavericks-battleground-thumbnail.jpg</image:loc>
-      <image:caption>Mavericks Battlegrounds - Unity 6 multiplayer 3D FPS battle arena with Photon PUN by Dharmik Gohil</image:caption>
-      <image:title>Mavericks Battlegrounds Unity Multiplayer FPS</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/portfolio/ludo-game-ui-cover.webp</image:loc>
-      <image:caption>Ludo Game UI - Freelance mobile multiplayer board game UI/UX design in Figma by Dharmik Gohil</image:caption>
-      <image:title>Ludo Game UI Figma Design System</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/portfolio/hookshot-cover.webp</image:loc>
-      <image:caption>Hook Shot - Unity 2D mobile grappling hook physics game by Dharmik Gohil</image:caption>
-      <image:title>Hook Shot Mobile Grappling Game</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/portfolio/just-divide-cover.webp</image:loc>
-      <image:caption>Just Divide - Unity 2D educational math puzzle mobile game by Dharmik Gohil</image:caption>
-      <image:title>Just Divide Math Puzzle Game</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-battleground-thumbnail-e4d1ee-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-boom-king-cover-96cc22-889.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/bloom-loop-cover-08817b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-3bc055-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/candy-crown-cover-ea4a45-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-game-ui-cover-f802e2-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/gain-live-logo-2fb63d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hookshot-cover-26873e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/facade-poster-a52dc1-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mm-7-500e13-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/just-divide-cover-bcce78-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/floppy-ball-poster-551343-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-industry-game-project-23371a-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-creative-design-portfolio-showcase-0ca8ea-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/p1-4-deb06d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-animal-kill-game-project-cc958b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-vr-gaming-expertise-showcase-df36ef-518.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/architectural-vr-concept-304584-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/vr-architectural-tour-poster-f00ad7-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ar-spatial-explorer-poster-e46172-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-vr-ar-technology-showcase-1-489262-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mb-pack-unites-834f80-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-1-b03537-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-battlegrounds-logo-7de29e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-c8362b-960.webp</image:loc></image:image>
   </url>
-
-  <!-- Game Detail Pages -->
+  <url>
+    <loc>https://dharmikgohil.xyz/services.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/bloom-loop-screens-0c7e17-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-9-d6b0bb-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/vr-architectural-tour-poster-f00ad7-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-game-ui-cover-f802e2-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-3bc055-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/about.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-profile-photo-2026-2f6166-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-portfolio-photo-b763bf-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/team-3-95946f-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-3-6a0c10-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-5-f5af00-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/vaibhav-chavan-2058a0-160.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/miyazaki-hayao-2008-87ed42-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/channels4-profile-87c417-900.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/aaaa-2fdc8e-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/Achivemtn.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/9-1d852d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/techfest-main-56e842-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/3-ee801f-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/7-221f70-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/event-odoo-03-96451e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/team-3-95946f-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/event-code-arena-01-668509-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/darshan-logo-7e9426-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/msbc-logo-3dc77d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-909a57-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/images-39ed49-225.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/11-e63c88-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/12-f88894-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/13-8a28b2-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/game-jam-logo-f3938d-392.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/6-bdfa08-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/8-2f430b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/2-88704f-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/images-4344cb-225.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/111-cb95ed-225.webp</image:loc></image:image>
+  </url>
   <url>
     <loc>https://dharmikgohil.xyz/game4.html</loc>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/mavericks-gameplay-1.png</image:loc>
-      <image:caption>Mavericks Battlegrounds multiplayer firefight gameplay built with Unity 6 and Photon PUN</image:caption>
-      <image:title>Mavericks Battlegrounds Gameplay Screenshot</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-2-ad438c-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-5-8197c4-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-1-03abdc-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-3-7d84bb-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-7-69aae7-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-9-d6b0bb-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-10-cdf72a-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-11-61a62b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/game1-6-45bd7e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/game1-2-c8c39b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-platform-showcase-1-db5edc-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/game9.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-boom-king-cover-96cc22-889.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-boom-king-home-9f20ea-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/game7.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/bloom-loop-cover-08817b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/bloom-loop-screens-0c7e17-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/game8.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/candy-crown-cover-ea4a45-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/candy-crown-gameplay-aa50b5-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/candy-crown-map-6c311a-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/game6.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hookshot-cover-26873e-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/game3.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mm-7-500e13-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-mario-clone-game-project-96c94b-383.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mm-2-132067-915.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mm-3-742746-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mm-4-04f113-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mm-5-418615-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mm-6-d783d9-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/game1.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-floppy-ball-mobile-game-dfcfc0-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/a-2-99ab35-782.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/a-3-a86d6e-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/game2.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/p1-4-deb06d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-unity-game-development-project-2348d6-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/p1-3-7988c9-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/game5.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-animal-kill-game-project-cc958b-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/ludo-game-ui.html</loc>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/portfolio/ludo-game-ui-cover.webp</image:loc>
-      <image:caption>Ludo Game UI interactive Figma prototype and mobile multiplayer design system</image:caption>
-      <image:title>Ludo Game UI Mobile Design System</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-game-ui-cover-f802e2-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/logo.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-1-b03537-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-2-ed70d8-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-3-e4e922-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-4-8dd8ca-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-5-be4fd3-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-6-a4bad9-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-7-6bb764-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-8-3a6795-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-9-e0a5a1-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-10-6fc307-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-11-dd308b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-12-2fad8b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-13-30355c-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-14-b7285e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-15-ee2969-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-16-869c06-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-17-3b4557-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-18-9a751d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-19-e35905-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-20-797383-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-21-1cd863-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-22-5cb9a3-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-23-ceb4eb-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-24-34c849-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-25-9966dd-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-26-6d0350-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-27-445b77-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-28-f559f4-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-29-419016-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-30-0e648a-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-31-01652e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-32-fa2562-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-33-b36346-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-34-f23bb6-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-35-1acdce-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-79f701-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/2-dc8ad7-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/3-717dd0-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/4-d7326e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/5-0f14f5-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/6-bce5ce-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/7-b09d5a-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/8-6bc3a9-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/9-304a17-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/10-d5cc69-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/11-c2cd24-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/12-579785-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/mb-the-pack-unites.html</loc>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/mb-pack-unites.jpg</image:loc>
-      <image:caption>Mavericks Battleground 2.0 The Pack Unites tactical multiplayer AI game key art</image:caption>
-      <image:title>Mavericks Battleground 2.0 The Pack Unites</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mb-pack-unites-834f80-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/intro-banner-59309d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/flying-car-1-396ba3-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/flying-car-2-4e7d9e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/city-view-ee80c6-960.webp</image:loc></image:image>
   </url>
-
-  <!-- About Page Photo Archive -->
   <url>
-    <loc>https://dharmikgohil.xyz/about.html</loc>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-gohil-latest-photo-february-2026.jpeg</image:loc>
-      <image:caption>Dharmik Gohil Latest Photo 2026 - Unity Game Developer and XR Engineer from CHARUSAT University, Surat Gujarat India</image:caption>
-      <image:title>Dharmik Gohil Latest Photo 2026</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
+    <loc>https://dharmikgohil.xyz/mb-the-pack-unites/</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/intro-banner-59309d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/flying-car-1-396ba3-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/flying-car-2-4e7d9e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/city-view-ee80c6-960.webp</image:loc></image:image>
   </url>
-
-  <!-- Services Page -->
   <url>
-    <loc>https://dharmikgohil.xyz/services.html</loc>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg</image:loc>
-      <image:caption>Dharmik Gohil - Game Development Services - Hire Professional Unity XR Developer and Metaverse Architect</image:caption>
-      <image:title>Dharmik Gohil Services - Developer Photo</image:title>
-      <image:geo_location>Surat, Gujarat, India</image:geo_location>
-      <image:license>https://dharmikgohil.xyz/contact.html</image:license>
-    </image:image>
+    <loc>https://dharmikgohil.xyz/mb-the-pack-unites/learn-more.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/flying-car-1-396ba3-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/flying-car-2-4e7d9e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/city-view-ee80c6-960.webp</image:loc></image:image>
   </url>
-
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/lowxena-game-development-insights.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-3bc055-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/getting-started-unity-game-development.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/react-vs-nextjs-which-to-choose.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/multiplayer-games-photon-unity.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/git-github-essential-commands.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/daiict-hackathon-ai-meeting-monitor.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-14e950-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/charusat-expo-3-mavericks-battlegrounds-showcase.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-c8362b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-1-e1ef2c-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-2-769fb9-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-3-6a0c10-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-4-cc7af8-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-5-f5af00-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-6-d706d3-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/unity-game-development-tips.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/unity-0128f1-476.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/vr-ar-future-gaming.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-vr-gaming-expertise-showcase-df36ef-518.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/mobile-game-optimization.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/floppy-ball-poster-551343-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/charusat-university-experience.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/subject-game-development-42e72e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/game-developer-career-guide.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/subject-game-development-42e72e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/getting-started-unity-xr.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/vr-architectural-tour-poster-f00ad7-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/mavericks-battlegrounds-game-development-journey.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-battlegrounds-logo-7de29e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-cinematic-logo-ac7600-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-idgc-event-2024-abd19d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-1-03abdc-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-2-ad438c-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-3-7d84bb-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-4-ce8f4e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-5-8197c4-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-6-a39c00-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-7-69aae7-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-8-83839a-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-9-d6b0bb-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-10-cdf72a-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-platform-showcase-1-db5edc-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-platform-showcase-2-b4b7af-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-coming-soon-banner-89ae96-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/charusat-logo-133ae8-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-11-61a62b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/hackron-hackathon-2025-blinkit-experience.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-04df74-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/blinkit-logo-a2d1a9-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/newton-school-2d9542-686.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dy-patil-0f0ccb-600.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-1-71fc61-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-2-ceab5c-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-3-c71616-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-4-ac9a83-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-5-70f1ff-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-6-6314a1-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-7-web-782d2b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-8-web-c2507e-924.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/team-1-f46067-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/team-2-49752c-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/team-3-95946f-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/team-4-134cfe-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/team-5-067dee-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/blog/iit-bombay-techfest-2024-experience.html</loc>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/techfest-main-56e842-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/workshop-1-f5e6eb-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/workshop-2-35d888-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/workshop-3-97bf83-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/defense-1-6a0933-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/defense-2-f1bdd4-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/defense-3-2caa20-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/defense-4-eff317-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/defense-5-377949-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/defense-6-9d92d5-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/robofest-1-948374-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/robofest-2-1bd9a4-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/robofest-3-47be53-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/robot-1-00e874-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/robot-2-490d56-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/robot-3-f0d9d4-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/robot-4-4713a7-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/robot-5-38313f-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/drone-1-d493ac-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/drone-2-08cd16-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/drone-3-0cb5b2-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/drone-4-05fcf7-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/drone-5-38d43f-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/drone-6-ea6ef4-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/drone-7-a06c4a-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/auto-1-111e25-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/auto-2-1e2563-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/auto-3-e268fd-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/auto-4-20d659-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/auto-5-e9ac5b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/auto-6-4fefe6-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/roadshow-1-a9687e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/roadshow-2-55d6e6-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/roadshow-3-2876ab-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/atmosphere-1-4843d4-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/atmosphere-2-5aa0e4-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/atmosphere-3-9d316e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/atmosphere-4-f38c42-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
+  </url>
 </urlset>

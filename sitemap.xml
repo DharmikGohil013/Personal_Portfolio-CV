@@ -1,113 +1,203 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
-        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
-  <!-- HOMEPAGE -->
-
+  <!-- Main pages -->
   <url>
     <loc>https://dharmikgohil.xyz/</loc>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg</image:loc>
-      <image:title>Dharmik Gohil — Freelance Unity Game Developer India</image:title>
-      <image:caption>Dharmik Gohil, freelance Unity game developer available for hire in Surat, Gujarat, India</image:caption>
-    </image:image>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-profile-photo-2026-2f6166-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-battleground-thumbnail-e4d1ee-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-boom-king-cover-96cc22-889.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/bloom-loop-cover-08817b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-3bc055-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hookshot-cover-26873e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/facade-poster-a52dc1-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/candy-crown-cover-ea4a45-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/gain-live-logo-2fb63d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-game-ui-cover-f802e2-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/bloom-loop-screens-0c7e17-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-9-d6b0bb-960.webp</image:loc></image:image>
   </url>
-
-  <url>
-    <loc>https://dharmikgohil.xyz/about.html</loc>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg</image:loc>
-      <image:title>About Dharmik Gohil — Game Developer and Unity Expert</image:title>
-      <image:caption>Dharmik Gohil — freelance game developer, CHARUSAT University, Gujarat India</image:caption>
-    </image:image>
-  </url>
-
   <url>
     <loc>https://dharmikgohil.xyz/portfolio.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-battleground-thumbnail-e4d1ee-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-boom-king-cover-96cc22-889.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/bloom-loop-cover-08817b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-3bc055-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/candy-crown-cover-ea4a45-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-game-ui-cover-f802e2-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/gain-live-logo-2fb63d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hookshot-cover-26873e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/facade-poster-a52dc1-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mm-7-500e13-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/just-divide-cover-bcce78-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/floppy-ball-poster-551343-720.webp</image:loc></image:image>
   </url>
-
   <url>
     <loc>https://dharmikgohil.xyz/services.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/bloom-loop-screens-0c7e17-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-9-d6b0bb-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/vr-architectural-tour-poster-f00ad7-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-game-ui-cover-f802e2-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-3bc055-960.webp</image:loc></image:image>
   </url>
-
   <url>
-    <loc>https://dharmikgohil.xyz/contact.html</loc>
+    <loc>https://dharmikgohil.xyz/about.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-profile-photo-2026-2f6166-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-portfolio-photo-b763bf-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/team-3-95946f-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-3-6a0c10-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-5-f5af00-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/vaibhav-chavan-2058a0-160.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/miyazaki-hayao-2008-87ed42-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/channels4-profile-87c417-900.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/aaaa-2fdc8e-960.webp</image:loc></image:image>
   </url>
-
-  <url>
-    <loc>https://dharmikgohil.xyz/blog.html</loc>
-  </url>
-
   <url>
     <loc>https://dharmikgohil.xyz/Achivemtn.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/9-1d852d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/techfest-main-56e842-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/3-ee801f-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/7-221f70-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/event-odoo-03-96451e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/team-3-95946f-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/event-code-arena-01-668509-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/darshan-logo-7e9426-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/msbc-logo-3dc77d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-909a57-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/images-39ed49-225.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/11-e63c88-960.webp</image:loc></image:image>
   </url>
-
   <url>
-    <loc>https://dharmikgohil.xyz/game1.html</loc>
+    <loc>https://dharmikgohil.xyz/contact.html</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
-
   <url>
-    <loc>https://dharmikgohil.xyz/game2.html</loc>
+    <loc>https://dharmikgohil.xyz/blog.html</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
 
-  <url>
-    <loc>https://dharmikgohil.xyz/game3.html</loc>
-  </url>
-
+  <!-- Projects -->
   <url>
     <loc>https://dharmikgohil.xyz/game4.html</loc>
-  </url>
-
-  <url>
-    <loc>https://dharmikgohil.xyz/game5.html</loc>
-  </url>
-
-  <url>
-    <loc>https://dharmikgohil.xyz/game6.html</loc>
-  </url>
-  <url>
-    <loc>https://dharmikgohil.xyz/game7.html</loc>
-  </url>
-  <url>
-    <loc>https://dharmikgohil.xyz/game8.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-2-ad438c-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-5-8197c4-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-1-03abdc-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-3-7d84bb-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-7-69aae7-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-9-d6b0bb-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-10-cdf72a-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-11-61a62b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/game1-6-45bd7e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/game1-2-c8c39b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-platform-showcase-1-db5edc-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/game9.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-boom-king-cover-96cc22-889.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-boom-king-home-9f20ea-960.webp</image:loc></image:image>
   </url>
-
+  <url>
+    <loc>https://dharmikgohil.xyz/game7.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/bloom-loop-cover-08817b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/bloom-loop-screens-0c7e17-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/game8.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/candy-crown-cover-ea4a45-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/candy-crown-gameplay-aa50b5-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/candy-crown-map-6c311a-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/game6.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hookshot-cover-26873e-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/game3.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mm-7-500e13-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-mario-clone-game-project-96c94b-383.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mm-2-132067-915.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mm-3-742746-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mm-4-04f113-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mm-5-418615-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mm-6-d783d9-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/game1.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-floppy-ball-mobile-game-dfcfc0-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/a-2-99ab35-782.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/a-3-a86d6e-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/game2.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/p1-4-deb06d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-unity-game-development-project-2348d6-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/p1-3-7988c9-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dharmikgohil.xyz/game5.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-animal-kill-game-project-cc958b-960.webp</image:loc></image:image>
+  </url>
   <url>
     <loc>https://dharmikgohil.xyz/ludo-game-ui.html</loc>
-    <image:image>
-      <image:loc>https://dharmikgohil.xyz/assets/img/portfolio/ludo-game-ui-cover.jpg</image:loc>
-      <image:title>Ludo Game UI — Freelance Mobile Game UI/UX Design</image:title>
-      <image:caption>Ludo Game UI freelance mobile game UI/UX design and interactive Figma prototype by Dharmik Gohil</image:caption>
-    </image:image>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/ludo-game-ui-cover-f802e2-960.webp</image:loc></image:image>
   </url>
-
   <url>
     <loc>https://dharmikgohil.xyz/logo.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-1-b03537-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-2-ed70d8-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-3-e4e922-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-4-8dd8ca-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-5-be4fd3-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-6-a4bad9-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-7-6bb764-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-8-3a6795-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-9-e0a5a1-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-10-6fc307-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-11-dd308b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/1-12-2fad8b-960.webp</image:loc></image:image>
   </url>
-
   <url>
     <loc>https://dharmikgohil.xyz/mb-the-pack-unites.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mb-pack-unites-834f80-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/intro-banner-59309d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/flying-car-1-396ba3-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/flying-car-2-4e7d9e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/city-view-ee80c6-960.webp</image:loc></image:image>
   </url>
-
   <url>
-    <loc>https://dharmikgohil.xyz/mb-the-pack-unites/index.html</loc>
+    <loc>https://dharmikgohil.xyz/mb-the-pack-unites/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/intro-banner-59309d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/flying-car-1-396ba3-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/flying-car-2-4e7d9e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/city-view-ee80c6-960.webp</image:loc></image:image>
   </url>
-
   <url>
     <loc>https://dharmikgohil.xyz/mb-the-pack-unites/learn-more.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/flying-car-1-396ba3-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/flying-car-2-4e7d9e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/city-view-ee80c6-960.webp</image:loc></image:image>
   </url>
 
-  <url>
-    <loc>https://dharmikgohil.xyz/sitemap-page.html</loc>
-  </url>
-
-  <!-- BLOG: topic hubs + articles (generated by tools/blog/build.py) -->
+  <!-- Blog topics -->
   <url>
     <loc>https://dharmikgohil.xyz/blog/topics/unity-game-development.html</loc>
     <lastmod>2026-10-08</lastmod>
@@ -132,84 +222,140 @@
     <loc>https://dharmikgohil.xyz/blog/topics/career-and-learning.html</loc>
     <lastmod>2026-10-08</lastmod>
   </url>
+
+  <!-- Articles -->
   <url>
     <loc>https://dharmikgohil.xyz/blog/lowxena-game-development-insights.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/blog/lowxena/cover.jpg</image:loc><image:title>LOWXENA: Designing and Engineering a 3D Multiplayer Card Universe Where the Lowest Score Wins Everything</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-3bc055-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/getting-started-unity-game-development.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://images.unsplash.com/photo-1556438064-2d7646166914?w=1200&amp;h=630&amp;fit=crop</image:loc><image:title>Getting Started with Unity Game Development: A Beginner&#x27;s Complete Guide</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/react-vs-nextjs-which-to-choose.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=1200&amp;h=630&amp;fit=crop</image:loc><image:title>React vs Next.js: Which Framework Should You Choose in 2026?</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/multiplayer-games-photon-unity.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1200&amp;h=630&amp;fit=crop</image:loc><image:title>Building Multiplayer Games with Photon &amp; Unity: A Complete Guide</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/git-github-essential-commands.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=1200&amp;h=630&amp;fit=crop</image:loc><image:title>Git &amp; GitHub Essential Commands: The Complete Developer Cheatsheet</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/daiict-hackathon-ai-meeting-monitor.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/blog/daiict-hackathon/cover.jpg</image:loc><image:title>DAIICT Hackathon: Building an AI-Powered Meeting Monitor Application</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-14e950-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/charusat-expo-3-mavericks-battlegrounds-showcase.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/blog/charusat-expo/cover.jpg</image:loc><image:title>A Proud Moment: Showcasing Mavericks Battlegrounds at CHARUSAT Expo 3.0</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-c8362b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-1-e1ef2c-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-2-769fb9-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-3-6a0c10-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-4-cc7af8-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-5-f5af00-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/expo-6-d706d3-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/unity-game-development-tips.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/Unity.webp</image:loc><image:title>Essential Unity Game Development Tips for Aspiring Developers</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/unity-0128f1-476.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/vr-ar-future-gaming.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://dharmikgohil.xyz/assets/dharmik-gohil-vr-gaming-expertise-showcase.jpg</image:loc><image:title>VR/AR: Revolutionizing the Gaming Industry</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-vr-gaming-expertise-showcase-df36ef-518.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/mobile-game-optimization.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/floopy.webp</image:loc><image:title>Essential Mobile Game Optimization Techniques for Unity Developers</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/floppy-ball-poster-551343-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/charusat-university-experience.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/Subject-Game-Development.webp</image:loc><image:title>My Educational Journey at CHARUSAT University DEPSTAR College</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/subject-game-development-42e72e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/game-developer-career-guide.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/Subject-Game-Development.webp</image:loc><image:title>Your Complete Guide to Starting a Career in Game Development</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/subject-game-development-42e72e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/getting-started-unity-xr.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://dharmikgohil.xyz/assets/dharmik-gohil-vr-ar-technology-showcase-1.png</image:loc><image:title>Getting Started with Unity XR: A Complete Guide to VR and AR Development</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/vr-architectural-tour-poster-f00ad7-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dharmik-gohil-professional-headshot-photo-3fe357-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/mavericks-battlegrounds-game-development-journey.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/mavericks-battlegrounds-logo.png</image:loc><image:title>Mavericks Battlegrounds: The Best Multiplayer Battle Arena Game of 2025 by Award-Winning Developer Dharmik Gohil</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-battlegrounds-logo-7de29e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-cinematic-logo-ac7600-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-idgc-event-2024-abd19d-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-1-03abdc-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-2-ad438c-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-3-7d84bb-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-4-ce8f4e-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-5-8197c4-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-6-a39c00-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-7-69aae7-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-8-83839a-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/mavericks-gameplay-9-d6b0bb-960.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/hackron-hackathon-2025-blinkit-experience.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/blog/hackron/cover.jpg</image:loc><image:title>Hackron Hackathon 2025: Our 24-Hour Journey Building SafaiNova for Blinkit</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/cover-04df74-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/blinkit-logo-a2d1a9-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/newton-school-2d9542-686.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/dy-patil-0f0ccb-600.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-1-71fc61-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-2-ceab5c-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-3-c71616-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-4-ac9a83-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-5-70f1ff-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-6-6314a1-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-7-web-782d2b-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/hackathon-8-web-c2507e-924.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dharmikgohil.xyz/blog/iit-bombay-techfest-2024-experience.html</loc>
     <lastmod>2026-10-08</lastmod>
-    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/blog/techfest-main.jpg</image:loc><image:title>My Unforgettable Journey at IIT Bombay TechFest&#x27;24</image:title></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/techfest-main-56e842-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/workshop-1-f5e6eb-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/workshop-2-35d888-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/workshop-3-97bf83-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/defense-1-6a0933-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/defense-2-f1bdd4-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/defense-3-2caa20-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/defense-4-eff317-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/defense-5-377949-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/defense-6-9d92d5-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/robofest-1-948374-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://dharmikgohil.xyz/assets/img/opt/robofest-2-1bd9a4-960.webp</image:loc></image:image>
+  </url>
+
+  <!-- Directory -->
+  <url>
+    <loc>https://dharmikgohil.xyz/sitemap-page.html</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
 </urlset>

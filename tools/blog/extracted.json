@@ -26,8 +26,8 @@
   },
   "getting-started-unity-xr": {
     "title": "Getting Started with Unity XR: A Complete Guide to VR and AR Development",
-    "cover": "../assets/img/dharmik-gohil-vr-ar-technology-showcase-1.png",
-    "cover_alt": "Unity XR Development Guide by Dharmik Gohil"
+    "cover": "../assets/img/portfolio/vr-architectural-tour-poster.webp",
+    "cover_alt": "VR architectural tour built in Unity XR by Dharmik Gohil"
   },
   "git-github-essential-commands": {
     "title": "Git & GitHub Essential Commands: The Complete Developer Cheatsheet",
@@ -56,8 +56,8 @@
   },
   "mobile-game-optimization": {
     "title": "Essential Mobile Game Optimization Techniques for Unity Developers",
-    "cover": "../assets/img/floopy.webp",
-    "cover_alt": "Mobile Game Optimization by Dharmik Gohil"
+    "cover": "../assets/img/portfolio/floppy-ball-poster.webp",
+    "cover_alt": "Floppy Ball, a mobile game tuned for 60 FPS by Dharmik Gohil"
   },
   "multiplayer-games-photon-unity": {
     "title": "Building Multiplayer Games with Photon & Unity: A Complete Guide",

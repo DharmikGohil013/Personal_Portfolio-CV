@@ -52,7 +52,8 @@ def main():
     pages = sorted(
         glob.glob(os.path.join(ROOT, '*.html')) +
         glob.glob(os.path.join(ROOT, 'blog', '*.html')) +
-        glob.glob(os.path.join(ROOT, 'blog', 'topics', '*.html'))
+        glob.glob(os.path.join(ROOT, 'blog', 'topics', '*.html')) +
+        glob.glob(os.path.join(ROOT, 'mb-the-pack-unites', '*.html'))
     )
     done, skipped = 0, []
     for p in pages:

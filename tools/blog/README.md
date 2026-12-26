@@ -1,6 +1,14 @@
-# Blog build pipeline
+# Site build pipeline
 
-The 16 articles, 6 topic hubs and `blog.html` are **generated**. Do not edit `blog/*.html`, `blog/topics/*.html` or `blog.html` by hand; your changes will be overwritten the next time the build runs.
+**Every page is generated.** Do not edit the `.html` files by hand; your changes will be overwritten the next time the build runs. Edit the sources below, then run `python tools/blog/make.py`.
+
+| To change | Edit |
+| --- | --- |
+| Header, menus, mobile menu, search box, footer (all pages) | `chrome.py` |
+| Home, Services, Achievements, Contact | `main_pages.py` (achievement data: `achievements.json`) |
+| Projects, About, game pages, Ludo UI, logos, The Pack Unites, sitemap page, protected page | `site_pages.py` (game facts and screenshots: `projects.json`) |
+| Articles, topic hubs, blog index | `posts/<slug>.html`, `content.py`, `build.py` |
+| Look and layout / behaviour | `assets/css/site.css` / `assets/js/site.js` (bump `VERSION` in `chrome.py`) |
 
 ## Write or edit an article
 
@@ -12,14 +20,16 @@ The 16 articles, 6 topic hubs and `blog.html` are **generated**. Do not edit `bl
 
 | Script | What it does |
 | --- | --- |
-| `build.py` | Renders posts, topic hubs and the blog index; rewrites the blog entries of `sitemap.xml`, the blog section of `llms.txt` and `feed.xml` |
-| `patch_index.py` | Home page: kinetic headline, ticker, orbit diagram, process pipeline, "Field Notes", link hub, client showcase |
-| `patch_pages.py` | About, Services, Portfolio, Achievements, Contact: related-reading block, link hub, motion layer |
-| `patch_misc.py` | HTML sitemap blog section, `robots.txt` tooling rule, home-page `ItemList` JSON-LD |
-| `patch_theme.py` | Every page using `index.css`: injects the `<!-- theme:head -->` block (`assets/js/theme.js` + Inter font) so light/dark mode is set before first paint |
-| `audit.py` | Broken local links/assets, duplicate ids, missing alt text, h1 count, JSON-LD validity |
+| `build.py` | Posts, topic hubs, blog index, the blog section of `llms.txt`, `feed.xml` |
+| `site_pages.py` | Project, about and utility pages, plus the search index `assets/site-index.json` |
+| `main_pages.py` | Home, Services, Achievements, Contact |
+| `patch_theme.py` | Injects the theme block so light/dark mode is set before first paint |
+| `optimise.py` | Makes WebP sizes in `assets/img/opt/` and writes `srcset`, `width`, `height`, `loading` on every image |
+| `sitemaps.py` | `sitemap.xml` and `image-sitemap.xml`, read from the finished pages |
+| `../seo.py` | Titles, canonical, social tags and JSON-LD |
+| `audit.py` | Broken links/assets, duplicate ids, alt text, h1 count, JSON-LD, one shared header and footer per page |
 
-All patch scripts are idempotent (they replace fenced `<!-- motion:... -->` blocks), so re-running is safe.
+Re-running is safe. `patch_index.py`, `patch_pages.py` and `patch_misc.py` belong to the old pipeline and are no longer used; do not run them.
 
 ## Add a new article
 
