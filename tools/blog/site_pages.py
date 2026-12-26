@@ -427,24 +427,13 @@ def write_search_index():
 
 # --------------------------------------------------------------- protected access
 def render_protected():
-    """Re-skin only: the page's own access script is carried over from the existing file."""
-    raw = open(os.path.join(ROOT, 'protected-access.html'), encoding='utf-8').read()
-    script = next(m.group(0) for m in re.finditer(r'<script>.*?</script>', raw, re.S) if 'accessForm' in m.group(0))
-    script = script.replace("? '👁️' : '🙈'", "? 'Show' : 'Hide'")
-    page('protected-access.html', 'Protected Access | Dharmik Gohil', 'Private area.', f'''      {crumbs('Protected access')}
+    """Plain notice. Never put a password check or private file here: every file on this site is public."""
+    page('protected-access.html', 'Private Files | Dharmik Gohil', 'Private files are shared directly, not on this site.', f'''      {crumbs('Private files')}
       <div class="lock-card">
         <h1 class="post-title">Private files</h1>
-        <p>This area is for project partners. Enter the password you were given, or <a href="contact.html">ask for access</a>.</p>
-        <form id="accessForm">
-          <label for="password">Password</label>
-          <div class="lock-row"><input type="password" id="password" name="password" autocomplete="current-password" required><button type="button" id="togglePassword">Show</button></div>
-          <button type="submit" class="cta-btn is-main">Open files</button>
-          <p id="errorMessage" class="lock-note" role="alert" style="display:none">That password is not right. Access will pause for 15 minutes.</p>
-          <p id="successMessage" class="lock-note" role="status" style="display:none">Access granted. Opening your file.</p>
-        </form>
-        <div id="lockoutMessage" class="lock-note" role="alert" style="display:none">Too many attempts. Try again in <strong id="lockoutTimer">15:00</strong>.</div>
-      </div>
-  {script}''', noindex=True)
+        <p>Private files are no longer kept on this site. If you are a project partner, ask and I will share what you need directly.</p>
+        <a class="cta-btn is-main" href="contact.html">Ask for access</a>
+      </div>''', noindex=True)
 
 
 def main():

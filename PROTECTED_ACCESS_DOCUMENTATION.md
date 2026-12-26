@@ -1,10 +1,12 @@
+> **Retired on 2026-12-26.** The protected page no longer checks a password or serves a file. A static site cannot protect files, so do not reuse this approach.
+
 # 🔐 PASSWORD PROTECTED ACCESS PAGE
 
 ## 📋 **OVERVIEW**
 I've created a beautiful, secure password-protected HTML page that allows users to enter a password to download your Excel file.
 
 **File Created**: `protected-access.html`  
-**Excel File**: `assets/Password_Dharmik.xlsx`  
+**Excel File**: `(file removed)`  
 **Current Password**: `dharmik2024`
 
 ---
@@ -42,7 +44,7 @@ Visit: `https://dharmikgohil.art/protected-access.html`
 1. **Enter Password**: `dharmik2024`
 2. **Click "Access Content"** or press Enter
 3. **Success Message**: "Access granted! Opening content..."
-4. **File Download**: `Password_Dharmik.xlsx` will download automatically
+4. **File Download**: `(file removed)` will download automatically
 
 ---
 
@@ -81,7 +83,7 @@ Edit line 6 in `protected-access.html`:
 Portfolio/
 ├── protected-access.html          # Main password page
 └── assets/
-    └── Password_Dharmik.xlsx     # Protected Excel file
+    └── (file removed)     # Protected Excel file
 ```
 
 ### 🔧 **How It Works**
@@ -155,7 +157,7 @@ gtag('event', 'protected_access', {
 ### ❌ **Common Issues**
 
 **File won't download?**
-- Check file path: `assets/Password_Dharmik.xlsx`
+- Check file path: `(file removed)`
 - Ensure file exists in assets folder
 - Check browser download permissions
 
@@ -206,7 +208,7 @@ gtag('event', 'protected_access', {
 Once uploaded to your server:
 - **URL**: `https://dharmikgohil.art/protected-access.html`
 - **Password**: `dharmik2024`
-- **File**: Downloads `Password_Dharmik.xlsx`
+- **File**: Downloads `(file removed)`
 
 ### 🔗 **Link Integration**
 Add links to this page from your main site:
@@ -238,7 +240,7 @@ Add links to this page from your main site:
 
 *Page created: August 13, 2025*  
 *Current password: dharmik2024*  
-*Protected file: Password_Dharmik.xlsx*  
+*Protected file: (file removed)*  
 *Status: Ready for production use*
 
 **🔐 Your password-protected access page is now live and ready to use!**

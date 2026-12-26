@@ -10,18 +10,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script>(function(d){if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('motion-ok');setTimeout(function(){if(!window.__motionReady)d.classList.remove('motion-ok')},4500)}})(document.documentElement)</script>
   <noscript><style>[data-reveal],[data-kinetic]{opacity:1!important;transform:none!important;clip-path:none!important}.post-cover{clip-path:none!important;animation:none!important}</style></noscript>
-  <title>Protected Access | Dharmik Gohil</title>
-  <meta name="description" content="Private area.">
+  <title>Private Files | Dharmik Gohil</title>
+  <meta name="description" content="Private files are shared directly, not on this site.">
   <meta name="author" content="Dharmik Gohil">
   <meta name="theme-color" content="#f2f0eb">
   <meta name="geo.region" content="IN-GJ"><meta name="geo.placename" content="Surat, Gujarat, India"><meta name="geo.position" content="21.1702;72.8311"><meta name="ICBM" content="21.1702, 72.8311">
   <link rel="author" href="https://www.linkedin.com/in/dharmikgohil086/">
   <meta property="og:site_name" content="Dharmik Gohil – Unity Game Developer"><meta property="og:locale" content="en_US">
   <meta property="og:type" content="website"><meta property="og:url" content="https://dharmikgohil.xyz/protected-access.html">
-  <meta property="og:title" content="Protected Access | Dharmik Gohil"><meta property="og:description" content="Private area.">
-  <meta property="og:image" content="https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg"><meta property="og:image:alt" content="Protected Access | Dharmik Gohil">
+  <meta property="og:title" content="Private Files | Dharmik Gohil"><meta property="og:description" content="Private files are shared directly, not on this site.">
+  <meta property="og:image" content="https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg"><meta property="og:image:alt" content="Private Files | Dharmik Gohil">
   <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@Dharmik086"><meta name="twitter:creator" content="@Dharmik086">
-  <meta name="twitter:title" content="Protected Access | Dharmik Gohil"><meta name="twitter:description" content="Private area."><meta name="twitter:image" content="https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg">
+  <meta name="twitter:title" content="Private Files | Dharmik Gohil"><meta name="twitter:description" content="Private files are shared directly, not on this site."><meta name="twitter:image" content="https://dharmikgohil.xyz/assets/img/dharmik-profile-photo-2026.jpg">
   
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/icon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="assets/img/icons/icon-192.png"><link rel="apple-touch-icon" href="assets/img/icons/icon-180.png">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -82,173 +82,12 @@
   </dialog>
   <main class="main" id="main" tabindex="-1">
     <div class="post-shell">
-      <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li><span aria-current="page">Protected access</span></li></ol></nav>
+      <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li><span aria-current="page">Private files</span></li></ol></nav>
       <div class="lock-card">
         <h1 class="post-title">Private files</h1>
-        <p>This area is for project partners. Enter the password you were given, or <a href="contact.html">ask for access</a>.</p>
-        <form id="accessForm">
-          <label for="password">Password</label>
-          <div class="lock-row"><input type="password" id="password" name="password" autocomplete="current-password" required><button type="button" id="togglePassword">Show</button></div>
-          <button type="submit" class="cta-btn is-main">Open files</button>
-          <p id="errorMessage" class="lock-note" role="alert" style="display:none">That password is not right. Access will pause for 15 minutes.</p>
-          <p id="successMessage" class="lock-note" role="status" style="display:none">Access granted. Opening your file.</p>
-        </form>
-        <div id="lockoutMessage" class="lock-note" role="alert" style="display:none">Too many attempts. Try again in <strong id="lockoutTimer">15:00</strong>.</div>
+        <p>Private files are no longer kept on this site. If you are a project partner, ask and I will share what you need directly.</p>
+        <a class="cta-btn is-main" href="contact.html">Ask for access</a>
       </div>
-  <script>
-        // Password configuration
-        const CORRECT_PASSWORD = "8382"; // Change this to your desired password
-        const EXCEL_FILE_PATH = "assets/Password_Dharmik.xlsx"; // Path to your Excel file
-        const LOCKOUT_DURATION = 15 * 60 * 1000; // 15 minutes in milliseconds
-
-        // DOM elements
-        const form = document.getElementById('accessForm');
-        const passwordInput = document.getElementById('password');
-        const toggleButton = document.getElementById('togglePassword');
-        const errorMessage = document.getElementById('errorMessage');
-        const lockoutMessage = document.getElementById('lockoutMessage');
-        const lockoutTimer = document.getElementById('lockoutTimer');
-        const successMessage = document.getElementById('successMessage');
-
-        // Check if device is locked on page load
-        function checkLockoutStatus() {
-            const lockoutEnd = localStorage.getItem('lockoutEnd');
-            
-            if (lockoutEnd) {
-                const now = new Date().getTime();
-                const endTime = parseInt(lockoutEnd);
-                
-                if (now < endTime) {
-                    // Still locked
-                    showLockout(endTime);
-                    return true;
-                } else {
-                    // Lockout expired
-                    localStorage.removeItem('lockoutEnd');
-                    localStorage.removeItem('failedAttempts');
-                }
-            }
-            return false;
-        }
-
-        // Show lockout message with countdown
-        function showLockout(endTime) {
-            form.style.display = 'none';
-            lockoutMessage.style.display = 'block';
-            
-            // Update countdown every second
-            const countdownInterval = setInterval(() => {
-                const now = new Date().getTime();
-                const remaining = endTime - now;
-                
-                if (remaining <= 0) {
-                    clearInterval(countdownInterval);
-                    localStorage.removeItem('lockoutEnd');
-                    localStorage.removeItem('failedAttempts');
-                    location.reload();
-                } else {
-                    const minutes = Math.floor(remaining / 60000);
-                    const seconds = Math.floor((remaining % 60000) / 1000);
-                    lockoutTimer.textContent = `${minutes}:${seconds.toString().padStart(2, '0')}`;
-                }
-            }, 1000);
-        }
-
-        // Lock the device
-        function lockDevice() {
-            const lockoutEnd = new Date().getTime() + LOCKOUT_DURATION;
-            localStorage.setItem('lockoutEnd', lockoutEnd.toString());
-            showLockout(lockoutEnd);
-        }
-
-        // Toggle password visibility
-        toggleButton.addEventListener('click', function() {
-            const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
-            passwordInput.setAttribute('type', type);
-            this.textContent = type === 'password' ? 'Show' : 'Hide';
-        });
-
-        // Handle form submission
-        form.addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            const enteredPassword = passwordInput.value;
-            
-            // Hide previous messages
-            errorMessage.style.display = 'none';
-            successMessage.style.display = 'none';
-            
-            // Check password
-            if (enteredPassword === CORRECT_PASSWORD) {
-                // Success - clear any failed attempts
-                localStorage.removeItem('failedAttempts');
-                localStorage.removeItem('lockoutEnd');
-                
-                successMessage.style.display = 'block';
-                passwordInput.value = '';
-                
-                // Open Excel file after short delay
-                setTimeout(() => {
-                    openExcelFile();
-                }, 1500);
-            } else {
-                // Wrong password - lock device immediately
-                errorMessage.style.display = 'block';
-                passwordInput.value = '';
-                
-                // Add shake animation
-                form.style.animation = 'shake 0.5s ease-in-out';
-                setTimeout(() => {
-                    form.style.animation = '';
-                }, 500);
-                
-                // Lock device after 2 seconds to show error message
-                setTimeout(() => {
-                    lockDevice();
-                }, 2000);
-            }
-        });
-
-        // Function to open Excel file
-        function openExcelFile() {
-            // Method 1: Try to download the file
-            const link = document.createElement('a');
-            link.href = EXCEL_FILE_PATH;
-            link.download = 'Password_Dharmik.xlsx';
-            link.click();
-            
-            // Method 2: Alternative - open in new tab
-            // window.open(EXCEL_FILE_PATH, '_blank');
-            
-            // Method 3: If you want to redirect to a specific page instead
-            // window.location.href = 'your-protected-page.html';
-        }
-
-        // Add shake animation keyframes
-        const style = document.createElement('style');
-        style.textContent = `
-            @keyframes shake {
-                0%, 100% { transform: translateX(0); }
-                10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
-                20%, 40%, 60%, 80% { transform: translateX(5px); }
-            }
-        `;
-        document.head.appendChild(style);
-
-        // Check lockout status on page load
-        window.addEventListener('load', () => {
-            if (!checkLockoutStatus()) {
-                passwordInput.focus();
-            }
-        });
-
-        // Handle Enter key in password input
-        passwordInput.addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') {
-                form.dispatchEvent(new Event('submit'));
-            }
-        });
-    </script>
     </div>
   </main>
   <footer class="site-footer">
